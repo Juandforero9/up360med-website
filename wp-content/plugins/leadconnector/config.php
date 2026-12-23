@@ -10,7 +10,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 }
 
 if ( ! defined( 'LEAD_CONNECTOR_VERSION' ) ) {
-	define( 'LEAD_CONNECTOR_VERSION', '4.0.6' );
+	define( 'LEAD_CONNECTOR_VERSION', '4.0.10' );
 }
 if ( ! defined( 'LEAD_CONNECTOR_PLUGIN_NAME' ) ) {
 	define( 'LEAD_CONNECTOR_PLUGIN_NAME', 'LeadConnector' );
@@ -25,7 +25,7 @@ if ( ! defined( 'LEAD_CONNECTOR_CDN_BASE_URL' ) ) {
 	define( 'LEAD_CONNECTOR_CDN_BASE_URL', 'https://widgets.leadconnectorhq.com/' );
 }
 if ( ! defined( 'LEAD_CONNECTOR_OAUTH_CLIENT_ID' ) ) {
-	define( 'LEAD_CONNECTOR_OAUTH_CLIENT_ID', '6795e754aa3b9f3863f495eb-m6dbf7pz' );
+	define( 'LEAD_CONNECTOR_OAUTH_CLIENT_ID', '6795e754aa3b9f3863f495eb-mxog4phq' );
 }
 if ( ! defined( 'LEAD_CONNECTOR_BASE_URL' ) ) {
 	define( 'LEAD_CONNECTOR_BASE_URL', 'https://rest.leadconnectorhq.com/' );

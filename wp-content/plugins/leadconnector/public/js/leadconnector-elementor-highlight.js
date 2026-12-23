@@ -222,6 +222,9 @@
   function sendToParent(payload) {
     try {
       if (window.parent && window.parent !== window) {
+        // Parent trust is enforced on the app side (preview URL origin +
+        // event.source). Avoid a plugin-side host allowlist so white-label /
+        // app.gohighlevel.com parents keep working without shipping host lists.
         window.parent.postMessage(
           Object.assign({ source: "leadconnector-elementor-iframe" }, payload),
           "*"

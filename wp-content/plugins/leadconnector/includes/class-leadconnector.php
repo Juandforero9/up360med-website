@@ -182,6 +182,11 @@ class LeadConnector {
 
 		$this->loader->add_action( 'admin_menu', $plugin_admin, 'wporg_options_page' );
 		$this->loader->add_action( 'admin_init', $plugin_admin, 'register_settings' );
+
+		// OAuth credential phase-out: reconnect notice + its per-user dismissal.
+		$this->loader->add_action( 'admin_notices', $plugin_admin, 'leadconnector_oauth_reauth_notice' );
+		$this->loader->add_action( 'admin_post_leadconnector_dismiss_reauth', $plugin_admin, 'leadconnector_dismiss_reauth_notice' );
+		$this->loader->add_action( 'admin_post_leadconnector_reauth_reconnect', $plugin_admin, 'leadconnector_reauth_reconnect' );
 		$this->loader->add_action( 'template_redirect', $plugin_admin, 'process_page_request', 1, 2 );
 
 		$this->loader->add_action( 'save_post', $plugin_admin, 'maybe_clear_all_caches', 10, 2 );

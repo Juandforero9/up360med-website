@@ -107,7 +107,13 @@ class LeadConnector_Logger {
 			return;
 		}
 
-		$this->log_file = trailingslashit( $log_dir ) . 'leadconnector-' . gmdate( 'Y-m-d' ) . '.log';
+		// Append a per-site, unguessable suffix to the filename. The directory
+		// ships index.php + .htaccess, but nginx ignores .htaccess, so on those
+		// stacks a predictable name like leadconnector-YYYY-MM-DD.log could be
+		// fetched directly. The suffix is derived from wp_salt(), so it is stable
+		// (appends keep hitting the same file) but not guessable by a visitor.
+		$log_name_suffix = substr( hash_hmac( 'sha256', 'leadconnector-log', wp_salt( 'leadconnector_log_file' ) ), 0, 16 );
+		$this->log_file  = trailingslashit( $log_dir ) . 'leadconnector-' . gmdate( 'Y-m-d' ) . '-' . $log_name_suffix . '.log';
 
 		if ( ! file_exists( $log_dir ) ) {
 			wp_mkdir_p( $log_dir );

@@ -123,6 +123,11 @@ function leadconnector_sanitize_shortcode_value( $value, $context = 'text' ) {
 		case 'url':
 			return esc_url_raw( $value );
 		case 'id':
+			// IDs are opaque alphanumeric tokens. Strip anything that could
+			// alter a URL path (`/`, `.`, `..`) so a shortcode id cannot
+			// traverse to another location's resource, e.g. the phone-pool
+			// script URL /loc/{loc}/pool/{id}/number_pool.js.
+			return preg_replace( '/[^A-Za-z0-9_-]/', '', $value );
 		case 'attr':
 			return esc_attr( $value );
 		case 'text':

@@ -44,6 +44,19 @@ const LEADCONNECTOR_OPTIONS_OAUTH_ACCESS_TOKEN          = 'oauth_access_token';
 const LEADCONNECTOR_OPTIONS_OAUTH_REFRESH_TOKEN         = 'oauth_refresh_token';
 const LEADCONNECTOR_OPTIONS_LAST_CRON_CLEAR_STARTED_AT  = 'last_cron_clear_started_at';
 
+/**
+ * OAuth credential phase-out (leaked-pair rotation).
+ * AUTH_PAIR: which credential era this site's grant belongs to — '' / 'old' (pre-rotation
+ * connection) or 'v2' (reconnected on the new pair). Sent to the backend so it can drain
+ * the old pair. REAUTH_STATE: backend's latest nudge for this site — '' / 'recommended'
+ * (soft notice) / 'required' (grant cleared, must reconnect). AUTH_VERSION: the phase-out
+ * protocol this build speaks; the backend only nudges/forces builds at or above its own
+ * minimum, so older builds are never disrupted.
+ */
+const LEADCONNECTOR_OPTIONS_AUTH_PAIR    = 'leadconnector_auth_pair';
+const LEADCONNECTOR_OPTIONS_REAUTH_STATE = 'leadconnector_reauth_state';
+const LEADCONNECTOR_AUTH_VERSION         = 2;
+
 const LEADCONNECTOR_OPTIONS_EMAIL_SMTP_ENABLED      = 'leadconnector_email_smtp_enabled';
 const LEADCONNECTOR_OPTIONS_EMAIL_SMTP_EMAIL        = 'leadconnector_email_smtp_email';
 const LEADCONNECTOR_OPTIONS_EMAIL_SMTP_PORT         = 'leadconnector_email_smtp_port';

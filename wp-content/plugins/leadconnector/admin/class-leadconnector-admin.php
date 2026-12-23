@@ -688,6 +688,140 @@ class LeadConnector_Admin {
 	}
 
 	/**
+	 * Admin notice prompting a reconnect during the OAuth credential phase-out.
+	 *
+	 * Shown only to users who can manage the connection. 'recommended' is a
+	 * dismissible soft nudge (dismissal stored per-user); 'required' means the old
+	 * grant was cleared and the site must reconnect, so it is not dismissible.
+	 *
+	 * @return void
+	 */
+	public function leadconnector_oauth_reauth_notice() {
+		if ( ! current_user_can( 'manage_options' ) ) {
+			return;
+		}
+
+		$options = get_option( LEAD_CONNECTOR_OPTION_NAME );
+		$state   = ( is_array( $options ) && isset( $options[ lead_connector_constants\LEADCONNECTOR_OPTIONS_REAUTH_STATE ] ) )
+			? (string) $options[ lead_connector_constants\LEADCONNECTOR_OPTIONS_REAUTH_STATE ]
+			: '';
+
+		if ( 'recommended' !== $state && 'required' !== $state && 'forced' !== $state ) {
+			return;
+		}
+
+		$is_recommended = ( 'recommended' === $state );
+		$is_forced      = ( 'forced' === $state );
+
+		// Only the soft nudge is dismissible; 'required' (settings locked) and 'forced'
+		// (disconnected) stay until the admin reconnects.
+		if ( $is_recommended ) {
+			$dismissed = get_user_meta( get_current_user_id(), 'leadconnector_reauth_dismissed', true );
+			if ( 'recommended' === $dismissed ) {
+				return;
+			}
+		}
+
+		// "Reconnect now" clears only the access + refresh tokens (keeping the rest
+		// of the connection) and lands on the settings page, where the admin app
+		// shows the login screen because no token is present.
+		$reconnect_url = wp_nonce_url(
+			admin_url( 'admin-post.php?action=leadconnector_reauth_reconnect' ),
+			'leadconnector_reauth_reconnect'
+		);
+
+		$heading = $is_recommended
+			? __( 'Please reconnect LeadConnector', 'leadconnector' )
+			: __( 'Action required: reconnect LeadConnector', 'leadconnector' );
+
+		if ( $is_recommended ) {
+			$message = __( 'LeadConnector has updated its Login security. Please reconnect when convenient to move to the latest secure connection.', 'leadconnector' );
+		} elseif ( $is_forced ) {
+			$message = __( 'For your security, LeadConnector has updated its Login security and this site has been disconnected. Reconnect to restore your forms, chat widget and other features.', 'leadconnector' );
+		} else {
+			// 'required' - still connected, but settings are locked until reconnect.
+			$message = __( 'For your security, LeadConnector has updated its Login security. Your settings are locked until you reconnect to the new secure connection. Your site keeps working in the meantime.', 'leadconnector' );
+		}
+
+		// Inline styles keep the notice self-contained: proper inner padding, a
+		// right margin so it aligns with page content (default admin_notices are
+		// full-bleed and look like they overflow), and border-box so padding never
+		// widens the box.
+		echo '<div class="notice ' . esc_attr( $is_recommended ? 'notice-warning' : 'notice-error' ) . ' leadconnector-reauth-notice" style="box-sizing:border-box;margin:15px 20px 15px 2px;padding:12px 16px;">';
+		echo '<p style="margin:0 0 6px;font-size:14px;line-height:1.5;"><strong>' . esc_html( $heading ) . '</strong></p>';
+		echo '<p style="margin:0 0 12px;max-width:72ch;line-height:1.5;">' . esc_html( $message ) . '</p>';
+		echo '<p style="margin:0;display:flex;align-items:center;gap:12px;flex-wrap:wrap;">';
+		echo '<a class="button button-primary" href="' . esc_url( $reconnect_url ) . '">' . esc_html__( 'Reconnect now', 'leadconnector' ) . '</a>';
+
+		if ( $is_recommended ) {
+			$dismiss_url = wp_nonce_url(
+				admin_url( 'admin-post.php?action=leadconnector_dismiss_reauth' ),
+				'leadconnector_dismiss_reauth'
+			);
+			echo '<a href="' . esc_url( $dismiss_url ) . '" style="text-decoration:none;">' . esc_html__( 'Dismiss', 'leadconnector' ) . '</a>';
+		}
+
+		echo '</p>';
+		echo '</div>';
+	}
+
+	/**
+	 * Persists a per-user dismissal of the soft ('recommended') reconnect notice.
+	 *
+	 * @return void
+	 */
+	public function leadconnector_dismiss_reauth_notice() {
+		if ( ! current_user_can( 'manage_options' ) ) {
+			wp_die(
+				esc_html__( 'You are not allowed to do this.', 'leadconnector' ),
+				'',
+				array( 'response' => 403 )
+			);
+		}
+
+		check_admin_referer( 'leadconnector_dismiss_reauth' );
+
+		update_user_meta( get_current_user_id(), 'leadconnector_reauth_dismissed', 'recommended' );
+
+		$redirect = wp_get_referer();
+		if ( ! $redirect ) {
+			$redirect = admin_url();
+		}
+		wp_safe_redirect( $redirect );
+		exit;
+	}
+
+	/**
+	 * "Reconnect now" action: clears ONLY the OAuth access + refresh tokens and
+	 * leaves every other option intact, then redirects to the settings page. With
+	 * no token present the admin app renders the login screen, so the admin can
+	 * reconnect onto the new credential pair.
+	 *
+	 * @return void
+	 */
+	public function leadconnector_reauth_reconnect() {
+		if ( ! current_user_can( 'manage_options' ) ) {
+			wp_die(
+				esc_html__( 'You are not allowed to do this.', 'leadconnector' ),
+				'',
+				array( 'response' => 403 )
+			);
+		}
+
+		check_admin_referer( 'leadconnector_reauth_reconnect' );
+
+		$options = get_option( LEAD_CONNECTOR_OPTION_NAME );
+		if ( is_array( $options ) ) {
+			$options[ lead_connector_constants\LEADCONNECTOR_OPTIONS_OAUTH_ACCESS_TOKEN ]  = '';
+			$options[ lead_connector_constants\LEADCONNECTOR_OPTIONS_OAUTH_REFRESH_TOKEN ] = '';
+			update_option( LEAD_CONNECTOR_OPTION_NAME, $options );
+		}
+
+		wp_safe_redirect( admin_url( 'admin.php?page=leadconnector-plugin' ) );
+		exit;
+	}
+
+	/**
 	 * Public API handler.
 	 * REST API call from front-end will end up here, where endpoint query param will be the action or remote API path.
 	 *
@@ -737,6 +871,32 @@ class LeadConnector_Admin {
 					'leadconnector_rest_missing_nonce',
 					__( 'This endpoint is state-changing and requires a valid X-WP-Nonce header.', 'leadconnector' ),
 					array( 'status' => 403 )
+				);
+			}
+		}
+
+		// Credential phase-out: while this site is flagged 'required' (ramp cohort) or
+		// 'forced' (hard cutoff), lock settings changes until the admin reconnects. The
+		// reconnect/disconnect auth lifecycle and the token refresh stay allowed so the
+		// site can recover and - for 'required' - keep working on the old pair.
+		$leadconnector_reauth_state_proxy = isset( $options[ lead_connector_constants\LEADCONNECTOR_OPTIONS_REAUTH_STATE ] )
+			? (string) $options[ lead_connector_constants\LEADCONNECTOR_OPTIONS_REAUTH_STATE ]
+			: '';
+		if ( in_array( $leadconnector_reauth_state_proxy, array( 'required', 'forced' ), true ) ) {
+			$leadconnector_reauth_allowed_endpoints = array(
+				'wp_validate_oauth',
+				'wp_regenerate_token',
+				'wp_disconnect',
+				'wp_validate_auth_state',
+			);
+			if (
+				in_array( $endpoint, $leadconnector_mutating_proxy_endpoints, true )
+				&& ! in_array( $endpoint, $leadconnector_reauth_allowed_endpoints, true )
+			) {
+				return new WP_Error(
+					'leadconnector_reauth_locked',
+					__( 'Settings are locked until you reconnect LeadConnector.', 'leadconnector' ),
+					array( 'status' => 423 )
 				);
 			}
 		}
@@ -844,6 +1004,34 @@ class LeadConnector_Admin {
 					'field'   => 'code',
 				);
 			}
+
+			// Defence in depth: reject malformed code/state before using them.
+			if ( ! preg_match( '/^[A-Za-z0-9_-]{1,128}$/', (string) $body->code )
+				|| ( isset( $body->state ) && ! preg_match( '/^[A-Za-z0-9]{0,64}$/', (string) $body->state ) ) ) {
+				return array(
+					'error'   => true,
+					'message' => __( 'Invalid OAuth parameters.', 'leadconnector' ),
+					'field'   => 'code',
+				);
+			}
+
+			// CSRF: the code may only be redeemed with the per-user state token
+			// this admin was issued (see leadconnector_get_oauth_state()). This
+			// stops an attacker-crafted ?code= link from silently connecting the
+			// site to the attacker's location. Single-use: consumed on any match.
+			$state_user_id  = get_current_user_id();
+			$state_key      = 'leadconnector_oauth_state_' . $state_user_id;
+			$expected_state = $state_user_id ? get_transient( $state_key ) : '';
+			$provided_state = isset( $body->state ) ? (string) $body->state : '';
+			if ( ! is_string( $expected_state ) || '' === $expected_state || ! hash_equals( $expected_state, $provided_state ) ) {
+				return array(
+					'error'   => true,
+					'message' => __( 'OAuth state validation failed. Please start the connection again.', 'leadconnector' ),
+					'field'   => 'state',
+				);
+			}
+			delete_transient( $state_key );
+
 			$token_response   = $this->leadconnector_perform_oauth_request( 'validate', $body->code );
 			$previous_options = get_option( LEAD_CONNECTOR_OPTION_NAME );
 			if ( ! is_array( $previous_options ) ) {
@@ -858,6 +1046,11 @@ class LeadConnector_Admin {
 					$previous_options[ lead_connector_constants\LEADCONNECTOR_OPTIONS_OAUTH_ACCESS_TOKEN ]  = $this->leadconnector_encrypt_string( $token_response->access_token );
 					$previous_options[ lead_connector_constants\LEADCONNECTOR_OPTIONS_OAUTH_REFRESH_TOKEN ] = $this->leadconnector_encrypt_string( $token_response->refresh_token );
 					$previous_options[ lead_connector_constants\LEADCONNECTOR_OPTIONS_LOCATION_ID ]         = leadconnector_api_prop( $token_response, 'locationId' );
+
+					// This build connects via the new client_id, so the fresh grant is on
+					// the V2 pair. Record it and clear any phase-out reconnect notice.
+					$previous_options[ lead_connector_constants\LEADCONNECTOR_OPTIONS_AUTH_PAIR ]    = 'v2';
+					$previous_options[ lead_connector_constants\LEADCONNECTOR_OPTIONS_REAUTH_STATE ] = '';
 				}
 
 				$option_saved = update_option( LEAD_CONNECTOR_OPTION_NAME, $previous_options );
@@ -1342,7 +1535,12 @@ class LeadConnector_Admin {
 				);
 			}
 			$args      = array(
-				'timeout' => 60,
+				'timeout'     => 60,
+				// The host allowlist above is checked once on $endpoint. Do not
+				// follow redirects, or an open redirect on an allowlisted host
+				// could bounce this server-side request to an internal/arbitrary
+				// URL (SSRF).
+				'redirection' => 0,
 			);
 			$response  = wp_remote_get( esc_url_raw( $endpoint ), $args );
 			$http_code = wp_remote_retrieve_response_code( $response );
@@ -1511,11 +1709,40 @@ class LeadConnector_Admin {
 
 		$leadconnector_refresh_token = $this->leadconnector_decrypt_string( $leadconnector_options[ lead_connector_constants\LEADCONNECTOR_OPTIONS_OAUTH_REFRESH_TOKEN ] );
 		$token_response              = $this->leadconnector_perform_oauth_request( 'refresh', $leadconnector_refresh_token, $leadconnector_options[ lead_connector_constants\LEADCONNECTOR_OPTIONS_LOCATION_ID ] );
+
+		// Credential phase-out: the backend may ask this site to reconnect onto the new
+		// OAuth pair so the leaked old pair can be retired.
+		//   - 'forced'      (hard cutoff, default day 49+): the backend refuses the
+		//                   refresh without contacting the OAuth server, so the grant is
+		//                   never consumed. Clear the stored tokens; the admin notice then
+		//                   prompts a reconnect.
+		//   - 'required'    (ramp window): keep the refreshed tokens (the site stays
+		//                   connected and old refresh keeps working) but record the state
+		//                   so the notice shows and settings are locked.
+		//   - 'recommended' (soft nudge): keep working, raise a dismissible notice.
+		$lc_reauth_state = '';
+		if ( isset( $token_response->lc_reauth ) && isset( $token_response->lc_reauth->state ) ) {
+			$lc_reauth_state = (string) $token_response->lc_reauth->state;
+		}
+
+		if ( 'forced' === $lc_reauth_state ) {
+			$leadconnector_options[ lead_connector_constants\LEADCONNECTOR_OPTIONS_OAUTH_ACCESS_TOKEN ]  = '';
+			$leadconnector_options[ lead_connector_constants\LEADCONNECTOR_OPTIONS_OAUTH_REFRESH_TOKEN ] = '';
+			$leadconnector_options[ lead_connector_constants\LEADCONNECTOR_OPTIONS_REAUTH_STATE ]        = 'forced';
+			update_option( LEAD_CONNECTOR_OPTION_NAME, $leadconnector_options );
+			$this->clear_all_caches();
+			return array(
+				'success'         => false,
+				'reauth_required' => true,
+			);
+		}
+
 		if ( ! isset( $token_response->response->error ) ) {
 			if ( 'Location' === leadconnector_api_prop( $token_response, 'userType' ) ) {
 				$leadconnector_options[ lead_connector_constants\LEADCONNECTOR_OPTIONS_LOCATION_ID ]         = leadconnector_api_prop( $token_response, 'locationId' );
 				$leadconnector_options[ lead_connector_constants\LEADCONNECTOR_OPTIONS_OAUTH_ACCESS_TOKEN ]  = $this->leadconnector_encrypt_string( $token_response->access_token );
 				$leadconnector_options[ lead_connector_constants\LEADCONNECTOR_OPTIONS_OAUTH_REFRESH_TOKEN ] = $this->leadconnector_encrypt_string( $token_response->refresh_token );
+				$leadconnector_options[ lead_connector_constants\LEADCONNECTOR_OPTIONS_REAUTH_STATE ]        = in_array( $lc_reauth_state, array( 'recommended', 'required' ), true ) ? $lc_reauth_state : '';
 				update_option( LEAD_CONNECTOR_OPTION_NAME, $leadconnector_options );
 			}
 		}
@@ -2002,6 +2229,34 @@ class LeadConnector_Admin {
 
 
 	/**
+	 * Per-user single-use OAuth CSRF state token.
+	 *
+	 * Handed to the admin UI, round-tripped through the OAuth `state` parameter,
+	 * and verified in wp_validate_oauth before a code is redeemed. Without it an
+	 * attacker could get a logged-in admin to open a crafted ?code=<attacker>
+	 * link and silently connect the site to the attacker's location, because the
+	 * admin's own cookie + REST nonce authorize the request. The token is bound
+	 * to the user and the attacker cannot know it.
+	 *
+	 * @return string Hex token, or '' when there is no current user.
+	 */
+	private function leadconnector_get_oauth_state() {
+		$user_id = get_current_user_id();
+		if ( ! $user_id ) {
+			return '';
+		}
+
+		$key   = 'leadconnector_oauth_state_' . $user_id;
+		$state = get_transient( $key );
+		if ( ! is_string( $state ) || '' === $state ) {
+			$state = bin2hex( random_bytes( 16 ) );
+			set_transient( $key, $state, HOUR_IN_SECONDS );
+		}
+
+		return $state;
+	}
+
+	/**
 	 * Perform an OAuth validate or refresh request against the LC services API.
 	 *
 	 * @param string      $endpoint   OAuth action: 'validate' or 'refresh'.
@@ -2030,6 +2285,21 @@ class LeadConnector_Admin {
 
 		if ( null !== $location_id && 'refresh' === $endpoint ) {
 			$final_endpoint = 'wordpress/lc-plugin/oauth/location/:locationId/refresh?locationId=' . $location_id . '&lcVersion=' . LEAD_CONNECTOR_VERSION;
+		}
+
+		// Credential phase-out signals: tell the backend which pair this grant is on
+		// (so it can drain the leaked old pair) and that this build understands the
+		// `lc_reauth` reconnect signal. Refresh only; new connections are always V2.
+		if ( 'refresh' === $endpoint ) {
+			$lc_auth_options = get_option( LEAD_CONNECTOR_OPTION_NAME );
+			$lc_auth_pair    = ( is_array( $lc_auth_options ) && ! empty( $lc_auth_options[ lead_connector_constants\LEADCONNECTOR_OPTIONS_AUTH_PAIR ] ) )
+				? $lc_auth_options[ lead_connector_constants\LEADCONNECTOR_OPTIONS_AUTH_PAIR ]
+				: 'old';
+			$final_endpoint .= '&authVersion=' . lead_connector_constants\LEADCONNECTOR_AUTH_VERSION
+				. '&authPair=' . rawurlencode( $lc_auth_pair );
+			if ( null !== $location_id && '' !== $location_id && false === strpos( $final_endpoint, 'locationId=' ) ) {
+				$final_endpoint .= '&locationId=' . rawurlencode( $location_id );
+			}
 		}
 
 		$args = array(
@@ -2431,6 +2701,10 @@ class LeadConnector_Admin {
 				'enable_text-widget' => $enabled_text_widget,
 				'proxy_url'          => wp_make_link_relative( get_rest_url( null, 'leadconnector_api/v1/proxy' ) ),
 				'nonce'              => wp_create_nonce( 'wp_rest' ),
+				// Per-user CSRF state round-tripped through the OAuth `state`
+				// parameter and verified in wp_validate_oauth (see
+				// leadconnector_get_oauth_state()).
+				'oauth_state'        => $this->leadconnector_get_oauth_state(),
 			)
 		);
 		wp_localize_script(
@@ -2634,6 +2908,32 @@ class LeadConnector_Admin {
 		);
 
 		register_post_type( lead_connector_constants\LEADCONNECTOR_CUSTOM_POST_TYPE, $args );
+
+		// Protect funnel meta. These keys are written only by the admin-gated
+		// REST proxy (wp_insert_post, manage_options). The funnel CPT uses the
+		// `page` capability_type, so an Editor can edit funnel posts; without an
+		// auth_callback they could write these keys via the REST meta API or
+		// XML-RPC custom_fields. leadconnector_funnel_tracking_code is emitted as
+		// an inline <script>, so an unauthorized write is stored XSS.
+		$funnel_meta_auth_callback = static function () {
+			return current_user_can( 'manage_options' );
+		};
+		foreach ( array(
+			'leadconnector_step_url',
+			'leadconnector_display_method',
+			'leadconnector_funnel_tracking_code',
+		) as $funnel_meta_key ) {
+			register_post_meta(
+				lead_connector_constants\LEADCONNECTOR_CUSTOM_POST_TYPE,
+				$funnel_meta_key,
+				array(
+					'type'          => 'string',
+					'single'        => true,
+					'show_in_rest'  => false,
+					'auth_callback' => $funnel_meta_auth_callback,
+				)
+			);
+		}
 
 		add_filter( 'post_row_actions', array( $this, 'leadconnector_filter_funnel_row_actions' ), 10, 2 );
 	}

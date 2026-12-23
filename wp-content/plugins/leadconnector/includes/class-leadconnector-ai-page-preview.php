@@ -16,24 +16,17 @@ if ( ! defined( 'ABSPATH' ) ) {
 }
 
 /**
- * Preview signing secret (site API key, else WP salt).
+ * Preview signing secret.
+ *
+ * Uses a dedicated WP salt, never the location API key: reusing the API key as
+ * the HMAC secret let anyone holding that key mint preview links for any draft,
+ * pending or private page. wp_salt() is site-specific and not shared with
+ * HighLevel. Tokens are minted and verified only in this plugin, so this is the
+ * only secret either side needs.
  *
  * @return string
  */
 function leadconnector_get_ai_page_preview_secret(): string {
-	$options = get_option( defined( 'LEAD_CONNECTOR_OPTION_NAME' ) ? LEAD_CONNECTOR_OPTION_NAME : 'lead_connector_plugin_options', array() );
-	if ( ! is_array( $options ) ) {
-		$options = array();
-	}
-
-	$api_key = isset( $options[ lead_connector_constants\LEADCONNECTOR_OPTIONS_API_KEY ] )
-		? trim( (string) $options[ lead_connector_constants\LEADCONNECTOR_OPTIONS_API_KEY ] )
-		: '';
-
-	if ( '' !== $api_key ) {
-		return $api_key;
-	}
-
 	return wp_salt( 'leadconnector_ai_page_preview' );
 }
 

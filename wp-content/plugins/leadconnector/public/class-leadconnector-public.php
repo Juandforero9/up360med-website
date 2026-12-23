@@ -105,9 +105,10 @@ class LeadConnector_Public {
 		// replace_custom_value_in_blocks()).
 		add_filter( 'render_block', array( $this, 'replace_custom_value_in_blocks' ), 20, 2 );
 
-		// Comments.
-		add_filter( 'comment_text', array( $this, 'replace_custom_value_placeholders' ), 20 );
-		add_filter( 'comment_excerpt', array( $this, 'replace_custom_value_placeholders' ), 20 );
+		// Comments are intentionally NOT hooked: comment bodies are
+		// visitor-authored, so substituting there would let an anonymous
+		// commenter reflect {{custom_values.*}} back and read the location's
+		// custom values.
 
 		// Elementor highlight functionality.
 		add_action( 'wp_head', array( $this, 'inject_elementor_highlight_styles' ), 999 );
@@ -251,6 +252,16 @@ class LeadConnector_Public {
 	 * @return mixed Content with placeholders replaced (values escaped).
 	 */
 	public function replace_custom_value_placeholders_in_text( $content ) {
+		// Request-derived titles (search query, 404) contain visitor-supplied
+		// text, so an anonymous visitor could put {{custom_values.KEY}} in a
+		// search like /?s={{custom_values.stripe_secret_key}} and have the
+		// "Search Results for ..." title resolve it — triggering an
+		// authenticated lookup for an arbitrary, attacker-named key and leaking
+		// its value. Never substitute there. Placeholders in real post titles /
+		// widgets on normal pages are unaffected.
+		if ( is_search() || is_404() ) {
+			return $content;
+		}
 		return $this->replace_custom_value_placeholders_internal( $content, self::CUSTOM_VALUE_CONTEXT_TEXT );
 	}
 
@@ -639,6 +650,15 @@ class LeadConnector_Public {
 	 */
 	public function replace_custom_value_in_blocks( $block_content, $block ) {
 		if ( $this->leadconnector_is_navigation_block( $block ) ) {
+			return $block_content;
+		}
+
+		// Comment blocks hold visitor-authored text. comment_text is already
+		// unhooked, but block themes render comments via render_block, so an
+		// anonymous commenter could still reflect a location's private
+		// {{custom_values.*}} back to themselves. Skip the whole core/comment-*
+		// family here too (WP-02).
+		if ( isset( $block['blockName'] ) && 0 === strpos( (string) $block['blockName'], 'core/comment' ) ) {
 			return $block_content;
 		}
 
