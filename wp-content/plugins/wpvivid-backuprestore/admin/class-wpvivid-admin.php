@@ -93,6 +93,7 @@ class WPvivid_Admin
         add_filter('wpvivid_add_log_tab_page', array($this, 'add_log_tab_page'), 10);
 
         add_action('admin_notices', array($this, 'check_wpvivid_pro_version'));
+        add_filter('wpvivid_v2_collect_warnings', array($this, 'check_wpvivid_pro_version_ex'));
         add_action('admin_notices', array($this, 'check_wpvivid_free_htaccess_rule'));
 
         add_filter('wpvivid_current_user_show_toolbar', array($this, 'current_user_show_toolbar'), 10, 2);
@@ -626,6 +627,30 @@ class WPvivid_Admin
 
     public function display()
     {
+        try
+        {
+            // Stop rendering this page if the backup directory is invalid.
+            WPvivid_Setting::get_backupdir();
+        }
+        catch (Exception $error)
+        {
+            echo '<div class="wrap">';
+            echo '<h1>'
+                . esc_html__('WPvivid Backup Plugin', 'wpvivid-backuprestore')
+                . '</h1>';
+
+            echo '<div class="notice notice-error"><p>'
+                . esc_html(
+                    'WPvivid: The backup directory is unavailable. '
+                    . $error->getMessage()
+                    . ' Please correct the local backup folder configuration.'
+                )
+                . '</p></div>';
+
+            echo '</div>';
+            return;
+        }
+
         include_once('partials/wpvivid-admin-display.php');
     }
 
@@ -958,9 +983,74 @@ class WPvivid_Admin
                         </div>
                         <?php
                     }
+                    if (version_compare($plugins[$pro_wpvivid_slug]['Version'], WPVIVID_PHPSECLIB3_MIN_PRO_VERSION, '<'))
+                    {
+                        ?>
+                        <div class="notice notice-error">
+                            <p>
+                                <?php
+                                echo esc_html(
+                                    sprintf(
+                                        __(
+                                            '%1$s has updated its bundled phpseclib library. Your current %2$s version may not work correctly with this update, affecting SFTP, Auto Migration, and encrypted database backups and restores. Please update %2$s to version %3$s or later.',
+                                            'wpvivid-backuprestore'
+                                        ),
+                                        apply_filters('wpvivid_white_label_display', 'WPvivid Backup Plugin'),
+                                        apply_filters('wpvivid_white_label_display', 'WPvivid Backup Pro'),
+                                        WPVIVID_PHPSECLIB3_MIN_PRO_VERSION
+                                    )
+                                );
+                                ?>
+                            </p>
+                        </div>
+                        <?php
+                    }
                 }
             }
         }
+    }
+
+    public function check_wpvivid_pro_version_ex($warnings)
+    {
+        if (!is_array($warnings))
+        {
+            $warnings = array();
+        }
+
+        if (is_multisite() && !is_network_admin())
+        {
+            return $warnings;
+        }
+
+        if (!defined('WPVIVID_BACKUP_PRO_VERSION'))
+        {
+            return $warnings;
+        }
+
+        if (!defined('WPVIVID_PHPSECLIB3_MIN_PRO_VERSION') || !version_compare(WPVIVID_BACKUP_PRO_VERSION, WPVIVID_PHPSECLIB3_MIN_PRO_VERSION, '<'))
+        {
+            return $warnings;
+        }
+
+        $message = sprintf(
+            __(
+                '%1$s has updated its bundled phpseclib library. Your current %2$s version may not work correctly with this update, affecting SFTP, Auto Migration, and encrypted database backups and restores. Please update %2$s to version %3$s or later.',
+                'wpvivid-backuprestore'
+            ),
+            apply_filters('wpvivid_white_label_display', 'WPvivid Backup Plugin'),
+            apply_filters('wpvivid_white_label_display', 'WPvivid Backup Pro'),
+            WPVIVID_PHPSECLIB3_MIN_PRO_VERSION
+        );
+
+        $warnings[] = array(
+            'type'        => 'error',
+            'code'        => 'wpvivid_phpseclib3_pro_version',
+            'message'     => $message,
+            'allow_html'  => false,
+            'dismissible' => false,
+        );
+
+        return $warnings;
     }
 
     public function check_wpvivid_free_htaccess_rule()
@@ -972,6 +1062,17 @@ class WPvivid_Admin
             if (!isset($dir['path']))
             {
                 $dir = WPvivid_Setting::set_default_local_option();
+            }
+
+            // Refuse invalid stored paths before deleting or rewriting protection files.
+            try
+            {
+                WPvivid_Setting::validate_child_directory(WP_CONTENT_DIR, $dir['path']);
+                WPvivid_Setting::validate_content_directory($dir['path'] . '/wpvivid_log/error');
+            }
+            catch (Exception $error)
+            {
+                return;
             }
 
             $wpvivid_backup_dir_htaccess = WP_CONTENT_DIR.DIRECTORY_SEPARATOR.$dir['path'].DIRECTORY_SEPARATOR.'.htaccess';
@@ -1030,6 +1131,12 @@ class WPvivid_Admin
         global $wpvivid_plugin;
 
         $loglist=$wpvivid_plugin->get_log_list_ex();
+        if (!empty($loglist['log_directory_error']))
+        {
+            echo '<div class="notice notice-error"><p>';
+            esc_html_e('The log directory is invalid or unavailable. Please restore valid log directory settings before continuing.', 'wpvivid-backuprestore');
+            echo '</p></div>';
+        }
         $remoteslist=WPvivid_Setting::get_all_remote_options();
         $default_remote_storage='';
         foreach ($remoteslist['remote_selected'] as $value)

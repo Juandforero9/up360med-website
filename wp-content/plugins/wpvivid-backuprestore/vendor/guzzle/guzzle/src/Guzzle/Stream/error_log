@@ -1,4 +1,0 @@
-[24-Sep-2026 19:44:46 America/Bogota] PHP Fatal error:  Uncaught Error: Interface "Guzzle\Stream\StreamInterface" not found in /home1/andrea41/public_html/wp-content/plugins/wpvivid-backuprestore/vendor/guzzle/guzzle/src/Guzzle/Stream/Stream.php:10
-Stack trace:
-#0 {main}
-  thrown in /home1/andrea41/public_html/wp-content/plugins/wpvivid-backuprestore/vendor/guzzle/guzzle/src/Guzzle/Stream/Stream.php on line 10

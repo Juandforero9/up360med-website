@@ -460,10 +460,19 @@ if(!class_exists('TypeAdapterFactory'))
 
         public function __construct ($dbHandler)
         {
+            if (defined('Pdo\\Mysql::ATTR_USE_BUFFERED_QUERY'))
+            {
+                $use_buffered_query_attr = constant('Pdo\\Mysql::ATTR_USE_BUFFERED_QUERY');
+            }
+            else
+            {
+                $use_buffered_query_attr = PDO::MYSQL_ATTR_USE_BUFFERED_QUERY;
+            }
+
             $pdoSettingsDefault = array(
                 PDO::ATTR_PERSISTENT => true,
                 PDO::ATTR_ERRMODE => PDO::ERRMODE_WARNING,
-                PDO::MYSQL_ATTR_USE_BUFFERED_QUERY => false
+                $use_buffered_query_attr => false
             );
 
             $this->dbHandler = $dbHandler;
@@ -1914,10 +1923,19 @@ class WPvividTypeAdapterMysql extends WPvividTypeAdapterFactory
 
     public function __construct ($dbHandler)
     {
+        if (defined('Pdo\\Mysql::ATTR_USE_BUFFERED_QUERY'))
+        {
+            $use_buffered_query_attr = constant('Pdo\\Mysql::ATTR_USE_BUFFERED_QUERY');
+        }
+        else
+        {
+            $use_buffered_query_attr = PDO::MYSQL_ATTR_USE_BUFFERED_QUERY;
+        }
+
         $pdoSettingsDefault = array(
             PDO::ATTR_PERSISTENT => true,
             PDO::ATTR_ERRMODE => PDO::ERRMODE_WARNING,
-            PDO::MYSQL_ATTR_USE_BUFFERED_QUERY => false
+            $use_buffered_query_attr => false
         );
 
         $this->dbHandler = $dbHandler;

@@ -1,4 +1,0 @@
-[24-Sep-2026 19:44:46 America/Bogota] PHP Fatal error:  Uncaught Error: Class "WPvividMonolog\TestCase" not found in /home1/andrea41/public_html/wp-content/plugins/wpvivid-backuprestore/vendor/monolog/monolog/tests/Monolog/Handler/SwiftMailerHandlerTest.php:17
-Stack trace:
-#0 {main}
-  thrown in /home1/andrea41/public_html/wp-content/plugins/wpvivid-backuprestore/vendor/monolog/monolog/tests/Monolog/Handler/SwiftMailerHandlerTest.php on line 17

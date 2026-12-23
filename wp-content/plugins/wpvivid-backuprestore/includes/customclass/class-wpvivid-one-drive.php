@@ -727,6 +727,11 @@ class WPvivid_one_drive extends WPvivid_Remote
             $except_code=array(200,201,202,204,206);
         }
 
+        $ca=WPvivid_Setting::get_ca_bundle();
+        if ($ca === false) {
+            return array('result' => WPVIVID_FAILED, 'error' => 'No readable CA bundle is available.');
+        }
+
         $curl = curl_init();
         $curl_options = array(
             CURLOPT_URL			=> $url,
@@ -737,9 +742,10 @@ class WPvivid_one_drive extends WPvivid_Remote
             CURLOPT_CONNECTTIMEOUT => $timeout,
             CURLOPT_RETURNTRANSFER => true,
             CURLOPT_AUTOREFERER    => true,
-            CURLOPT_SSL_VERIFYPEER => true
+            CURLOPT_SSL_VERIFYPEER => true,
+            CURLOPT_SSL_VERIFYHOST => 2,
+            CURLOPT_CAINFO => $ca,
         );
-        $curl_options[CURLOPT_CAINFO] = WPVIVID_PLUGIN_DIR.'/vendor/guzzle/guzzle/src/Guzzle/Http/Resources/cacert.pem';
         $curl_options[CURLOPT_FOLLOWLOCATION] = true;
         curl_setopt_array($curl, $curl_options);
         $result = curl_exec($curl);
@@ -750,7 +756,10 @@ class WPvivid_one_drive extends WPvivid_Remote
             curl_close($curl);
             if($http_code==401)
             {
-                $this->refresh_token();
+                $ret=$this->refresh_token();
+                if ($ret['result'] === WPVIVID_FAILED) {
+                    return $ret;
+                }
                 $ret=$this->remote_get_download_backup($url,$downloaded_start,$downloaded_end,$decode,$timeout,$except_code);
                 return $ret;
             }
@@ -803,10 +812,16 @@ class WPvivid_one_drive extends WPvivid_Remote
             $refresh_token=$this->options['token']['refresh_token'];
         }
 
+        $ca=WPvivid_Setting::get_ca_bundle();
+        if ($ca === false) {
+            return array('result' => WPVIVID_FAILED, 'error' => 'No readable CA bundle is available.');
+        }
+
         $args['method']='POST';
         $args['wpvivid_refresh_token']=1;
         $args['timeout']=15;
-        $args['sslverify']=FALSE;
+        $args['sslverify']=true;
+        $args['sslcertificates']=$ca;
         $args['body']=array( 'wpvivid_refresh_token' => '1', 'refresh_token' => $refresh_token);
         $response=wp_remote_post('https://auth.wpvivid.com/onedrive_v2/',$args);
         if(!is_wp_error($response) && ($response['response']['code'] == 200))
@@ -1130,9 +1145,16 @@ class WPvivid_one_drive extends WPvivid_Remote
 
     private function upload_loop($url,$file_handle,&$uploaded,&$upload_end,$upload_size,$file_size,$task_id,$callback,$retry_count=0)
     {
+        $ca=WPvivid_Setting::get_ca_bundle();
+        if ($ca === false) {
+            return array('result' => WPVIVID_FAILED, 'error' => 'No readable CA bundle is available.');
+        }
+
         $curl = curl_init();
 
-        curl_setopt($curl, CURLOPT_SSL_VERIFYPEER, false);
+        curl_setopt($curl, CURLOPT_SSL_VERIFYPEER, true);
+        curl_setopt($curl, CURLOPT_SSL_VERIFYHOST, 2);
+        curl_setopt($curl, CURLOPT_CAINFO, $ca);
         curl_setopt($curl, CURLOPT_CONNECTTIMEOUT, 60);
         curl_setopt($curl, CURLOPT_TIMEOUT, 60);
         curl_setopt($curl, CURLOPT_RETURNTRANSFER, true);
@@ -1169,6 +1191,13 @@ class WPvivid_one_drive extends WPvivid_Remote
         global $wpvivid_plugin;
 
         $response=curl_exec($curl);
+        if ($response === false && in_array(curl_errno($curl), array(51, 60, 77, 83, 90, 91), true)) {
+            $error = curl_error($curl);
+            if (PHP_VERSION_ID < 80500) {
+                curl_close($curl);
+            }
+            return array('result' => WPVIVID_FAILED, 'error' => $error);
+        }
 
         $http_code = curl_getinfo($curl,CURLINFO_HTTP_CODE);
 

@@ -782,21 +782,65 @@ class Wpvivid_Google_drive extends WPvivid_Remote
 
                 if (is_wp_error($result))
                 {
-                    return array('result' => WPVIVID_SUCCESS,'data' => false);
+                    return array('result' => WPVIVID_FAILED, 'error'  => 'Google Drive token refresh request failed: ' . $result->get_error_message());
                 }
-                else
+
+                $http_code = (int) wp_remote_retrieve_response_code($result);
+
+                if ($http_code < 200 || $http_code >= 300)
                 {
-                    $token = wp_remote_retrieve_body($result);
-                    $token = json_decode($token, true);
-                    if(!is_null($token))
-                    {
-                        $client->setAccessToken($token);
-                    }
-                    else
-                    {
-                        return array('result' => WPVIVID_SUCCESS,'data' => false);
-                    }
+                    return array(
+                        'result' => WPVIVID_FAILED,
+                        'error'  => 'Google Drive token refresh failed. HTTP status: ' .
+                            $http_code
+                    );
                 }
+
+                $token = json_decode(wp_remote_retrieve_body($result), true);
+                if (json_last_error() !== JSON_ERROR_NONE || !is_array($token))
+                {
+                    return array(
+                        'result' => WPVIVID_FAILED,
+                        'error'  => 'Google Drive token refresh failed: invalid JSON response.'
+                    );
+                }
+                if (
+                    isset($token['error']) ||
+                    !isset($token['access_token']) ||
+                    !is_string($token['access_token']) ||
+                    trim($token['access_token']) === '' ||
+                    !isset($token['expires_in']) ||
+                    !is_numeric($token['expires_in']) ||
+                    (int) $token['expires_in'] <= 30
+                )
+                {
+                    return array(
+                        'result' => WPVIVID_FAILED,
+                        'error'  => 'Google Drive token refresh failed: the response does not contain a valid access token and expiry.'
+                    );
+                }
+
+                if (!isset($token['created']))
+                {
+                    $token['created'] = time();
+                }
+                elseif (!is_numeric($token['created']))
+                {
+                    return array(
+                        'result' => WPVIVID_FAILED,
+                        'error'  => 'Google Drive token refresh failed: invalid token creation time.'
+                    );
+                }
+
+                if ((int) $token['created'] + (int) $token['expires_in'] - 30 < time())
+                {
+                    return array(
+                        'result' => WPVIVID_FAILED,
+                        'error'  => 'Google Drive token refresh failed: the returned token has already expired.'
+                    );
+                }
+
+                $client->setAccessToken($token);
 
                 $remote_options=WPvivid_Setting::get_remote_option($this->options['id']);
                 $this->options['token']=json_decode(wp_json_encode($token),1);
@@ -967,7 +1011,15 @@ class Wpvivid_Google_drive extends WPvivid_Remote
             $ref=$this->check_token($client, $service);
             if($ref['result']!==WPVIVID_SUCCESS)
             {
-                $wpvivid_plugin->wpvivid_log->WriteLog('refresh token failed, error: '.json_encode($ref),'notice');
+                if (isset($handle) && is_resource($handle))
+                {
+                    fclose($handle);
+                }
+
+                $client->setDefer(false);
+
+                $wpvivid_plugin->wpvivid_log->WriteLog('Refresh token failed: ' . $ref['error'], 'notice');
+
                 return $ref;
             }
 
@@ -1030,21 +1082,65 @@ class Wpvivid_Google_drive extends WPvivid_Remote
 
                 if (is_wp_error($result))
                 {
-                    return array('result' => WPVIVID_SUCCESS,'data' => false);
+                    return array('result' => WPVIVID_FAILED, 'error'  => 'Google Drive token refresh request failed: ' . $result->get_error_message());
                 }
-                else
+
+                $http_code = (int) wp_remote_retrieve_response_code($result);
+
+                if ($http_code < 200 || $http_code >= 300)
                 {
-                    $token = wp_remote_retrieve_body($result);
-                    $token = json_decode($token, true);
-                    if(!is_null($token))
-                    {
-                        $client->setAccessToken($token);
-                    }
-                    else
-                    {
-                        return array('result' => WPVIVID_SUCCESS,'data' => false);
-                    }
+                    return array(
+                        'result' => WPVIVID_FAILED,
+                        'error'  => 'Google Drive token refresh failed. HTTP status: ' .
+                            $http_code
+                    );
                 }
+
+                $token = json_decode(wp_remote_retrieve_body($result), true);
+                if (json_last_error() !== JSON_ERROR_NONE || !is_array($token))
+                {
+                    return array(
+                        'result' => WPVIVID_FAILED,
+                        'error'  => 'Google Drive token refresh failed: invalid JSON response.'
+                    );
+                }
+                if (
+                    isset($token['error']) ||
+                    !isset($token['access_token']) ||
+                    !is_string($token['access_token']) ||
+                    trim($token['access_token']) === '' ||
+                    !isset($token['expires_in']) ||
+                    !is_numeric($token['expires_in']) ||
+                    (int) $token['expires_in'] <= 30
+                )
+                {
+                    return array(
+                        'result' => WPVIVID_FAILED,
+                        'error'  => 'Google Drive token refresh failed: the response does not contain a valid access token and expiry.'
+                    );
+                }
+
+                if (!isset($token['created']))
+                {
+                    $token['created'] = time();
+                }
+                elseif (!is_numeric($token['created']))
+                {
+                    return array(
+                        'result' => WPVIVID_FAILED,
+                        'error'  => 'Google Drive token refresh failed: invalid token creation time.'
+                    );
+                }
+
+                if ((int) $token['created'] + (int) $token['expires_in'] - 30 < time())
+                {
+                    return array(
+                        'result' => WPVIVID_FAILED,
+                        'error'  => 'Google Drive token refresh failed: the returned token has already expired.'
+                    );
+                }
+
+                $client->setAccessToken($token);
 
                 $remote_options=WPvivid_Setting::get_remote_option($this->options['id']);
                 $this->options['token']=json_decode(wp_json_encode($token),1);

@@ -1512,6 +1512,19 @@ function wpvivid_backuppage_add_page_restore()
             }
         }
 
+        var wpvivid_free_restore_token = '';
+
+        function wpvivid_restore_access_denied(xhr)
+        {
+            if (xhr.status !== 403) return false;
+            wpvivid_restoring = false;
+            wpvivid_restore_unlock();
+            jQuery('#wpvivid_restore_progress').hide();
+            jQuery('#wpvivid_restore_' + m_restore_type + 'btn').css({'pointer-events':'auto','opacity':'1'});
+            alert(<?php echo wp_json_encode(__('Restore authorization failed. Check the restore task before retrying.', 'wpvivid-backuprestore')); ?>);
+            return true;
+        }
+
         function wpvivid_init_restore()
         {
             var ajax_data = {
@@ -1527,6 +1540,7 @@ function wpvivid_backuppage_add_page_restore()
 
                     if (jsonarray.result === 'success')
                     {
+                        wpvivid_free_restore_token = jsonarray.restore_token;
                         wpvivid_do_restore();
                     }
                     else
@@ -1558,6 +1572,7 @@ function wpvivid_backuppage_add_page_restore()
         {
             var ajax_data = {
                 'action':'wpvivid_do_restore_2',
+                'restore_token':wpvivid_free_restore_token,
                 'wpvivid_restore':'1'
             };
             wpvivid_post_request(ajax_data, function(data)
@@ -1567,6 +1582,7 @@ function wpvivid_backuppage_add_page_restore()
                 }, 1000);
             }, function(XMLHttpRequest, textStatus, errorThrown)
             {
+                if (wpvivid_restore_access_denied(XMLHttpRequest)) return;
                 wpvivid_get_restore_progress();
             });
         }
@@ -1575,6 +1591,7 @@ function wpvivid_backuppage_add_page_restore()
         {
             var ajax_data = {
                 'action':'wpvivid_get_restore_progress_2',
+                'restore_token':wpvivid_free_restore_token,
                 'wpvivid_restore':'1'
             };
             wpvivid_post_request(ajax_data, function(data)
@@ -1624,6 +1641,7 @@ function wpvivid_backuppage_add_page_restore()
                 }
             }, function(XMLHttpRequest, textStatus, errorThrown)
             {
+                if (wpvivid_restore_access_denied(XMLHttpRequest)) return;
                 setTimeout(function(){
                     wpvivid_get_restore_progress();
                 }, 2000);
@@ -1634,6 +1652,7 @@ function wpvivid_backuppage_add_page_restore()
         {
             var ajax_data = {
                 'action':'wpvivid_finish_restore_2',
+                'restore_token':wpvivid_free_restore_token,
                 'wpvivid_restore':'1'
             };
             wpvivid_post_request(ajax_data, function(data)
@@ -1651,6 +1670,7 @@ function wpvivid_backuppage_add_page_restore()
                 //wpvivid_restoring = false;
             }, function(XMLHttpRequest, textStatus, errorThrown)
             {
+                if (wpvivid_restore_access_denied(XMLHttpRequest)) return;
                 wpvivid_restore_unlock();
                 alert("<?php esc_html_e('Restore completed successfully.', 'wpvivid-backuprestore'); ?>");
                 location.reload();
@@ -1672,6 +1692,7 @@ function wpvivid_backuppage_add_page_restore()
         {
             var ajax_data = {
                 'action':'wpvivid_restore_failed_2',
+                'restore_token':wpvivid_free_restore_token,
                 'wpvivid_restore':'1'
             };
 
@@ -1691,6 +1712,7 @@ function wpvivid_backuppage_add_page_restore()
 
             }, function(XMLHttpRequest, textStatus, errorThrown)
             {
+                if (wpvivid_restore_access_denied(XMLHttpRequest)) return;
                 jQuery('#wpvivid_restore_progress').hide();
                 //jQuery('#wpvivid_restore_log').hide();
                 //jQuery('#wpvivid_restore_box').hide();
@@ -2314,13 +2336,14 @@ function wpvivid_backuppage_add_progress_module(){
         <div style="clear: both;"></div>
     </div>
     <script>
-        jQuery('#wpvivid_postbox_backup_percent').on("click", "input", function(){
-            if(jQuery(this).attr('id') === 'wpvivid_backup_cancel_btn'){
-                wpvivid_cancel_backup();
-            }
-            if(jQuery(this).attr('id') === 'wpvivid_backup_log_btn'){
-                wpvivid_read_log('wpvivid_view_backup_task_log');
-            }
+        jQuery(document).on('click', '#wpvivid_postbox_backup_percent #wpvivid_backup_cancel_btn, #wpvivid_upload_backup_percent #wpvivid_backup_cancel_btn', function(event) {
+            event.preventDefault();
+            wpvivid_cancel_backup();
+        });
+
+        jQuery(document).on('click', '#wpvivid_postbox_backup_percent #wpvivid_backup_log_btn', function(event) {
+            event.preventDefault();
+            wpvivid_read_log('wpvivid_view_backup_task_log');
         });
             
         function wpvivid_cancel_backup()
@@ -2396,7 +2419,22 @@ function wpvivid_backuppage_add_backup_module(){
 }
 
 function wpvivid_backup_module_add_descript(){
-    $backupdir=WPvivid_Setting::get_backupdir();
+    try
+    {
+        $backupdir = WPvivid_Setting::get_backupdir();
+    }
+    catch (Exception $error)
+    {
+        echo '<div class="notice notice-error inline"><p>'
+            . esc_html(
+                'WPvivid: The backup directory is unavailable. '
+                . $error->getMessage()
+                . ' Please correct the local backup folder setting.'
+            )
+            . '</p></div>';
+
+        return;
+    }
     ?>
     <div style="font-size: 14px; padding: 8px 12px; margin: 0; line-height: 1.4; font-weight: 600;">
         <span style="margin-right: 5px;"><?php esc_html_e( 'Back Up Manually','wpvivid-backuprestore'); ?></span>

@@ -312,9 +312,40 @@ class WPvivid
 
 	public function init_pclzip_tmp_folder()
     {
-        if (!defined('PCLZIP_TEMPORARY_DIR')) {
-            $backupdir=WPvivid_Setting::get_backupdir();
-            define( 'PCLZIP_TEMPORARY_DIR', WP_CONTENT_DIR.DIRECTORY_SEPARATOR.$backupdir.DIRECTORY_SEPARATOR );
+        if (defined('PCLZIP_TEMPORARY_DIR'))
+        {
+            return;
+        }
+
+        try
+        {
+            $backupdir = WPvivid_Setting::get_backupdir();
+            define('PCLZIP_TEMPORARY_DIR', WP_CONTENT_DIR . DIRECTORY_SEPARATOR . $backupdir . DIRECTORY_SEPARATOR);
+        }
+        catch (Exception $error)
+        {
+            $message = 'WPvivid: The backup directory is unavailable. '
+                . $error->getMessage()
+                . ' Please check the local backup folder setting '
+                . 'and directory permissions.';
+
+            $show_notice = function () use ($message)
+            {
+                if (!current_user_can('manage_options'))
+                {
+                    return;
+                }
+
+                echo '<div class="notice notice-error"><p>'
+                    . esc_html($message)
+                    . '</p></div>';
+            };
+
+            add_action('admin_notices', $show_notice);
+            add_action('network_admin_notices', $show_notice);
+
+            // Do not configure an invalid temporary directory.
+            return;
         }
     }
 
@@ -1324,15 +1355,18 @@ class WPvivid
 
         if($zip_method=='ziparchive')
         {
-            $general_setting=WPvivid_Setting::get_setting(true, "");
-            $backup_folder = $general_setting['options']['wpvivid_local_setting']['path'];
+            $backup_folder = WPvivid_Setting::get_backupdir();
             $backup_path=WP_CONTENT_DIR.DIRECTORY_SEPARATOR.$backup_folder.DIRECTORY_SEPARATOR;
             $file_path=$backup_path.$file_name;
 
             $zip_object=new ZipArchive();
-            $zip_object->open($file_path);
+            if ($zip_object->open($file_path) !== true)
+            {
+                return false;
+            }
 
             $json=$zip_object->getFromName('wpvivid_package_info.json');
+            $zip_object->close();
             if($json !== false)
             {
                 $json = json_decode($json, 1);
@@ -1356,8 +1390,7 @@ class WPvivid
                 include_once WPVIVID_PLUGIN_DIR . '/includes/class-wpvivid-zipclass.php';
             $zip=new WPvivid_ZipClass();
 
-            $general_setting=WPvivid_Setting::get_setting(true, "");
-            $backup_folder = $general_setting['options']['wpvivid_local_setting']['path'];
+            $backup_folder = WPvivid_Setting::get_backupdir();
             $backup_path=WP_CONTENT_DIR.DIRECTORY_SEPARATOR.$backup_folder.DIRECTORY_SEPARATOR;
             $file_path=$backup_path.$file_name;
 
@@ -2481,6 +2514,11 @@ class WPvivid
         }
     }
     public function flush($txt, $from_mainwp=false) {
+        if (defined('WP_CLI') && WP_CLI)
+        {
+            return;
+        }
+
         if(!$from_mainwp) {
             $ret['result'] = 'success';
             $ret['task_id'] = $txt;
@@ -3990,7 +4028,7 @@ class WPvivid
             $raw_file_name = sanitize_text_field(wp_unslash($_POST['file_name']));
             $file_name = basename($raw_file_name);
 
-            if ($raw_file_name === '' || $raw_file_name !== $file_name || !preg_match('/\A[a-zA-Z0-9._-]+\z/', $file_name))
+            if ($raw_file_name === '' || $raw_file_name !== $file_name || !preg_match('/\A[a-zA-Z0-9._~-]+\z/', $file_name))
             {
                 echo wp_json_encode(array(
                     'result' => WPVIVID_FAILED,
@@ -4743,11 +4781,8 @@ class WPvivid
             die();
         };
         try {
-            $dir = WPvivid_Setting::get_option('wpvivid_local_setting');
-
-            if (!isset($dir['path'])) {
-                $dir = WPvivid_Setting::set_default_local_option();
-            }
+            // Resolve stored settings through the validated backup directory getter.
+            $dir = array('path' => WPvivid_Setting::get_backupdir());
 
             if (!is_dir(WP_CONTENT_DIR . DIRECTORY_SEPARATOR . $dir['path'])) {
                 @mkdir(WP_CONTENT_DIR . DIRECTORY_SEPARATOR . $dir['path'], 0777, true);
@@ -5050,11 +5085,11 @@ class WPvivid
         }
         catch (Exception $e)
         {
-            $ret['log_path'] = $log_dir = WPvivid_tools::GetSaveLogFolder();
-            $dir = WPvivid_Setting::get_backupdir();
-            $ret['old_files_path'] = WP_CONTENT_DIR . DIRECTORY_SEPARATOR . $dir . DIRECTORY_SEPARATOR . WPVIVID_DEFAULT_ROLLBACK_DIR;
-            $dir = WP_CONTENT_DIR . DIRECTORY_SEPARATOR . $dir;
-            $ret['junk_path'] = $dir;
+            // Keep the settings page available when stored directories are invalid.
+            // Do not resolve the same invalid directory again inside the error handler.
+            $ret['log_path'] = '';
+            $ret['old_files_path'] = '';
+            $ret['junk_path'] = '';
             $ret['sum_size'] = '0';
             $ret['log_dir_size'] = '0';
             $ret['backup_cache_size'] = '0';
@@ -5598,6 +5633,9 @@ class WPvivid
         die();
     }
 
+    /**
+     * @throws \Exception When a backup directory is invalid or cannot be moved.
+     */
     public function wpvivid_set_general_setting($setting_data, $setting, $options)
     {
         $setting_data['wpvivid_common_setting']['backup_params'] = $setting['backup_params'];
@@ -5656,16 +5694,33 @@ class WPvivid
             $setting_data['wpvivid_email_setting']['email_enable'] = $setting['email_enable'];
         }
 
-        $setting['path']=esc_attr($setting['path']);
-        $setting_data['wpvivid_local_setting']['path'] = $setting['path'];
-
-        if($options['options']['wpvivid_local_setting']['path'] !== $setting['path'])
+        $new_name = $setting['path'];
+        $new_path = WPvivid_Setting::validate_child_directory(
+            WP_CONTENT_DIR,
+            $new_name
+        );
+        $old_name = isset($options['options']['wpvivid_local_setting']['path']) ? $options['options']['wpvivid_local_setting']['path'] : WPVIVID_DEFAULT_BACKUP_DIR;
+        if ($old_name === '')
         {
-            if(file_exists(WP_CONTENT_DIR.DIRECTORY_SEPARATOR.$options['options']['wpvivid_local_setting']['path']))
+            $old_name = WPVIVID_DEFAULT_BACKUP_DIR;
+        }
+        if ($old_name !== $new_name)
+        {
+            $old_path = WPvivid_Setting::validate_child_directory(
+                WP_CONTENT_DIR,
+                $old_name
+            );
+
+            // Move the old directory only when the new directory does not exist.
+            if (!file_exists($new_path) && file_exists($old_path))
             {
-                @rename(WP_CONTENT_DIR.DIRECTORY_SEPARATOR.$options['options']['wpvivid_local_setting']['path'], WP_CONTENT_DIR.DIRECTORY_SEPARATOR.$setting['path']);
+                if (!@rename($old_path, $new_path))
+                {
+                    throw new Exception('Failed to move the backup directory.');
+                }
             }
         }
+        $setting_data['wpvivid_local_setting']['path'] = $new_name;
 
         $setting_data['wpvivid_local_setting']['save_local'] = $options['options']['wpvivid_local_setting']['save_local'];
 
@@ -5827,7 +5882,6 @@ class WPvivid
             return $ret;
         }
 
-        //
         if(!isset($data['restore_max_execution_time']))
         {
             $ret['error']=__('The value of \'PHP scripts execution timeout for restore\' can\'t be empty.', 'wpvivid-backuprestore');
@@ -6002,18 +6056,22 @@ class WPvivid
             }
         }
 
-        //
-
-        if(!isset($data['path']))
+        if (!isset($data['path']) || !is_string($data['path']))
         {
             $ret['error']=__('The local storage path is required.', 'wpvivid-backuprestore');
+            return $ret;
         }
 
-        $data['path']=sanitize_text_field($data['path']);
-
-        if(empty($data['path']))
+        try
         {
-            $ret['error']=__('The local storage path is required.', 'wpvivid-backuprestore');
+            WPvivid_Setting::validate_child_directory(
+                WP_CONTENT_DIR,
+                $data['path']
+            );
+        }
+        catch (Exception $error)
+        {
+            $ret['error'] = $error->getMessage();
             return $ret;
         }
 
@@ -6425,7 +6483,17 @@ class WPvivid
         }
 
         $log=new WPvivid_Log();
-        $dir=$log->GetSaveLogFolder();
+        try
+        {
+            $dir=$log->GetSaveLogFolder();
+        }
+        catch (Exception $error)
+        {
+            // Listing logs must not prevent the settings page from loading.
+            // Do not read, create or fall back to another directory on failure.
+            $ret['log_directory_error'] = true;
+            return $ret;
+        }
         $files=array();
         $handler=opendir($dir);
         $regex='#^wpvivid.*_log.txt#';
@@ -7202,13 +7270,13 @@ class WPvivid
     }
 
     public function wpvivid_get_remote_directory($out_of_date_remote){
-        $out_of_date=$this->_get_out_of_date_info();
+        $remote_options = WPvivid_Setting::get_remote_options();
         $out_of_date_remote='There is no path for remote storage, please set it up first.';
 
-        if($out_of_date['remote_options'] !== false)
+        if($remote_options !== false)
         {
             $out_of_date_remote_temp = array();
-            foreach ($out_of_date['remote_options'] as $value)
+            foreach ($remote_options as $value)
             {
                 $out_of_date_remote=apply_filters('wpvivid_get_out_of_date_remote',$out_of_date_remote, $value);
                 $value['type']=apply_filters('wpvivid_storage_provider_tran', $value['type']);

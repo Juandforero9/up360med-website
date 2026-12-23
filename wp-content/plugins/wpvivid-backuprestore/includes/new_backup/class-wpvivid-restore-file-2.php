@@ -942,6 +942,11 @@ function wpvivid_function_pre_extract_callback_2($p_event, &$p_header)
         return 0;
     }
 
+    if (WPvivid_Setting::is_sqlite_object_cache_file($p_header['filename']))
+    {
+        return 0;
+    }
+
     if(strpos($p_header['filename'], $content_path.'object-cache.php')!==false)
     {
         return 0;

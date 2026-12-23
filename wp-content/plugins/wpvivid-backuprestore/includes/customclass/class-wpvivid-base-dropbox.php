@@ -237,17 +237,23 @@ class Dropbox_Base{
             $access_token=$this -> access_token;
         }
 
+        $ca=WPvivid_Setting::get_ca_bundle();
+        if ($ca === false) {
+            return array('error_summary' => 'No readable CA bundle is available.');
+        }
+
+        $curl_options = array(
+            CURLOPT_POST => true,
+            CURLOPT_RETURNTRANSFER => true,
+            CURLOPT_HTTPHEADER => array_merge($headers, array('Authorization: Bearer ' . $access_token)),
+            CURLOPT_POSTFIELDS => $data,
+            CURLOPT_SSL_VERIFYPEER => true,
+            CURLOPT_SSL_VERIFYHOST => 2,
+            CURLOPT_CAINFO => $ca,
+        );
+
         $ch = curl_init($endpoint);
-        array_push($headers, "Authorization: Bearer " . $access_token);
-
-        curl_setopt($ch, CURLOPT_POST, TRUE);
-        curl_setopt($ch, CURLOPT_RETURNTRANSFER, 1);
-        curl_setopt($ch, CURLOPT_HTTPHEADER, $headers);
-        curl_setopt($ch, CURLOPT_POSTFIELDS, $data);
-        curl_setopt($ch, CURLOPT_SSL_VERIFYPEER, false);
-
-        //todo delete this code
-//        curl_setopt($ch,CURLOPT_PROXY, '127.0.0.1:1080');
+        curl_setopt_array($ch, $curl_options);
         $r = curl_exec($ch);
         $chinfo = curl_getinfo($ch);
         $error = curl_error($ch);
@@ -256,20 +262,19 @@ class Dropbox_Base{
         }
 
         if($r === false){
-            $r['error_summary'] = $error;
+            $r = array('error_summary' => $error);
         }else{
             if($chinfo['http_code'] === 401)
             {
                 $ret=$this->check_token();
                 if($ret['result']=='success')
                 {
+                    $access_token = isset($this->option['is_encrypt']) && $this->option['is_encrypt'] == 1
+                        ? base64_decode($this->access_token)
+                        : $this->access_token;
+                    $curl_options[CURLOPT_HTTPHEADER] = array_merge($headers, array('Authorization: Bearer ' . $access_token));
                     $ch = curl_init($endpoint);
-                    array_push($headers, "Authorization: Bearer " . $access_token);
-
-                    curl_setopt($ch, CURLOPT_POST, TRUE);
-                    curl_setopt($ch, CURLOPT_RETURNTRANSFER, 1);
-                    curl_setopt($ch, CURLOPT_HTTPHEADER, $headers);
-                    curl_setopt($ch, CURLOPT_POSTFIELDS, $data);
+                    curl_setopt_array($ch, $curl_options);
                     $r = curl_exec($ch);
                     $chinfo = curl_getinfo($ch);
                     $error = curl_error($ch);
@@ -278,7 +283,7 @@ class Dropbox_Base{
                     }
                     if($r === false)
                     {
-                        $r['error_summary'] = $error;
+                        $r = array('error_summary' => $error);
                     }
                     else
                     {
@@ -330,9 +335,15 @@ class Dropbox_Base{
             $refresh_token=$this -> refresh_token;
         }
 
+        $ca=WPvivid_Setting::get_ca_bundle();
+        if ($ca === false) {
+            return array('result' => WPVIVID_FAILED, 'error' => 'No readable CA bundle is available.');
+        }
+
         $options=array();
         $options['timeout']=30;
-        $options['sslverify']=FALSE;
+        $options['sslverify']=true;
+        $options['sslcertificates']=$ca;
         $params = array(
             'client_id' => self::API_ID,
             'refresh_token' => $refresh_token,
@@ -340,9 +351,7 @@ class Dropbox_Base{
         );
         $url = 'https://auth.wpvivid.com/dropbox_v3/?';
         $url .= http_build_query($params,'','&');
-
         $request = wp_remote_request( $url,$options);
-
         if(!is_wp_error($request) && ($request['response']['code'] == 200))
         {
             $json= wp_remote_retrieve_body($request);

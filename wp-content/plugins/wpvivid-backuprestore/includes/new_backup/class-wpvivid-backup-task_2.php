@@ -398,6 +398,10 @@ class WPvivid_Backup_Task_2
             $exclude_regex[]='#^'.preg_quote($this -> transfer_path(WP_CONTENT_DIR).'/'.WPVIVID_UPLOADS_ISO_DIR, '/').'#';
         }
 
+        foreach (WPvivid_Setting::get_sqlite_object_cache_files() as $file)
+        {
+            $exclude_regex[] = '#^'.preg_quote($this->transfer_path($file), '#').'$#D';
+        }
         return $exclude_regex;
     }
 
@@ -611,7 +615,7 @@ class WPvivid_Backup_Task_2
 
     public function update_task()
     {
-        wp_cache_flush();
+        WPvivid_Setting::clean_task_list_cache();
         $default = array();
         $tasks = get_option('wpvivid_task_list', $default);
         if(array_key_exists ($this->task_id, $tasks))
@@ -973,9 +977,7 @@ class WPvivid_Backup_Task_2
 
     public function transfer_path($path)
     {
-        $path = str_replace('\\','/',$path);
-        $values = explode('/',$path);
-        return implode('/',$values);
+        return wp_normalize_path($path);
     }
 
     public function get_backup_root($backup_type)
@@ -1632,8 +1634,24 @@ class WPvivid_Backup_Task_2
             $use_pclzip=true;
         }
 
+        $zip_name = $this->get_zip_file($backup_type);
 
-        $zip_file_name=$path.$this->get_zip_file($backup_type);
+        if ($zip_name === false || $zip_name === '')
+        {
+            $zip_name = $this->add_zip_file($backup_type);
+            $wpvivid_plugin->wpvivid_log->WriteLog('Resume backup: created next ZIP package. file: '. $zip_name, 'notice');
+        }
+
+        if (!is_string($zip_name) || $zip_name === '')
+        {
+            return array(
+                'result' => 'failed',
+                'error' => 'Unable to determine the ZIP filename when resuming backup.'
+            );
+        }
+
+        $zip_file_name = $path.$zip_name;
+
         $json=array();
         $json=$this->get_json_info($backup_type,$json);
 
@@ -2048,7 +2066,26 @@ class WPvivid_Backup_Task_2
             $use_pclzip=true;
         }
 
-        $zip_file_name=$path.$this->get_zip_file($backup_type);
+        $zip_name = $this->get_zip_file($backup_type);
+
+        if ($zip_name === false || $zip_name === '')
+        {
+            // The previous ZIP was marked finished before the request
+            // stopped, but the next ZIP was not saved.
+            $zip_name = $this->add_zip_file($backup_type);
+            $wpvivid_plugin->wpvivid_log->WriteLog('Resume backup: created next ZIP package. file: '.$zip_name, 'notice');
+        }
+
+        if (!is_string($zip_name) || $zip_name === '')
+        {
+            return array(
+                'result' => 'failed',
+                'error' => 'Unable to determine the ZIP filename when resuming backup.'
+            );
+        }
+
+        $zip_file_name = $path.$zip_name;
+
         $json=array();
         $json=$this->get_json_info($backup_type,$json);
         $eof=false;
@@ -2238,6 +2275,7 @@ class WPvivid_Backup_Task_2
         {
             $this->task['jobs'][$this->current_job]['mysql_dump_files'][]=$name_file_name;
             $this->task['jobs'][$this->current_job]['mysql_file_index']++;
+            $this->task['status']['resume_count']=0;
             $this->update_task();
         }
     }
@@ -2860,27 +2898,27 @@ class WPvivid_Backup_Task_2
 
             $resume_time=time()+60;
 
-            $b=wp_schedule_single_event($resume_time,'wpvivid_clean_backup_data_event_2',array($this->task_id));
+            $b=wp_schedule_single_event($resume_time,'wpvivid_clean_backup_2_data_event',array($this->task_id));
 
             if($b===false)
             {
-                $timestamp = wp_next_scheduled('wpvivid_clean_backup_data_event_2',array($this->task_id));
+                $timestamp = wp_next_scheduled('wpvivid_clean_backup_2_data_event',array($this->task_id));
 
                 if($timestamp!==false)
                 {
                     $resume_time=max($resume_time,$timestamp+10*60+10);
-                    wp_schedule_single_event($resume_time,'wpvivid_clean_backup_data_event_2',array($this->task_id));
+                    wp_schedule_single_event($resume_time,'wpvivid_clean_backup_2_data_event',array($this->task_id));
                 }
             }
 
-            $timestamp =wp_next_scheduled('wpvivid_task_monitor_event',array($this->task_id));
+            $timestamp =wp_next_scheduled('wpvivid_task_monitor_event_2',array($this->task_id));
             if($timestamp!==false)
             {
-                wp_unschedule_event($timestamp,'wpvivid_task_monitor_event',array($this->task_id));
+                wp_unschedule_event($timestamp,'wpvivid_task_monitor_event_2',array($this->task_id));
             }
-            wp_cache_flush();
+            WPvivid_Setting::clean_task_list_cache();
             WPvivid_taskmanager::delete_task($this->task_id);
-            wp_cache_flush();
+            WPvivid_Setting::clean_task_list_cache();
 
             $this->wpvivid_check_clear_litespeed_rule();
 

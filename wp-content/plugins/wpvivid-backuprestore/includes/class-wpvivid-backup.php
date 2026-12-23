@@ -96,6 +96,10 @@ class WPvivid_Backup_Task
             $exclude_regex[]='#^'.preg_quote($this->transfer_path(get_theme_root()), '/').'#';
         }
 
+        foreach (WPvivid_Setting::get_sqlite_object_cache_files() as $file)
+        {
+            $exclude_regex[] = '#^'.preg_quote($this->transfer_path($file), '#').'$#D';
+        }
         return $exclude_regex;
     }
 
@@ -2471,7 +2475,7 @@ class WPvivid_Backup_Item
         if (!is_string($file_name) ||
             $file_name === '' ||
             basename($file_name) !== $file_name ||
-            preg_match('/\A[a-zA-Z0-9._-]+\z/', $file_name) !== 1)
+            preg_match('/\A[a-zA-Z0-9._~-]+\z/', $file_name) !== 1)
         {
             return false;
         }

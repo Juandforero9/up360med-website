@@ -783,12 +783,22 @@ class WPvivid_Dropbox extends WPvivid_Remote
         return $remote;
     }
 
-    public function revoke($id){
-        $upload_options = WPvivid_Setting::get_option('wpvivid_upload_setting');
-        if(array_key_exists($id,$upload_options) && $upload_options[$id] == WPVIVID_REMOTE_DROPBOX){
-            $dropbox = new Dropbox_Base($upload_options);
-            $dropbox -> revoke();
+    public function revoke($id)
+    {
+        $options = WPvivid_Setting::get_remote_option($id);
+
+        if (!isset($options['type']) || $options['type'] !== WPVIVID_REMOTE_DROPBOX) {
+            return;
         }
+
+        $dropbox = new Dropbox_Base($options);
+        $ret = $dropbox->check_token();
+
+        if ($ret['result'] === 'failed') {
+            return;
+        }
+
+        $dropbox->revoke();
     }
 
     public function wpvivid_get_out_of_date_dropbox($out_of_date_remote, $remote)
