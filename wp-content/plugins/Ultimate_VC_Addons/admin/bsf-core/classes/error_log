@@ -1,0 +1,6 @@
+[24-Sep-2026 19:44:45 America/Bogota] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home1/andrea41/public_html/wp-content/plugins/Ultimate_VC_Addons/admin/bsf-core/classes/class-bsf-core-update.php:45
+Stack trace:
+#0 /home1/andrea41/public_html/wp-content/plugins/Ultimate_VC_Addons/admin/bsf-core/classes/class-bsf-core-update.php(34): BSF_Core_Update->__construct()
+#1 /home1/andrea41/public_html/wp-content/plugins/Ultimate_VC_Addons/admin/bsf-core/classes/class-bsf-core-update.php(77): BSF_Core_Update::get_instance()
+#2 {main}
+  thrown in /home1/andrea41/public_html/wp-content/plugins/Ultimate_VC_Addons/admin/bsf-core/classes/class-bsf-core-update.php on line 45

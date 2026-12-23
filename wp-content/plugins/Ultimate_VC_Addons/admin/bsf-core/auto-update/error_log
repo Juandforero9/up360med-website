@@ -1,0 +1,4 @@
+[24-Sep-2026 19:44:45 America/Bogota] PHP Fatal error:  Uncaught Error: Call to undefined function add_action() in /home1/andrea41/public_html/wp-content/plugins/Ultimate_VC_Addons/admin/bsf-core/auto-update/admin-functions.php:152
+Stack trace:
+#0 {main}
+  thrown in /home1/andrea41/public_html/wp-content/plugins/Ultimate_VC_Addons/admin/bsf-core/auto-update/admin-functions.php on line 152
