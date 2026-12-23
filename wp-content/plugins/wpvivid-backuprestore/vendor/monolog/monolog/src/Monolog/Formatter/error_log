@@ -1,0 +1,4 @@
+[24-Sep-2026 19:44:46 America/Bogota] PHP Fatal error:  Uncaught Error: Interface "WPvividMonolog\Formatter\FormatterInterface" not found in /home1/andrea41/public_html/wp-content/plugins/wpvivid-backuprestore/vendor/monolog/monolog/src/Monolog/Formatter/MongoDBFormatter.php:21
+Stack trace:
+#0 {main}
+  thrown in /home1/andrea41/public_html/wp-content/plugins/wpvivid-backuprestore/vendor/monolog/monolog/src/Monolog/Formatter/MongoDBFormatter.php on line 21
