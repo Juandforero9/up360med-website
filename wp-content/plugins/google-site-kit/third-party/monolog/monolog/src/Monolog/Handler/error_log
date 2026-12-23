@@ -1,0 +1,12 @@
+[24-Sep-2026 19:44:45 America/Bogota] PHP Fatal error:  Uncaught Error: Class "Google\Site_Kit_Dependencies\Monolog\Handler\AbstractProcessingHandler" not found in /home1/andrea41/public_html/wp-content/plugins/google-site-kit/third-party/monolog/monolog/src/Monolog/Handler/TestHandler.php:72
+Stack trace:
+#0 {main}
+  thrown in /home1/andrea41/public_html/wp-content/plugins/google-site-kit/third-party/monolog/monolog/src/Monolog/Handler/TestHandler.php on line 72
+[24-Sep-2026 19:44:45 America/Bogota] PHP Fatal error:  Uncaught Error: Class "Google\Site_Kit_Dependencies\Monolog\Handler\AbstractProcessingHandler" not found in /home1/andrea41/public_html/wp-content/plugins/google-site-kit/third-party/monolog/monolog/src/Monolog/Handler/TelegramBotHandler.php:33
+Stack trace:
+#0 {main}
+  thrown in /home1/andrea41/public_html/wp-content/plugins/google-site-kit/third-party/monolog/monolog/src/Monolog/Handler/TelegramBotHandler.php on line 33
+[24-Sep-2026 19:44:45 America/Bogota] PHP Fatal error:  Uncaught Error: Class "Google\Site_Kit_Dependencies\Monolog\Handler\AbstractSyslogHandler" not found in /home1/andrea41/public_html/wp-content/plugins/google-site-kit/third-party/monolog/monolog/src/Monolog/Handler/SyslogUdpHandler.php:24
+Stack trace:
+#0 {main}
+  thrown in /home1/andrea41/public_html/wp-content/plugins/google-site-kit/third-party/monolog/monolog/src/Monolog/Handler/SyslogUdpHandler.php on line 24
