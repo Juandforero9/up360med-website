@@ -2,42 +2,725 @@
 # This file is distributed under the same license as the Plugins - Site Kit by Google &#8211; Analytics, Search Console, AdSense, Speed - Stable (latest release) package.
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2026-06-02 08:59:50+0000\n"
+"PO-Revision-Date: 2026-12-16 10:23:30+0000\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: GlotPress/4.0.3\n"
+"X-Generator: GlotPress/4.1.0\n"
 "Language: es\n"
 "Project-Id-Version: Plugins - Site Kit by Google &#8211; Analytics, Search Console, AdSense, Speed - Stable (latest release)\n"
 
-#: includes/Modules/Reader_Revenue_Manager.php:599
+#: includes/Modules/Analytics_4/Measurement_Protocol/Measurement_Protocol_Secret.php:319
+msgid "You need Editor access to this Google Analytics property to complete this step."
+msgstr "Necesitas acceso de editor a esta propiedad de Google Analytics para completar este paso."
+
+#: includes/Modules/Analytics_4/Measurement_Protocol/Measurement_Protocol_Secret.php:248
+msgid "Site Kit couldn’t save the Measurement Protocol secret for the connected Google Analytics web data stream. Reload the page and try again."
+msgstr "Site Kit no ha podido guardar el secreto de Measurement Protocol del flujo de datos web de Google Analytics conectado. Recarga la página e inténtalo de nuevo."
+
+#: includes/Modules/Analytics_4/Benchmarking/Response_Builder.php:486
+msgid "Analytics returned fewer reports than Site Kit asked for."
+msgstr "Analytics ha devuelto menos informes de los que Site Kit había pedido."
+
+#: includes/Modules/Analytics_4.php:1334
+msgid "You’ll need to grant Site Kit permission to create a Measurement Protocol secret on your behalf."
+msgstr "Tendrás que conceder a Site Kit permiso para crear un secreto de Measurement Protocol en tu nombre."
+
+#: includes/Modules/Analytics_4.php:1324
+msgid "You’ll need to grant Site Kit permission to acknowledge user data collection for this Analytics property on your behalf."
+msgstr "Tendrás que conceder a Site Kit permiso para confirmar la recopilación de datos de usuario de esta propiedad de Analytics en tu nombre."
+
+#: includes/Modules/Analytics_4/Measurement_Protocol/Measurement_Protocol_Secret.php:164
+msgid "No connected Google Analytics web data stream."
+msgstr "No hay ningún flujo de datos web de Google Analytics conectado."
+
+#: includes/Modules/Analytics_4/Datapoints/AI_Insight_Reader.php:105
+msgid "The insight could not be generated."
+msgstr "No se ha podido generar la información valiosa."
+
+#: includes/Modules/Analytics_4/Datapoints/AI_Insight_Reader.php:72
+#: dist/assets/js/googlesitekit-modules-analytics-4-d0576e00f2bde3a78cfa.js:9
+msgid "Site Kit received a generated insight it can’t read."
+msgstr "Site Kit ha recibido una información valiosa generada que no puede leer."
+
+#: includes/Modules/Analytics_4/Datapoints/AI_Insight_Datapoint.php:226
+msgid "Site Kit couldn’t get the generated insight."
+msgstr "Site Kit no ha podido recibir la información valiosa generada."
+
+#: includes/Modules/Analytics_4/Datapoints/AI_Insight_Datapoint.php:182
+msgid "Site Kit couldn’t refresh the access token for the generated insight."
+msgstr "Site Kit no ha podido actualizar el token de acceso de la información valiosa generada."
+
+#: includes/Modules/Analytics_4/Datapoints/AI_Insight_Datapoint.php:171
+msgid "Site Kit couldn’t authenticate the request for the generated insight."
+msgstr "Site Kit no ha podido identificar la solicitud de la información valiosa generada."
+
+#: includes/Core/User_Surveys/REST_User_Surveys_Controller.php:350
+msgid "Why the Site Kit service had no survey to send, empty for a survey it sent."
+msgstr "Por qué el servicio Site Kit no tenía ninguna encuesta que enviar, vacío para una encuesta que envió."
+
+#: includes/Core/User_Surveys/REST_User_Surveys_Controller.php:345
+msgid "Questions and completion screens of the survey, in the format of the Site Kit service."
+msgstr "Pantallas de finalización y preguntas de la encuesta, en el formato del servicio de Site Kit."
+
+#: includes/Core/User_Surveys/REST_User_Surveys_Controller.php:331
+msgid "Session of the survey, which each survey event sends back."
+msgstr "Sesión de la encuesta, que devuelve cada evento de encuesta."
+
+#: includes/Core/User_Surveys/REST_User_Surveys_Controller.php:327
+msgid "ID of the survey."
+msgstr "ID de la encuesta."
+
+#: includes/Core/User_Surveys/REST_User_Surveys_Controller.php:323
+msgid "The first survey in the queue of the current user, as the Site Kit service sent it, or null where the queue is empty."
+msgstr "La primera encuesta en la cola del usuario actual, tal como la ha enviado el servicio de Site Kit, o nula si la cola está vacía."
+
+#: includes/Core/User_Surveys/REST_User_Surveys_Controller.php:318
+msgid "The survey to show the current user next."
+msgstr "La encuesta que se mostrará a continuación al usuario actual."
+
+#: includes/Core/User_Surveys/REST_User_Surveys_Controller.php:301
+msgid "Reply of the Site Kit service to a survey event."
+msgstr "Respuesta del servicio de Site Kit a un evento de encuesta."
+
+#: includes/Core/User_Surveys/REST_User_Surveys_Controller.php:241
+msgid "The user clicked the follow-up link of a completion screen, with its completion ordinal."
+msgstr "El usuario ha hecho clic en el enlace de seguimiento de una pantalla de finalización, con su ordinal de finalización."
+
+#: includes/Core/User_Surveys/REST_User_Surveys_Controller.php:237
+msgid "The survey showed a completion screen, with its completion ordinal."
+msgstr "La encuesta ha mostrado una pantalla de finalización con su ordinal de finalización."
+
+#: includes/Core/User_Surveys/REST_User_Surveys_Controller.php:233
+msgid "The user answered a question, with the question ordinal and the answer."
+msgstr "El usuario ha respondido a una pregunta, con el ordinal de la pregunta y la respuesta."
+
+#: includes/Core/User_Surveys/REST_User_Surveys_Controller.php:229
+msgid "The user closed the survey."
+msgstr "El usuario ha cerrado la encuesta."
+
+#: includes/Core/User_Surveys/REST_User_Surveys_Controller.php:225
+msgid "The survey appeared on the screen."
+msgstr "La encuesta ha aparecido en la pantalla."
+
+#: includes/Core/User_Surveys/REST_User_Surveys_Controller.php:218
+msgid "The event, keyed by its type, such as survey_shown."
+msgstr "El evento, identificado por su tipo, como survey_shown."
+
+#: includes/Core/User_Surveys/REST_User_Surveys_Controller.php:210
+#: includes/Core/User_Surveys/REST_User_Surveys_Controller.php:339
+msgid "Token of the survey session."
+msgstr "Token de la sesión de la encuesta."
+
+#: includes/Core/User_Surveys/REST_User_Surveys_Controller.php:204
+#: includes/Core/User_Surveys/REST_User_Surveys_Controller.php:335
+msgid "ID of the survey session."
+msgstr "ID de la sesión de la encuesta."
+
+#: includes/Core/User_Surveys/REST_User_Surveys_Controller.php:199
+msgid "Session of the survey the event belongs to."
+msgstr "Sesión de la encuesta a la que pertenece el evento."
+
+#: includes/Core/User_Surveys/REST_User_Surveys_Controller.php:194
+msgid "The survey event to send."
+msgstr "El evento de encuesta que enviar."
+
+#: includes/Core/User_Surveys/REST_User_Surveys_Controller.php:151
+msgid "Seconds before this trigger can show a survey again. Zero, or leaving it out, sets no timeout."
+msgstr "Segundos que deben transcurrir antes de que este activador pueda volver a mostrar una encuesta. Si se indica un valor de cero o se deja en blanco, no se define ningún tiempo de espera."
+
+#: includes/Core/User_Surveys/REST_User_Surveys_Controller.php:145
+msgid "ID of the trigger."
+msgstr "ID del activador."
+
+#: includes/Core/User_Surveys/REST_User_Surveys_Controller.php:140
+msgid "The trigger of a survey to show."
+msgstr "El activador de una encuesta que mostrar."
+
+#: includes/Core/User_Input/REST_User_Input_Controller.php:250
+msgid "Answers to the user input questions, by question."
+msgstr "Respuestas a las preguntas de entrada del usuario, por pregunta."
+
+#: includes/Core/User_Input/REST_User_Input_Controller.php:240
+msgid "Login name of that user, or false where that user no longer exists."
+msgstr "Nombre de inicio de sesión de ese usuario, o «falso» si ese usuario ya no existe."
+
+#: includes/Core/User_Input/REST_User_Input_Controller.php:236
+msgid "Avatar URL of that user."
+msgstr "URL del avatar de ese usuario."
+
+#: includes/Core/User_Input/REST_User_Input_Controller.php:232
+msgid "The user who answered a site question, where that is another user. Only a user who can list users gets it."
+msgstr "El usuario que ha contestado a una pregunta del sitio, cuando es otro usuario. Solo lo obtiene un usuario que puede mostrar usuarios."
+
+#: includes/Core/User_Input/REST_User_Input_Controller.php:228
+msgid "ID of the user who answered a site question."
+msgstr "ID de usuario que ha contestado a una pregunta del sitio."
+
+#: includes/Core/User_Input/REST_User_Input_Controller.php:223
+msgid "Whether the answer is for the whole site or for the current user alone."
+msgstr "Indica si la respuesta es para todo el sitio o solo para el usuario actual."
+
+#: includes/Core/User_Input/REST_User_Input_Controller.php:216
+msgid "Values picked as the answer."
+msgstr "Valores elegidos como respuesta."
+
+#: includes/Core/User_Input/REST_User_Input_Controller.php:212
+msgid "Answer to the question."
+msgstr "Respuesta a la pregunta."
+
+#: includes/Core/User_Input/REST_User_Input_Controller.php:182
+msgid "Values picked as the answer to the question."
+msgstr "Valores elegidos como respuesta a la pregunta."
+
+#: includes/Core/User_Input/REST_User_Input_Controller.php:175
+msgid "Answers to save, by question."
+msgstr "Respuestas que guardar, por pregunta."
+
+#: includes/Core/User_Input/REST_User_Input_Controller.php:170
+msgid "User input answers to save."
+msgstr "Respuestas de entrada de usuario que guardar."
+
+#: includes/Core/User/REST_Initial_Setup_Controller.php:165
+msgid "Whether the current user answered the site purpose question of the initial setup, or null where the setup never set it."
+msgstr "Indica si el usuario actual ha respondido a la pregunta sobre el propósito del sitio de la configuración inicial, o «nulo» si la configuración nunca lo ha definido."
+
+#: includes/Core/User/REST_Initial_Setup_Controller.php:161
+msgid "Whether the current user finished the Analytics step of the initial setup, or null where the setup never set it."
+msgstr "Indica si el usuario actual ha completado el paso de Analytics de la configuración inicial, o «nulo» si la configuración nunca lo ha definido."
+
+#: includes/Core/User/REST_Initial_Setup_Controller.php:156
+msgid "Initial setup settings of the current user."
+msgstr "Ajustes de la configuración inicial del usuario actual."
+
+#: includes/Core/User/REST_Initial_Setup_Controller.php:127
+msgid "Whether the current user finished the Analytics step of the initial setup."
+msgstr "Indica si el usuario actual ha completado el paso de Analytics de la configuración inicial."
+
+#: includes/Core/User/REST_Initial_Setup_Controller.php:123
+msgid "Whether the current user answered the site purpose question of the initial setup."
+msgstr "Indica si el usuario actual ha respondido a la pregunta sobre el propósito del sitio de la configuración inicial."
+
+#: includes/Core/User/REST_Initial_Setup_Controller.php:116
+msgid "Initial setup settings of the current user. Each one left out keeps its saved value."
+msgstr "Ajustes de la configuración inicial del usuario actual. Cada uno de los que se dejen fuera conservará su valor guardado."
+
+#: includes/Core/User/REST_Initial_Setup_Controller.php:111
+msgid "Initial setup settings to save."
+msgstr "Ajustes de la configuración inicial que guardar."
+
+#: includes/Core/User/REST_Email_Reporting_Controller.php:243
+msgid "Unix time of the next email report, for the frequency of the current user."
+msgstr "Tiempo Unix del siguiente informe por correo electrónico, según la frecuencia del usuario actual."
+
+#: includes/Core/User/REST_Email_Reporting_Controller.php:238
+msgid "The next email report of the current user."
+msgstr "El siguiente informe por correo electrónico del usuario actual."
+
+#: includes/Core/User/REST_Email_Reporting_Controller.php:216
+msgid "How often the current user gets an email report."
+msgstr "Frecuencia con la que el usuario actual recibe un informe por correo electrónico."
+
+#: includes/Core/User/REST_Email_Reporting_Controller.php:207
+msgid "Email report settings of the current user."
+msgstr "Ajustes de informes por correo electrónico del usuario actual."
+
+#: includes/Core/User/REST_Email_Reporting_Controller.php:158
+#: includes/Core/User/REST_Email_Reporting_Controller.php:212
+msgid "Whether the current user gets email reports."
+msgstr "Indica si el usuario actual recibe informes por correo electrónico."
+
+#: includes/Core/User/REST_Email_Reporting_Controller.php:149
+msgid "How often to send the current user an email report."
+msgstr "Frecuencia con la que enviar un informe por correo electrónico al usuario actual."
+
+#: includes/Core/User/REST_Email_Reporting_Controller.php:142
+msgid "Email report settings of the current user. Each one left out keeps its saved value."
+msgstr "Ajustes de informes por correo electrónico del usuario actual. Cada uno de los que se dejen fuera conservará su valor guardado."
+
+#: includes/Core/User/REST_Email_Reporting_Controller.php:137
+msgid "Email report settings to save."
+msgstr "Ajustes de informes por correo electrónico que guardar."
+
+#: includes/Core/User/REST_Conversion_Reporting_Controller.php:165
+msgid "Unix time at which the current user dismissed the callout about lost conversion events, or 0 where the user has not."
+msgstr "Tiempo Unix en el que el usuario actual ha descartado el texto destacado sobre los eventos de conversión perdidos, o «0» en el caso de que el usuario no lo haya hecho."
+
+#: includes/Core/User/REST_Conversion_Reporting_Controller.php:161
+msgid "Unix time at which the current user dismissed the callout about new conversion events, or 0 where the user has not."
+msgstr "Tiempo Unix en el que el usuario actual ha descartado el texto destacado sobre los nuevos eventos de conversión, o «0» en el caso de que el usuario no lo haya hecho."
+
+#: includes/Core/User/REST_Conversion_Reporting_Controller.php:156
+msgid "Conversion reporting settings of the current user."
+msgstr "Ajustes de informes de conversión del usuario actual."
+
+#: includes/Core/User/REST_Conversion_Reporting_Controller.php:127
+msgid "Unix time at which the current user dismissed the callout about lost conversion events."
+msgstr "Tiempo Unix en el que el usuario actual ha descartado el texto destacado sobre los eventos de conversión perdidos."
+
+#: includes/Core/User/REST_Conversion_Reporting_Controller.php:123
+msgid "Unix time at which the current user dismissed the callout about new conversion events."
+msgstr "Tiempo Unix en el que el usuario actual ha descartado el texto destacado sobre los nuevos eventos de conversión."
+
+#: includes/Core/User/REST_Conversion_Reporting_Controller.php:116
+msgid "Conversion reporting settings of the current user. Each one left out keeps its saved value."
+msgstr "Ajustes de informes de conversión del usuario actual. Cada uno de los que se dejen fuera conservará su valor guardado."
+
+#: includes/Core/User/REST_Conversion_Reporting_Controller.php:111
+msgid "Conversion reporting settings to save."
+msgstr "Ajustes de los informes de conversión que guardar."
+
+#: includes/Core/User/REST_Audience_Settings_Controller.php:176
+msgid "Whether the current user hid the audience segmentation section of the dashboard."
+msgstr "Indica si el usuario actual ha ocultado la sección de segmentación de la audiencia del escritorio."
+
+#: includes/Core/User/REST_Audience_Settings_Controller.php:169
+msgid "Resource names of the audiences the current user picked, or null where none is set."
+msgstr "Nombres de recurso de las audiencias que ha elegido el usuario actual, o «nulo» si no se ha definido ninguno."
+
+#: includes/Core/User/REST_Audience_Settings_Controller.php:164
+msgid "Audience settings of the current user."
+msgstr "Ajustes de audiencia del usuario actual."
+
+#: includes/Core/User/REST_Audience_Settings_Controller.php:135
+#: includes/Core/User/REST_Audience_Settings_Controller.php:180
+msgid "Whether the current user has picked audiences at least once."
+msgstr "Indica si el usuario actual ha elegido audiencias al menos una vez."
+
+#: includes/Core/User/REST_Audience_Settings_Controller.php:131
+msgid "Whether to hide the audience segmentation section of the dashboard."
+msgstr "Indica si se debe ocultar la sección de segmentación de la audiencia del escritorio."
+
+#: includes/Core/User/REST_Audience_Settings_Controller.php:124
+msgid "Resource names of the audiences to show."
+msgstr "Nombres de recurso de las audiencias que mostrar."
+
+#: includes/Core/User/REST_Audience_Settings_Controller.php:117
+msgid "Audience settings of the current user. Each one left out keeps its saved value."
+msgstr "Ajustes de audiencia del usuario actual. Cada uno de los que se dejen fuera conservará su valor guardado."
+
+#: includes/Core/User/REST_Audience_Settings_Controller.php:112
+msgid "Audience settings to save."
+msgstr "Ajustes de audiencia que guardar."
+
+#: includes/Core/Tracking/REST_Tracking_Consent_Controller.php:136
+msgid "Whether the current user shares anonymous usage data to help improve Site Kit."
+msgstr "Indica si el usuario actual comparte datos de uso anónimos para ayudar a mejorar Site Kit."
+
+#: includes/Core/Tracking/REST_Tracking_Consent_Controller.php:131
+msgid "Tracking consent of the current user to save."
+msgstr "Consentimiento de seguimiento del usuario actual que guardar."
+
+#: includes/Core/REST_API/Schema/Success_Schema.php:38
+msgid "Whether the request succeeded."
+msgstr "Indica si la solicitud se ha realizado correctamente."
+
+#: includes/Core/REST_API/Schema/Success_Schema.php:33
+msgid "A reply that says the request succeeded."
+msgstr "Una respuesta que afirma que la solicitud se ha realizado correctamente."
+
+#: includes/Core/REST_API/Schema/String_List_Schema.php:33
+msgid "A list of strings."
+msgstr "Una lista de cadenas."
+
+#: includes/Core/REST_API/Schema/On_Off_Setting_Schema.php:38
+msgid "Whether the setting is on."
+msgstr "Indica si el ajuste está activado."
+
+#: includes/Core/REST_API/Schema/On_Off_Setting_Schema.php:33
+msgid "A setting that is on or off."
+msgstr "Un ajuste que está activado o desactivado."
+
+#: includes/Core/REST_API/Schema/Expirable_Items_Schema.php:37
+msgid "Unix time at which the item expires."
+msgstr "Tiempo Unix en el que caduca el elemento."
+
+#: includes/Core/REST_API/Schema/Expirable_Items_Schema.php:33
+msgid "Expirable items of the current user, by slug."
+msgstr "Elementos que caducan del usuario actual, por slug."
+
+#: includes/Core/REST_API/Schema/Dismissed_Prompts_Schema.php:44
+msgid "Number of times the current user dismissed the prompt."
+msgstr "Número de veces que el usuario actual ha descartado el mensaje."
+
+#: includes/Core/REST_API/Schema/Dismissed_Prompts_Schema.php:40
+msgid "Unix time at which the dismissal expires, or 0 where it never expires."
+msgstr "Tiempo Unix en el que caduca el descarte, o «0» cuando no caduca nunca."
+
+#: includes/Core/REST_API/Schema/Dismissed_Prompts_Schema.php:33
+msgid "Prompts the current user dismissed, by slug."
+msgstr "Mensajes que ha descartado el usuario actual, por slug."
+
+#: includes/Core/Prompts/REST_Prompts_Controller.php:133
+msgid "Seconds until the dismissal expires. Zero or less dismisses the prompt permanently."
+msgstr "Segundos hasta que caduque el descarte. Si se introduce un valor igual o inferior a cero, el mensaje se descartará de forma permanente."
+
+#: includes/Core/Prompts/REST_Prompts_Controller.php:127
+msgid "Slug of the prompt."
+msgstr "Slug del mensaje."
+
+#: includes/Core/Prompts/REST_Prompts_Controller.php:122
+msgid "The prompt to dismiss."
+msgstr "El mensaje que se va a descartar."
+
+#: includes/Core/Key_Metrics/REST_Key_Metrics_Controller.php:202
+msgid "Whether the current user hid the key metrics section of the dashboard."
+msgstr "Indica si el usuario actual ha ocultado la sección de métricas clave del escritorio."
+
+#: includes/Core/Key_Metrics/REST_Key_Metrics_Controller.php:195
+msgid "Slugs of the key metric widgets the current user picked."
+msgstr "Slugs de los widgets de métricas clave que ha elegido el usuario actual."
+
+#: includes/Core/Key_Metrics/REST_Key_Metrics_Controller.php:161
+msgid "Slugs of the key metric widgets to show."
+msgstr "Slugs de los widgets de métricas clave que mostrar."
+
+#: includes/Core/Key_Metrics/REST_Key_Metrics_Controller.php:156
+msgid "Whether to hide the key metrics section of the dashboard."
+msgstr "Indica si se debe ocultar la sección de métricas clave del escritorio."
+
+#: includes/Core/Key_Metrics/REST_Key_Metrics_Controller.php:151
+#: includes/Core/Key_Metrics/REST_Key_Metrics_Controller.php:190
+msgid "Key metrics settings of the current user."
+msgstr "Ajustes de las métricas clave del usuario actual."
+
+#: includes/Core/Key_Metrics/REST_Key_Metrics_Controller.php:146
+msgid "Key metrics settings to save."
+msgstr "Ajustes de las métricas clave que guardar."
+
+#: includes/Core/Feature_Tours/REST_Feature_Tours_Controller.php:119
+msgid "Slug of the feature tour."
+msgstr "Slug del recorrido de las funciones."
+
+#: includes/Core/Feature_Tours/REST_Feature_Tours_Controller.php:114
+msgid "The feature tour to dismiss."
+msgstr "El recorrido de funciones que descartar."
+
+#: includes/Core/Expirables/REST_Expirable_Items_Controller.php:133
+msgid "Seconds until the item expires."
+msgstr "Segundos hasta que caduque el elemento."
+
+#: includes/Core/Expirables/REST_Expirable_Items_Controller.php:118
+msgid "The items to set an expiration timer for."
+msgstr "Los elementos para los que establecer un temporizador para su caducidad."
+
+#: includes/Core/Dismissals/REST_Dismissals_Controller.php:169
+msgid "Seconds until the dismissal expires. Zero or less dismisses the item permanently."
+msgstr "Segundos hasta que caduque el descarte. Si el valor es cero o menos, el elemento se descarta de forma permanente."
+
+#: includes/Core/Dismissals/REST_Dismissals_Controller.php:163
+#: includes/Core/Expirables/REST_Expirable_Items_Controller.php:127
+msgid "Slug of the item."
+msgstr "Slug del elemento."
+
+#: includes/Core/Dismissals/REST_Dismissals_Controller.php:158
+msgid "The item to dismiss."
+msgstr "El elemento que descartar."
+
+#: includes/Core/Dismissals/REST_Dismissals_Controller.php:126
+msgid "Slugs of the dismissed items to remove."
+msgstr "Slugs de los elementos descartados que quitar."
+
+#: includes/Core/Dismissals/REST_Dismissals_Controller.php:119
+msgid "The dismissed items to remove."
+msgstr "Los elementos descartados que quitar."
+
+#. translators: %s: field name
+#: includes/Core/User_Feedback/REST_User_Feedback_Controller.php:153
+msgid "%s is required and must be a string."
+msgstr "%s es obligatorio y debe ser una cadena de texto."
+
+#: includes/Core/User_Feedback/REST_User_Feedback_Controller.php:142
+msgid "data must be an object."
+msgstr "«data» debe ser un objeto."
+
+#: includes/Core/Authentication/Clients/OAuth_Client_Base.php:302
+msgid "Unable to receive access token because the request could not be verified."
+msgstr "No se ha podido recibir el token de acceso porque no se ha podido verificar la solicitud."
+
+#. translators: %s: Sign in with Google service name
+#: includes/Modules/Sign_In_With_Google.php:476
+msgid "Multiple accounts on this site use your email address. To use %s, log in with your username and password, then connect your Google account on your profile page."
+msgstr "Varias cuentas de este sitio usan tu dirección de correo electrónico. Para usar %s, inicia sesión con tu nombre de usuario y contraseña y luego conecta tu cuenta de Google en tu página de perfil."
+
+#: includes/Modules/Analytics_4/Datapoints/Remove_Site_Goals_Widget.php:88
+msgid "This Site Goals widget can’t be removed while a plugin that tracks its events is active."
+msgstr "Este widget de objetivos del sitio no se puede eliminar mientras esté activo un plugin que haga seguimiento de sus eventos."
+
+#: includes/Modules/Analytics_4/Datapoints/Get_Benchmarking_Data.php:108
+msgid "Request parameter startDate must not be later than endDate."
+msgstr "El parámetro de solicitud startDate no debe ser posterior a endDate."
+
+#. translators: %s: Request parameter name
+#: includes/Modules/Analytics_4/Datapoints/Get_Benchmarking_Data.php:97
+msgid "Request parameter is not a date in the YYYY-MM-DD format: %s."
+msgstr "El parámetro de solicitud no es una fecha en formato AAAA-MM-DD: %s."
+
+#: includes/Core/Admin/Screens.php:377
+msgid "Only administrators of this site can sign in to Site Kit and finish this setup. Ask one of them to give you administrator access, then go back to where you started and try again."
+msgstr "Solo los administradores de este sitio pueden iniciar sesión en Site Kit y terminar esta configuración. Pide a uno de ellos que te dé acceso de administrador, y luego vuelve a donde empezaste e inténtalo de nuevo."
+
+#: includes/Core/Admin/Screens.php:373
+#: dist/assets/js/googlesitekit-splash-5e9709031f575dad3c43.js:4
+msgid "You need administrator access to continue"
+msgstr "Necesitas acceso de administrador para continuar"
+
+#: includes/Core/Intents/REST_Intents_Controller.php:190
+msgid "Your Google account isn’t connected to Site Kit. Connect Site Kit with your Google account, then try again."
+msgstr "Tu cuenta de Google no está conectada a Site Kit. Conecta Site Kit con tu cuenta de Google e inténtalo de nuevo."
+
+#: includes/Core/Intents/REST_Intents_Controller.php:186
+msgid "This link can’t be used. Go back to where you started and try again."
+msgstr "Este enlace no se puede usar. Vuelve a donde empezaste e inténtalo de nuevo."
+
+#. translators: %s: New features count badge.
+#: includes/Core/Admin/Screens.php:725
+msgid "Add Features %s"
+msgstr "Añadir características %s"
+
+#: includes/Core/Email_Reporting/Sections_Map.php:147
+msgid "Are people reaching out to my business?"
+msgstr "¿Se está poniendo en contacto la gente con mi negocio?"
+
+#: includes/Core/Email_Reporting/Sections_Map.php:142
+msgid "How is my online store performing?"
+msgstr "¿Cómo está funcionando mi tienda en línea?"
+
+#: includes/Modules/Reader_Revenue_Manager.php:978
+msgid "Reader Revenue Manager: Configured CTAs"
+msgstr "Reader Revenue Manager: CTAs configurados"
+
+#: includes/Modules/Reader_Revenue_Manager.php:964
+msgid "Reader Revenue Manager: Organization ID"
+msgstr "Reader Revenue Manager: ID de organización"
+
+#: includes/Modules/Analytics_4/Email_Reporting/Site_Goals_Section_Builder.php:684
+msgid "enable data breakdown"
+msgstr "activar el desglose de datos"
+
+#. translators: %s: link text, "enable data breakdown".
+#: includes/Modules/Analytics_4/Email_Reporting/Site_Goals_Section_Builder.php:298
+msgid "Your events data may be grouped together across forms. To see separate results by form, %s."
+msgstr "Los datos de tus eventos pueden aparecer agrupados entre formularios. Para ver resultados separados por formulario, %s."
+
+#. translators: %s: link text, "enable data breakdown".
+#: includes/Modules/Analytics_4/Email_Reporting/Site_Goals_Section_Builder.php:224
+msgid "Your events data may be grouped together across plugins. To see separate results by plugin, %s."
+msgstr "Los datos de tus eventos pueden aparecer agrupados entre plugins. Para ver resultados separados por plugin, %s."
+
+#: includes/Core/Site_Health/Debug_Data.php:679
+msgid "Enabled (requires a Google Analytics or Google Ads web tag on the page)"
+msgstr "Activado (requiere una etiqueta web de Google Analytics o Google Ads en la página)"
+
+#: includes/Core/Site_Health/Debug_Data.php:673
+msgid "Content events"
+msgstr "Eventos de contenido"
+
+#: includes/Core/Email_Reporting/Email_Reporting_Data_Requests.php:215
+msgid "The recipient does not have access to the connected service."
+msgstr "El destinatario no tiene acceso al servicio conectado."
+
+#: includes/Core/Conversion_Tracking/Conversion_Event_Providers/Content_Events.php:197
+msgid "Vimeo embeds"
+msgstr "Incrustaciones de Vimeo"
+
+#: includes/Core/Conversion_Tracking/Conversion_Event_Providers/Content_Events.php:196
+msgid "external links with rel=\"sponsored\", rel=\"ugc\", or rel=\"nofollow\""
+msgstr "enlaces externos con rel=\"sponsored\", rel=\"ugc\" o rel=\"nofollow\""
+
+#: includes/Core/Conversion_Tracking/Conversion_Event_Providers/Content_Events.php:195
+msgid "email, phone, SMS, and messaging-app links"
+msgstr "enlaces de correo electrónico, teléfono, SMS y aplicaciones de mensajería"
+
+#: includes/Core/Conversion_Tracking/Conversion_Event_Providers/Content_Events.php:194
+msgid "posts split into pages"
+msgstr "entradas divididas en páginas"
+
+#: includes/Core/Conversion_Tracking/Conversion_Event_Providers/Content_Events.php:193
+msgid "posts split into pages, bbPress topics"
+msgstr "entradas divididas en páginas, temas de bbPress"
+
+#: includes/Core/Conversion_Tracking/Conversion_Event_Providers/Content_Events.php:191
+msgid "single blog posts"
+msgstr "entradas individuales de blog"
+
+#: includes/Core/Admin/Screens.php:722
+msgid "Add Features"
+msgstr "Añadir características"
+
+#: includes/Modules/Reader_Revenue_Manager/Datapoints/Get_Terms_Of_Service.php:55
+msgid "The Terms of Service could not be retrieved."
+msgstr "Los Términos de Servicio no se han podido recuperar."
+
+#. translators: 1: Unsubscribe link URL, 2: Unsubscribe link inline style CSS.
+#: includes/Core/Email_Reporting/Batch_Error_Notifier.php:303
+#: includes/Core/Email_Reporting/Email_Template_Formatter.php:413
+#: includes/Core/Email_Reporting/Email_Template_Formatter.php:458
+msgid "You received this email because you signed up to receive email reports from Site Kit. If you do not want to receive these emails in the future you can <a class=\"link\" href=\"%1$s\" style=\"%2$s\">unsubscribe</a>."
+msgstr "Has recibido este correo porque te suscribiste a los informes de Site Kit. Si no quieres seguir recibiendo estos correos, puedes <a class=\"link\" href=\"%1$s\" style=\"%2$s\">darte de baja</a>."
+
+#. translators: %s: Sign in with Google service name
+#: includes/Modules/Sign_In_With_Google.php:466
+msgid "An account with that email address uses two-factor authentication. To use %s, log in with your username and password, then connect your Google account on your profile page."
+msgstr "Una cuenta con esa dirección de correo usa autenticación de dos factores. Para usar %s, inicia sesión con tu nombre de usuario y contraseña, y luego conecta tu cuenta de Google en tu página de perfil."
+
+#: includes/Core/Email_Reporting/Subscribed_Users_Query.php:336
+msgid "Super Admin"
+msgstr "Superadministrador"
+
+#: includes/Core/Email_Reporting/REST_Email_Reporting_Controller.php:560
+msgid "Unable to unsubscribe the user from email reports."
+msgstr "No se puede dar de baja al usuario de los informes por correo."
+
+#: includes/Core/Email_Reporting/REST_Email_Reporting_Controller.php:540
+msgid "The user is not subscribed to email reports."
+msgstr "El usuario no está suscrito a los informes por correo."
+
+#: includes/Modules/Analytics_4/Email_Reporting/Site_Goals_Section_Builder.php:409
+#: dist/assets/js/googlesitekit-modules-analytics-4-d0576e00f2bde3a78cfa.js:14
+#: dist/assets/js/googlesitekit-modules-analytics-4-d0576e00f2bde3a78cfa.js:22
+#: dist/assets/js/googlesitekit-modules-analytics-4-d0576e00f2bde3a78cfa.js:56
+#: dist/assets/js/googlesitekit-vendor-lazy-pdf-70107627686771b2d9a4.js:10
+msgid "Other sources"
+msgstr "Otras fuentes"
+
+#. translators: %s: form ID, such as "12".
+#. translators: %s: form ID used as the fallback tab label when the form has no
+#. title, such as "12" or the campaign slug "jnpfwoygltxurnayflew".
+#: includes/Modules/Analytics_4/Email_Reporting/Form_Title_Resolver.php:72
+#: dist/assets/js/googlesitekit-modules-analytics-4-d0576e00f2bde3a78cfa.js:11
+msgid "Form #%s"
+msgstr "Formulario #%s"
+
+#: includes/Modules/Sign_In_With_Google.php:1170
+msgid "Connect your account to Sign in with Google."
+msgstr "Conecta tu cuenta para iniciar sesión con Google."
+
+#: includes/Modules/Sign_In_With_Google.php:1003
+msgid "Another user on this site already connected this Google account to their profile."
+msgstr "Otro usuario de esta web ya ha vinculado esta cuenta de Google a su perfil."
+
+#. translators: %s: Missing parameter name
+#: includes/Modules/Analytics_4/Datapoints/Get_Form_Metadata.php:88
+msgid "Request parameter must be an array: %s."
+msgstr "El parámetro de la solicitud debe ser una matriz: %s."
+
+#: includes/Modules/Analytics_4.php:931
+msgid "Analytics: Site Goal Widgets"
+msgstr "Análisis: Widgets de objetivos del sitio"
+
+#: includes/Modules/Analytics_4/Datapoints/Save_Advanced_Data_Breakdowns_Settings.php:67
+msgid "User does not have permission to save advanced data breakdowns settings."
+msgstr "El usuario no tiene permiso para guardar la configuración avanzada de desglose de datos."
+
+#: includes/Modules/Analytics_4.php:920
+#: dist/assets/js/googlesitekit-main-dashboard-fa8452856087760c013a.js:4
+#: dist/assets/js/googlesitekit-modules-analytics-4-d0576e00f2bde3a78cfa.js:22
+#: dist/assets/js/googlesitekit-modules-analytics-4-d0576e00f2bde3a78cfa.js:23
+#: dist/assets/js/googlesitekit-modules-analytics-4-d0576e00f2bde3a78cfa.js:51
+#: dist/assets/js/googlesitekit-vendor-lazy-pdf-70107627686771b2d9a4.js:7
+msgid "Online store performance"
+msgstr "Rendimiento de la tienda online"
+
+#: includes/Modules/Reader_Revenue_Manager.php:658
 msgid "Add simple CTAs to your pages that ask readers to sign up for your newsletter, complete a survey, make a contribution, or subscribe"
-msgstr "Añade a tus páginas llamadas a la acción sencillas en las que pidas a los lectores que se suscriban a tu boletín, rellenen una encuesta, hagan una donación o se suscriban"
+msgstr "Añade CTAs sencillas en tus páginas para pedir a los usuarios que se registren en tu newsletter, completen una encuesta, hagan una contribución o se suscriban."
+
+#: includes/Modules/Analytics_4/Email_Reporting/Site_Goals_Section_Builder.php:663
+#: dist/assets/js/googlesitekit-datastore-user-fd70867c216574e3f5e7.js:23
+#: dist/assets/js/googlesitekit-main-dashboard-fa8452856087760c013a.js:47
+#: dist/assets/js/googlesitekit-metric-selection-2103a2f88f9985e054f6.js:35
+#: dist/assets/js/googlesitekit-modules-adsense-c52e2b57bc47a92cddb8.js:46
+#: dist/assets/js/googlesitekit-modules-analytics-4-d0576e00f2bde3a78cfa.js:22
+#: dist/assets/js/googlesitekit-modules-analytics-4-d0576e00f2bde3a78cfa.js:123
+#: dist/assets/js/googlesitekit-modules-search-console-1c407245d06579f6a6ac.js:33
+#: dist/assets/js/googlesitekit-settings-b95fb8905e819c5db5af.js:37
+#: dist/assets/js/googlesitekit-vendor-lazy-pdf-70107627686771b2d9a4.js:7
+#: dist/assets/js/googlesitekit-widgets-5117b93d1aab8a381f70.js:43
+msgid "Total sales"
+msgstr "Ventas totales"
+
+#: includes/Modules/Analytics_4/Email_Reporting/Site_Goals_Section_Builder.php:668
+#: dist/assets/js/googlesitekit-modules-analytics-4-d0576e00f2bde3a78cfa.js:22
+#: dist/assets/js/googlesitekit-vendor-lazy-pdf-70107627686771b2d9a4.js:7
+msgid "Add to cart rate"
+msgstr "Tasa de añadir al carrito"
+
+#: includes/Modules/Analytics_4/Email_Reporting/Site_Goals_Section_Builder.php:662
+#: dist/assets/js/googlesitekit-datastore-user-fd70867c216574e3f5e7.js:23
+#: dist/assets/js/googlesitekit-main-dashboard-fa8452856087760c013a.js:47
+#: dist/assets/js/googlesitekit-metric-selection-2103a2f88f9985e054f6.js:35
+#: dist/assets/js/googlesitekit-modules-adsense-c52e2b57bc47a92cddb8.js:46
+#: dist/assets/js/googlesitekit-modules-analytics-4-d0576e00f2bde3a78cfa.js:22
+#: dist/assets/js/googlesitekit-modules-analytics-4-d0576e00f2bde3a78cfa.js:123
+#: dist/assets/js/googlesitekit-modules-search-console-1c407245d06579f6a6ac.js:33
+#: dist/assets/js/googlesitekit-settings-b95fb8905e819c5db5af.js:37
+#: dist/assets/js/googlesitekit-vendor-lazy-pdf-70107627686771b2d9a4.js:7
+#: dist/assets/js/googlesitekit-widgets-5117b93d1aab8a381f70.js:43
+msgid "Sales rate"
+msgstr "Tasa de ofertas"
+
+#: includes/Modules/Analytics_4/Email_Reporting/Site_Goals_Section_Builder.php:294
+#: dist/assets/js/googlesitekit-datastore-user-fd70867c216574e3f5e7.js:23
+#: dist/assets/js/googlesitekit-main-dashboard-fa8452856087760c013a.js:47
+#: dist/assets/js/googlesitekit-metric-selection-2103a2f88f9985e054f6.js:35
+#: dist/assets/js/googlesitekit-modules-adsense-c52e2b57bc47a92cddb8.js:46
+#: dist/assets/js/googlesitekit-modules-analytics-4-d0576e00f2bde3a78cfa.js:19
+#: dist/assets/js/googlesitekit-modules-analytics-4-d0576e00f2bde3a78cfa.js:123
+#: dist/assets/js/googlesitekit-modules-search-console-1c407245d06579f6a6ac.js:33
+#: dist/assets/js/googlesitekit-settings-b95fb8905e819c5db5af.js:37
+#: dist/assets/js/googlesitekit-vendor-lazy-pdf-70107627686771b2d9a4.js:7
+#: dist/assets/js/googlesitekit-widgets-5117b93d1aab8a381f70.js:43
+msgid "Total form completions"
+msgstr "Total de formularios completados"
+
+#: includes/Modules/Analytics_4/Email_Reporting/Site_Goals_Section_Builder.php:293
+#: dist/assets/js/googlesitekit-datastore-user-fd70867c216574e3f5e7.js:23
+#: dist/assets/js/googlesitekit-main-dashboard-fa8452856087760c013a.js:47
+#: dist/assets/js/googlesitekit-metric-selection-2103a2f88f9985e054f6.js:35
+#: dist/assets/js/googlesitekit-modules-adsense-c52e2b57bc47a92cddb8.js:46
+#: dist/assets/js/googlesitekit-modules-analytics-4-d0576e00f2bde3a78cfa.js:19
+#: dist/assets/js/googlesitekit-modules-analytics-4-d0576e00f2bde3a78cfa.js:123
+#: dist/assets/js/googlesitekit-modules-search-console-1c407245d06579f6a6ac.js:33
+#: dist/assets/js/googlesitekit-settings-b95fb8905e819c5db5af.js:37
+#: dist/assets/js/googlesitekit-vendor-lazy-pdf-70107627686771b2d9a4.js:7
+#: dist/assets/js/googlesitekit-widgets-5117b93d1aab8a381f70.js:43
+msgid "Form completion rate"
+msgstr "Tasa de completado de formularios"
+
+#: includes/Modules/Analytics_4.php:921
+#: dist/assets/js/googlesitekit-main-dashboard-fa8452856087760c013a.js:4
+#: dist/assets/js/googlesitekit-modules-analytics-4-d0576e00f2bde3a78cfa.js:19
+#: dist/assets/js/googlesitekit-modules-analytics-4-d0576e00f2bde3a78cfa.js:23
+#: dist/assets/js/googlesitekit-modules-analytics-4-d0576e00f2bde3a78cfa.js:51
+#: dist/assets/js/googlesitekit-vendor-lazy-pdf-70107627686771b2d9a4.js:7
+msgid "Lead generation performance"
+msgstr "Rendimiento de la generación de clientes potenciales"
 
 #. translators: 1: Analytics settings link URL, 2: Analytics settings link
 #. style CSS, 3: help link URL, 4: help link style CSS
-#: includes/Core/Email_Reporting/Content_Map.php:211
+#: includes/Core/Email_Reporting/Content_Map.php:243
 msgid "We were unable to generate your report because data loading failed for Analytics. To fix this, go to <a class=\"link\" href=\"%1$s\" style=\"%2$s\">Analytics settings</a> in Site Kit or <a class=\"link\" href=\"%3$s\" style=\"%4$s\">get help</a>."
 msgstr "No hemos podido generar tu informe porque la carga de datos de Analytics falló. Para solucionarlo, ve a <a class=\"link\" href=\"%1$s\" style=\"%2$s\">Ajustes de Analytics</a> en Site Kit o <a class=\"link\" href=\"%3$s\" style=\"%4$s\">obtén ayuda</a>."
 
 #. translators: 1: Search Console settings link URL, 2: Search Console settings
 #. link style CSS, 3: help link URL, 4: help link style CSS
-#: includes/Core/Email_Reporting/Content_Map.php:206
+#: includes/Core/Email_Reporting/Content_Map.php:238
 msgid "We were unable to generate your report because data loading failed for Search Console. To fix this, go to <a class=\"link\" href=\"%1$s\" style=\"%2$s\">Search Console settings</a> in Site Kit or <a class=\"link\" href=\"%3$s\" style=\"%4$s\">get help</a>."
 msgstr "No hemos podido generar tu informe porque la carga de datos de Search Console falló. Para solucionarlo, ve a <a class=\"link\" href=\"%1$s\" style=\"%2$s\">Ajustes de Search Console</a> en Site Kit o <a class=\"link\" href=\"%3$s\" style=\"%4$s\">obtén ayuda</a>."
 
 #. translators: 1: help link URL, 2: help link style CSS
-#: includes/Core/Email_Reporting/Content_Map.php:201
+#: includes/Core/Email_Reporting/Content_Map.php:233
 msgid "We were unable to generate your reports due to insufficient permissions in Analytics. To fix this, contact your administrator or <a class=\"link\" href=\"%1$s\" style=\"%2$s\">get help</a>."
 msgstr "No hemos podido generar tus informes debido a permisos insuficientes en Analytics. Para solucionarlo, contacta con tu administrador o <a class=\"link\" href=\"%1$s\" style=\"%2$s\">obtén ayuda</a>."
 
 #. translators: 1: help link URL, 2: help link style CSS
-#: includes/Core/Email_Reporting/Content_Map.php:196
+#: includes/Core/Email_Reporting/Content_Map.php:228
 msgid "We were unable to generate your reports due to insufficient permissions in Search Console. To fix this, contact your administrator or <a class=\"link\" href=\"%1$s\" style=\"%2$s\">get help</a>."
 msgstr "No hemos podido generar tus informes debido a permisos insuficientes en Search Console. Para solucionarlo, contacta con tu administrador o <a class=\"link\" href=\"%1$s\" style=\"%2$s\">obtén ayuda</a>."
 
-#: includes/Core/Admin/Dashboard.php:131
+#: includes/Core/Admin/Dashboard.php:184
 msgid "Site Kit Summary – last 28 days"
 msgstr "Resumen de Site Kit – últimos 28 días"
 
@@ -45,33 +728,43 @@ msgstr "Resumen de Site Kit – últimos 28 días"
 msgid "Email report generation could not be completed due to a cron scheduling issue."
 msgstr "No se ha podido generar el informe por correo debido a un problema de programación de cron."
 
-#: includes/Core/Email_Reporting/Notices/Analytics_Setup_Email_Notice.php:165
+#: includes/Core/Email_Reporting/Notices/Analytics_Setup_Email_Notice.php:154
 msgid "Get a deeper understanding of your customers. Analytics gives you the free tools you need to analyze data for your business in one place."
 msgstr "Conoce mejor a tus clientes. Analytics te ofrece las herramientas sin coste que necesitas para analizar datos de tu empresa desde un único sitio."
 
-#: includes/Core/Email_Reporting/Content_Map.php:197
-#: includes/Core/Email_Reporting/Content_Map.php:202
-#: includes/Core/Email_Reporting/Content_Map.php:207
-#: includes/Core/Email_Reporting/Content_Map.php:212
+#: includes/Core/Email_Reporting/Content_Map.php:229
+#: includes/Core/Email_Reporting/Content_Map.php:234
+#: includes/Core/Email_Reporting/Content_Map.php:239
+#: includes/Core/Email_Reporting/Content_Map.php:244
 msgid "Report delivery will automatically resume once the issue is resolved."
 msgstr "La entrega de informes se reanudará automáticamente cuando se resuelva el problema."
 
-#: includes/Core/Email_Reporting/Content_Map.php:190
+#: includes/Core/Email_Reporting/Content_Map.php:222
 msgid "We were unable to generate your report due to a server error. To fix this, contact your host. Report delivery will automatically resume once the issue is resolved."
 msgstr "No hemos podido generar tu informe debido a un error del servidor. Para solucionarlo, ponte en contacto con tu host. La entrega de informes se reanudará automáticamente cuando se resuelva el problema."
 
-#: includes/Core/Email_Reporting/Content_Map.php:163
-#: includes/Core/Email_Reporting/Content_Map.php:164
-#: includes/Core/Email_Reporting/Content_Map.php:165
-#: includes/Core/Email_Reporting/Content_Map.php:166
+#: includes/Core/Email_Reporting/Content_Map.php:179
+#: includes/Core/Email_Reporting/Content_Map.php:180
+#: includes/Core/Email_Reporting/Content_Map.php:181
+#: includes/Core/Email_Reporting/Content_Map.php:182
+#: includes/Core/Email_Reporting/Content_Map.php:198
 msgid "Action needed: your Site Kit report couldn’t be generated"
 msgstr "Acción necesaria: No se ha podido generar tu informe de Site Kit"
 
 #. translators: 1: opening anchor tag with mailto link, 2: inviter email
 #. address, 3: closing anchor tag
-#: includes/Core/Email_Reporting/Content_Map.php:160
+#: includes/Core/Email_Reporting/Content_Map.php:176
 msgid "%1$s%2$s%3$s invited you to receive periodic performance reports"
 msgstr "%1$s%2$s%3$s te ha invitado a recibir informes de rendimiento periódicos"
+
+#: includes/Core/Email_Reporting/Content_Map.php:332
+#: includes/Core/Email_Reporting/Content_Map.php:338
+#: dist/assets/js/googlesitekit-entity-dashboard-38b6e2bd6505afc89ae9.js:52
+#: dist/assets/js/googlesitekit-features-537161bc5af572c135fc.js:42
+#: dist/assets/js/googlesitekit-main-dashboard-fa8452856087760c013a.js:65
+#: dist/assets/js/googlesitekit-settings-b95fb8905e819c5db5af.js:43
+msgid "Go to settings"
+msgstr "Ir a la configuración"
 
 #: includes/Core/Golinks/Golinks.php:200
 msgid "The link you followed is invalid."
@@ -93,126 +786,124 @@ msgstr "ID de usuario no válido para la suscripción a informes por correo."
 msgid "Email reporting log post type is not available."
 msgstr "El tipo de publicación de registro de informes por correo no está disponible."
 
-#: includes/Core/Email_Reporting/Email_Template_Formatter.php:374
+#: includes/Core/Email_Reporting/Email_Template_Formatter.php:392
 msgid "Your subscription is confirmed and your first report is on the way."
 msgstr "La suscripción se ha confirmado y tu primer informe está en camino."
 
 #. translators: %s: Site domain.
-#: includes/Core/Email_Reporting/Email_Template_Formatter.php:371
+#: includes/Core/Email_Reporting/Email_Template_Formatter.php:389
 msgid "Success! You’re subscribed to Site Kit reports for %s"
 msgstr "¡Listo! Te has suscrito a los informes de Site Kit para %s"
 
-#: includes/Core/Email_Reporting/Email_Reporting_Scheduler.php:343
+#: includes/Core/Email_Reporting/Email_Reporting_Scheduler.php:368
 msgid "Subscription confirmation batch payload is invalid."
 msgstr "La carga útil del lote de confirmación de suscripción no es válida."
 
-#: includes/Core/Email_Reporting/Content_Map.php:161
+#: includes/Core/Email_Reporting/Content_Map.php:177
 msgid "Success! You’re subscribed to Site Kit reports"
 msgstr "¡Conseguido! Te has suscrito a los informes de Site Kit"
 
-#: includes/Core/Email_Reporting/REST_Email_Reporting_Controller.php:608
+#: includes/Core/Email_Reporting/REST_Email_Reporting_Controller.php:731
 msgid "You received this email because your site admin invited you to use Site Kit email reports feature"
 msgstr "Recibes este correo electrónico porque el administrador de tu sitio te ha invitado a usar la característica de informes por correo electrónico de Site Kit."
 
 #. translators: %s: Inviter email address.
-#: includes/Core/Email_Reporting/REST_Email_Reporting_Controller.php:585
+#: includes/Core/Email_Reporting/REST_Email_Reporting_Controller.php:708
 msgid "%s invited you to receive periodic performance reports"
 msgstr "%s te ha invitado a recibir informes periódicos de rendimiento"
 
 #. translators: %s: Site domain.
-#: includes/Core/Email_Reporting/REST_Email_Reporting_Controller.php:580
+#: includes/Core/Email_Reporting/REST_Email_Reporting_Controller.php:703
 msgid "Invitation to receive Site Kit reports for %s"
 msgstr "Invitación para recibir informes de Site Kit para %s"
 
-#: includes/Core/Email_Reporting/REST_Email_Reporting_Controller.php:398
+#: includes/Core/Email_Reporting/REST_Email_Reporting_Controller.php:484
 msgid "Unable to render invitation email content."
 msgstr "No ha sido posible procesar el contenido del correo electrónico de invitación."
 
-#: includes/Core/Email_Reporting/REST_Email_Reporting_Controller.php:385
+#: includes/Core/Email_Reporting/REST_Email_Reporting_Controller.php:471
 msgid "An invitation has already been sent to this user recently."
 msgstr "Ya se ha enviado recientemente una invitación a este usuario."
 
-#: includes/Core/Email_Reporting/REST_Email_Reporting_Controller.php:369
+#: includes/Core/Email_Reporting/REST_Email_Reporting_Controller.php:455
 msgid "The user is already subscribed to email reports."
 msgstr "El usuario ya está suscrito a los informes por correo electrónico."
 
-#: includes/Core/Email_Reporting/REST_Email_Reporting_Controller.php:377
+#: includes/Core/Email_Reporting/REST_Email_Reporting_Controller.php:463
 msgid "The provided user is not eligible for invitation."
 msgstr "El usuario facilitado no puede ser invitado."
 
-#: includes/Core/Email_Reporting/REST_Email_Reporting_Controller.php:352
-#: includes/Core/Email_Reporting/REST_Email_Reporting_Controller.php:361
+#: includes/Core/Email_Reporting/REST_Email_Reporting_Controller.php:438
+#: includes/Core/Email_Reporting/REST_Email_Reporting_Controller.php:447
+#: includes/Core/Email_Reporting/REST_Email_Reporting_Controller.php:532
 msgid "Invalid user ID."
 msgstr "ID de usuario no válido."
 
 #. translators: %s: Month name (e.g., "April").
-#: includes/Core/Email_Reporting/Email_Template_Formatter.php:595
+#: includes/Core/Email_Reporting/Email_Template_Formatter.php:624
 msgid "1st of %s"
 msgstr "1º de %s"
 
 #. translators: %s: Day of the week (e.g., "Monday").
-#: includes/Core/Email_Reporting/Email_Template_Formatter.php:556
+#: includes/Core/Email_Reporting/Email_Template_Formatter.php:585
 msgid "next %s"
 msgstr "siguiente %s"
 
-#: includes/Core/Email_Reporting/Email_Template_Formatter.php:526
+#: includes/Core/Email_Reporting/Email_Template_Formatter.php:555
 msgid "1st of the following month"
 msgstr "1º del mes siguiente"
 
-#: includes/Core/Email_Reporting/Email_Template_Formatter.php:341
-#: includes/Core/Email_Reporting/Plain_Text_Formatter.php:126
-#: includes/Core/Email_Reporting/REST_Email_Reporting_Controller.php:604
+#: includes/Core/Email_Reporting/Email_Template_Formatter.php:358
+#: includes/Core/Email_Reporting/Plain_Text_Formatter.php:127
+#: includes/Core/Email_Reporting/REST_Email_Reporting_Controller.php:727
 #: includes/Core/Email_Reporting/templates/simple-email/parts/content.php:110
 msgid "Get your report"
 msgstr "Obtén tu informe"
 
-#: includes/Core/Email_Reporting/Content_Map.php:187
+#: includes/Core/Email_Reporting/Content_Map.php:219
 msgid "You can manage your subscription settings or change the report frequency anytime in your Site Kit dashboard."
 msgstr "Puedes gestionar los ajustes de tu suscripción y cambiar la frecuencia de los informes en cualquier momento desde tu escritorio de Site Kit."
 
 #. translators: %1$s: frequency (e.g., "monthly") wrapped in strong tags, %2$s:
 #. first report date wrapped in strong tags
-#: includes/Core/Email_Reporting/Content_Map.php:186
+#: includes/Core/Email_Reporting/Content_Map.php:218
 msgid "You’ve successfully set your frequency to <strong>%1$s</strong>, and you can expect to receive your first report on <strong>%2$s</strong>."
 msgstr "Has configurado correctamente tu frecuencia en <strong>%1$s</strong> y recibirás tu primer informe el <strong>%2$s</strong>."
 
-#: includes/Core/Email_Reporting/Content_Map.php:184
+#: includes/Core/Email_Reporting/Content_Map.php:216
 msgid "You’re all set to receive your site performance reports."
 msgstr "Ya está todo listo para recibir los informes de rendimiento de tu sitio web."
 
-#: includes/Core/Email_Reporting/Content_Map.php:181
+#: includes/Core/Email_Reporting/Content_Map.php:213
 msgid "You can unsubscribe or change how often emails are sent anytime from your Site Kit dashboard."
 msgstr "Puedes darte de baja o cambiar la frecuencia con la que se envían los correos electrónicos en cualquier momento desde el escritorio de Site Kit."
 
-#: includes/Core/Email_Reporting/Content_Map.php:180
+#: includes/Core/Email_Reporting/Content_Map.php:212
 msgid "Receive the most important insights about your site’s performance, key trends, and tailored metrics, powered by Site Kit, directly in your inbox."
 msgstr "Recibe directamente en tu bandeja de entrada la información más importante acerca del rendimiento de tu sitio web, las palabras clave y las métricas personalizadas, gracias a Site Kit."
 
-#: includes/Core/Email_Reporting/Content_Map.php:162
-#: dist/assets/js/googlesitekit-entity-dashboard-f1768a126ca2c3d8f735.js:24
-#: dist/assets/js/googlesitekit-entity-dashboard-f1768a126ca2c3d8f735.js:25
-#: dist/assets/js/googlesitekit-entity-dashboard-f1768a126ca2c3d8f735.js:26
-#: dist/assets/js/googlesitekit-main-dashboard-aaba8bfbb64fff8fffed.js:37
-#: dist/assets/js/googlesitekit-main-dashboard-aaba8bfbb64fff8fffed.js:38
-#: dist/assets/js/googlesitekit-main-dashboard-aaba8bfbb64fff8fffed.js:39
-#: dist/assets/js/googlesitekit-settings-e0eeed37ad66a5a24b78.js:27
-#: dist/assets/js/googlesitekit-settings-e0eeed37ad66a5a24b78.js:28
-#: dist/assets/js/googlesitekit-settings-e0eeed37ad66a5a24b78.js:29
+#: includes/Core/Email_Reporting/Content_Map.php:178
+#: dist/assets/js/googlesitekit-entity-dashboard-38b6e2bd6505afc89ae9.js:50
+#: dist/assets/js/googlesitekit-entity-dashboard-38b6e2bd6505afc89ae9.js:51
+#: dist/assets/js/googlesitekit-entity-dashboard-38b6e2bd6505afc89ae9.js:52
+#: dist/assets/js/googlesitekit-features-537161bc5af572c135fc.js:40
+#: dist/assets/js/googlesitekit-features-537161bc5af572c135fc.js:41
+#: dist/assets/js/googlesitekit-features-537161bc5af572c135fc.js:42
+#: dist/assets/js/googlesitekit-main-dashboard-fa8452856087760c013a.js:63
+#: dist/assets/js/googlesitekit-main-dashboard-fa8452856087760c013a.js:64
+#: dist/assets/js/googlesitekit-main-dashboard-fa8452856087760c013a.js:65
+#: dist/assets/js/googlesitekit-settings-b95fb8905e819c5db5af.js:41
+#: dist/assets/js/googlesitekit-settings-b95fb8905e819c5db5af.js:42
+#: dist/assets/js/googlesitekit-settings-b95fb8905e819c5db5af.js:43
 msgid "Email reports are failing to send"
 msgstr "No se pueden enviar los informes por correo electrónico."
 
-#: includes/Core/Email_Reporting/Batch_Error_Notifier.php:292
-#: includes/Core/Email_Reporting/Email_Template_Formatter.php:393
-#: includes/Core/Email_Reporting/Email_Template_Formatter.php:432
-msgid "You received this email because you signed up to receive email reports from Site Kit. If you do not want to receive these emails in the future you can unsubscribe"
-msgstr "Has recibido este correo electrónico porque te has registrado para recibir informes por correo electrónico de Site Kit. Si no deseas recibir estos correos electrónicos en el futuro, puedes darte de baja."
-
-#: includes/Modules/Reader_Revenue_Manager.php:940
+#: includes/Modules/Reader_Revenue_Manager.php:987
 msgid "Reader Revenue Manager: Content policy state"
 msgstr "Reader Revenue Manager: Estado de la política de contenidos"
 
-#: includes/Modules/Search_Console/Email_Reporting/Report_Request_Assembler.php:186
-#: includes/Modules/Search_Console/Email_Reporting/Report_Request_Assembler.php:231
+#: includes/Modules/Search_Console/Email_Reporting/Report_Request_Assembler.php:191
+#: includes/Modules/Search_Console/Email_Reporting/Report_Request_Assembler.php:236
 msgid "Search Console data could not be retrieved."
 msgstr "No se puediero recuperar los datos de Search Console."
 
@@ -231,60 +922,53 @@ msgctxt "billions abbreviation"
 msgid "B"
 msgstr "B"
 
-#: includes/Modules/Search_Console/Datapoints/SearchAnalyticsBatch.php:266
-msgid "Invalid Search Console request arguments."
-msgstr "Argumentos de petición a Search Console no válidos."
-
-#: includes/Modules/Search_Console/Datapoints/SearchAnalyticsBatch.php:247
-msgid "Invalid Search Console request callback."
-msgstr "Solicitud de respuesta de Search Console no válida."
-
-#: includes/Modules/Search_Console/Datapoints/SearchAnalyticsBatch.php:190
+#: includes/Modules/Search_Console/Datapoints/Batch_Search_Analytics.php:151
 msgid "Missing response from Search Console."
 msgstr "Falta la respuesta de Search Console."
 
-#: includes/Core/Email_Reporting/Email_Template_Formatter.php:508
+#: includes/Core/Email_Reporting/Email_Template_Formatter.php:537
 msgid "weekly"
 msgstr "semanalmente"
 
-#: includes/Core/Email_Reporting/Email_Template_Formatter.php:505
+#: includes/Core/Email_Reporting/Email_Template_Formatter.php:534
 msgid "quarterly"
 msgstr "trimestralmente"
 
-#: includes/Core/Email_Reporting/Email_Template_Formatter.php:503
+#: includes/Core/Email_Reporting/Email_Template_Formatter.php:532
 msgid "monthly"
 msgstr "mensualmente"
 
 #. translators: 1: Report frequency, 2: Site domain.
-#: includes/Core/Email_Reporting/Email_Template_Formatter.php:486
+#: includes/Core/Email_Reporting/Email_Template_Formatter.php:515
 msgid "Your %1$s Site Kit report for %2$s"
 msgstr "Tu informe %1$s de Site Kit para %2$s"
 
-#: includes/Core/Email_Reporting/Plain_Text_Formatter.php:320
-#: includes/Core/Email_Reporting/templates/parts/footer.php:54
+#: includes/Core/Email_Reporting/Plain_Text_Formatter.php:325
+#: includes/Core/Email_Reporting/templates/parts/footer.php:51
 msgid "Manage Subscription"
 msgstr "Gestionar suscripción"
 
-#: includes/Core/Email_Reporting/Plain_Text_Formatter.php:323
-#: includes/Core/Email_Reporting/templates/parts/footer.php:59
+#: includes/Core/Email_Reporting/Plain_Text_Formatter.php:328
+#: includes/Core/Email_Reporting/templates/parts/footer.php:56
+#: dist/assets/js/googlesitekit-vendor-lazy-pdf-70107627686771b2d9a4.js:1
 msgid "Privacy Policy"
 msgstr "Política de privacidad"
 
-#: includes/Core/Email_Reporting/Plain_Text_Formatter.php:324
-#: includes/Core/Email_Reporting/templates/parts/footer.php:63
+#: includes/Core/Email_Reporting/Plain_Text_Formatter.php:329
+#: includes/Core/Email_Reporting/templates/parts/footer.php:60
 msgid "Help Center"
 msgstr "Centro de ayuda"
 
-#: includes/Core/Email_Reporting/Email_Template_Formatter.php:417
+#: includes/Core/Email_Reporting/Email_Template_Formatter.php:441
 msgid "See the latest highlights from Site Kit."
 msgstr "Echa un vistazo a las últimas novedades de Site Kit."
 
 #. translators: %s: Number of days.
-#: includes/Core/Email_Reporting/Email_Template_Formatter.php:272
+#: includes/Core/Email_Reporting/Email_Template_Formatter.php:289
 msgid "Compared to previous %s days"
 msgstr "En comparación con los %s días anteriores"
 
-#: includes/Core/Email_Reporting/Email_Template_Formatter.php:267
+#: includes/Core/Email_Reporting/Email_Template_Formatter.php:284
 msgid "Compared to previous period"
 msgstr "En comparación con el periodo anterior"
 
@@ -296,24 +980,29 @@ msgstr "No se puede procesar la plantilla de correo electrónico de texto sin fo
 msgid "Unable to render email template."
 msgstr "No ha sido posible procesar la plantilla de correo electrónico."
 
+#: includes/Modules/Analytics_4/Email_Reporting/Site_Goals_Section_Builder.php:669
+#: dist/assets/js/googlesitekit-main-dashboard-fa8452856087760c013a.js:10
+#: dist/assets/js/googlesitekit-modules-analytics-4-d0576e00f2bde3a78cfa.js:9
+#: dist/assets/js/googlesitekit-modules-analytics-4-d0576e00f2bde3a78cfa.js:22
+#: dist/assets/js/googlesitekit-modules-analytics-4-d0576e00f2bde3a78cfa.js:54
+#: dist/assets/js/googlesitekit-vendor-lazy-pdf-70107627686771b2d9a4.js:7
+msgid "Products added to cart"
+msgstr "Productos añadidos al carrito"
+
 #. translators: %s: Requested report key.
-#: includes/Core/Email_Reporting/Email_Reporting_Data_Requests.php:522
+#: includes/Core/Email_Reporting/Email_Reporting_Data_Requests.php:567
 msgid "Failed to fetch required report: %s."
 msgstr "Ha fallado la recuperación del informe requerido: %s."
 
-#: includes/Core/Email_Reporting/Email_Log_Processor.php:276
-#: includes/Core/Email_Reporting/Email_Template_Formatter.php:148
-#: includes/Core/Email_Reporting/Email_Template_Formatter.php:156
+#: includes/Core/Email_Reporting/Email_Log_Processor.php:305
+#: includes/Core/Email_Reporting/Email_Template_Formatter.php:146
+#: includes/Core/Email_Reporting/Email_Template_Formatter.php:154
 msgid "No email report data available."
 msgstr "No hay ningún dato disponible en el informe de correo electrónico."
 
-#: includes/Core/Email_Reporting/Email_Log_Processor.php:249
+#: includes/Core/Email_Reporting/Email_Log_Processor.php:278
 msgid "Email report date range is invalid."
 msgstr "El rango de fechas del informe por correo electrónico no es válido."
-
-#: includes/Core/Email_Reporting/templates/parts/footer.php:39
-msgid "here"
-msgstr "aquí"
 
 #: includes/Core/Email_Reporting/templates/parts/dashboard-link.php:14
 msgid "Open dashboard"
@@ -323,31 +1012,31 @@ msgstr "Abrir escritorio"
 msgid "View more in dashboard"
 msgstr "Ver más en el escritorio"
 
-#: includes/Core/Email_Reporting/Sections_Map.php:46
+#: includes/Core/Email_Reporting/Sections_Map.php:47
 msgid "Pages with the biggest increase in Search clicks"
 msgstr "Páginas con mayor aumento de clics en la búsqueda"
 
-#: includes/Core/Email_Reporting/Sections_Map.php:45
+#: includes/Core/Email_Reporting/Sections_Map.php:46
 msgid "Search keywords with the biggest increase in CTR"
 msgstr "Palabras clave de búsqueda con mayor aumento del CTR"
 
-#: includes/Core/Email_Reporting/Sections_Map.php:43
+#: includes/Core/Email_Reporting/Sections_Map.php:44
 msgid "Top authors by pageviews"
 msgstr "Principales autores por páginas vistas"
 
-#: includes/Core/Email_Reporting/Sections_Map.php:42
+#: includes/Core/Email_Reporting/Sections_Map.php:43
 msgid "Pages with the most clicks from Search"
 msgstr "Páginas con más clics desde la búsqueda"
 
-#: includes/Core/Email_Reporting/Sections_Map.php:41
+#: includes/Core/Email_Reporting/Sections_Map.php:42
 msgid "Pages with the most pageviews"
 msgstr "Páginas con más visualizaciones"
 
-#: includes/Core/Email_Reporting/Sections_Map.php:40
+#: includes/Core/Email_Reporting/Sections_Map.php:41
 msgid "Keywords with highest CTR in Search"
 msgstr "Palabras clave con mayor CTR en la búsqueda"
 
-#: includes/Core/Email_Reporting/Sections_Map.php:39
+#: includes/Core/Email_Reporting/Sections_Map.php:40
 msgid "Traffic channels by visitor count"
 msgstr "Canales de tráfico por número de visitantes"
 
@@ -361,32 +1050,32 @@ msgstr "Icono de la sección %s"
 msgid "Your performance at a glance"
 msgstr "Tu rendimiento de un vistazo"
 
-#: includes/Core/Email_Reporting/Sections_Map.php:282
+#: includes/Core/Email_Reporting/Sections_Map.php:334
 msgid "What is driving growth and bringing more visitors?"
 msgstr "¿Qué es lo que impulsa el crecimiento y atrae a más visitantes?"
 
-#: includes/Core/Email_Reporting/Sections_Map.php:249
+#: includes/Core/Email_Reporting/Sections_Map.php:301
 msgid "What’s grabbing their attention?"
 msgstr "¿Qué les llama la atención?"
 
-#: includes/Core/Email_Reporting/Sections_Map.php:210
+#: includes/Core/Email_Reporting/Sections_Map.php:262
 msgid "How are people finding me?"
 msgstr "¿Cómo me encuentra la gente?"
 
-#: includes/Core/Email_Reporting/Sections_Map.php:177
+#: includes/Core/Email_Reporting/Sections_Map.php:229
 msgid "How many people are finding and visiting my site?"
 msgstr "¿Cuántas personas encuentran y visitan mi sitio?"
 
-#: includes/Core/Email_Reporting/Email_Reporting_Data_Requests.php:156
+#: includes/Core/Email_Reporting/Email_Reporting_Data_Requests.php:182
 msgid "Email reporting date range must include start and end dates."
 msgstr "El intervalo de fechas del informe por correo electrónico debe incluir las fechas de inicio y fin."
 
-#: includes/Core/Email_Reporting/Email_Log_Processor.php:228
-#: includes/Core/Email_Reporting/Email_Reporting_Data_Requests.php:149
+#: includes/Core/Email_Reporting/Email_Log_Processor.php:257
+#: includes/Core/Email_Reporting/Email_Reporting_Data_Requests.php:175
 msgid "Invalid user for email reporting data."
 msgstr "Usuario no válido para los datos del informe de correo electrónico."
 
-#: includes/Core/Email/Email.php:198
+#: includes/Core/Email/Email.php:219
 msgid "Failed to send email."
 msgstr "Ha fallado el envío del correo electrónico."
 
@@ -398,7 +1087,7 @@ msgstr "Total de clics desde las búsquedas"
 msgid "Total impressions from Search"
 msgstr "Total de impresiones en las búsquedas"
 
-#: includes/Core/Email_Reporting/Email_Reporting_Scheduler.php:384
+#: includes/Core/Email_Reporting/Email_Reporting_Scheduler.php:409
 msgid "Once Monthly"
 msgstr "Una vez al mes"
 
@@ -439,45 +1128,46 @@ msgid "Keep track of your site with Site Kit"
 msgstr "Controla tu sitio con el Site Kit"
 
 #: includes/Core/Dashboard_Sharing/View_Only_Pointer.php:121
-#: includes/Core/Email_Reporting/Email_Template_Formatter.php:389
-#: includes/Core/Email_Reporting/Email_Template_Formatter.php:428
-#: includes/Core/Email_Reporting/Plain_Text_Formatter.php:286
+#: includes/Core/Email_Reporting/Email_Template_Formatter.php:407
+#: includes/Core/Email_Reporting/Email_Template_Formatter.php:452
+#: includes/Core/Email_Reporting/Plain_Text_Formatter.php:291
 #: includes/Core/Email_Reporting/templates/parts/footer.php:26
+#: dist/assets/js/googlesitekit-vendor-lazy-pdf-70107627686771b2d9a4.js:1
 msgid "View dashboard"
 msgstr "Ver escritorio"
 
 #: includes/Core/Email_Reporting/Email_Reporting_Pointer.php:181
-#: dist/assets/js/googlesitekit-main-dashboard-aaba8bfbb64fff8fffed.js:3
-#: dist/assets/js/googlesitekit-main-dashboard-aaba8bfbb64fff8fffed.js:36
-#: dist/assets/js/googlesitekit-modules-analytics-4-d32e8a1b0cc6a2f34111.js:9
-#: dist/assets/js/googlesitekit-notifications-4dfa960213a113a5610a.js:16
-#: dist/assets/js/googlesitekit-settings-e0eeed37ad66a5a24b78.js:8
+#: dist/assets/js/googlesitekit-main-dashboard-fa8452856087760c013a.js:4
+#: dist/assets/js/googlesitekit-modules-analytics-4-d0576e00f2bde3a78cfa.js:9
+#: dist/assets/js/googlesitekit-settings-b95fb8905e819c5db5af.js:8
 msgid "Set up"
 msgstr "Configuración"
 
 #: includes/Core/Email_Reporting/Email_Reporting_Pointer.php:101
-#: dist/assets/js/googlesitekit-main-dashboard-aaba8bfbb64fff8fffed.js:36
-#: dist/assets/js/googlesitekit-notifications-4dfa960213a113a5610a.js:16
-#: dist/assets/js/googlesitekit-settings-e0eeed37ad66a5a24b78.js:8
+#: dist/assets/js/googlesitekit-feature-discovery-28b9b06c1b5608f0efde.js:1
+#: dist/assets/js/googlesitekit-main-dashboard-fa8452856087760c013a.js:3
+#: dist/assets/js/googlesitekit-notifications-d244569d446e62004a2f.js:1
+#: dist/assets/js/googlesitekit-settings-b95fb8905e819c5db5af.js:8
 msgid "Get site insights in your inbox"
 msgstr "Recibe estadísticas en tu bandeja de entrada"
 
 #. translators: %s: Sign in with Google service name
-#: includes/Modules/Sign_In_With_Google.php:679
+#: includes/Modules/Sign_In_With_Google.php:867
 msgid "%s: Show next to comments"
 msgstr "%s: Mostrar a continuación de los comentarios"
 
 #: includes/Core/Email_Reporting/Email_Reporting_Pointer.php:111
-#: dist/assets/js/googlesitekit-main-dashboard-aaba8bfbb64fff8fffed.js:36
-#: dist/assets/js/googlesitekit-notifications-4dfa960213a113a5610a.js:16
-#: dist/assets/js/googlesitekit-settings-e0eeed37ad66a5a24b78.js:8
+#: dist/assets/js/googlesitekit-main-dashboard-fa8452856087760c013a.js:3
+#: dist/assets/js/googlesitekit-notifications-d244569d446e62004a2f.js:1
+#: dist/assets/js/googlesitekit-settings-b95fb8905e819c5db5af.js:8
 msgid "Receive the most important insights about your site’s performance, key trends, and tailored metrics directly in your inbox"
 msgstr "Recibe la información más importante sobre el rendimiento de tu sitio, las tendencias clave y las métricas personalizadas directamente en tu bandeja de entrada."
 
-#: includes/Core/Email_Reporting/Plain_Text_Formatter.php:318
-#: dist/assets/js/googlesitekit-entity-dashboard-f1768a126ca2c3d8f735.js:24
-#: dist/assets/js/googlesitekit-main-dashboard-aaba8bfbb64fff8fffed.js:37
-#: dist/assets/js/googlesitekit-settings-e0eeed37ad66a5a24b78.js:27
+#: includes/Core/Email_Reporting/Plain_Text_Formatter.php:323
+#: dist/assets/js/googlesitekit-entity-dashboard-38b6e2bd6505afc89ae9.js:50
+#: dist/assets/js/googlesitekit-features-537161bc5af572c135fc.js:40
+#: dist/assets/js/googlesitekit-main-dashboard-fa8452856087760c013a.js:63
+#: dist/assets/js/googlesitekit-settings-b95fb8905e819c5db5af.js:41
 msgid "Unsubscribe"
 msgstr "Date de baja"
 
@@ -485,7 +1175,7 @@ msgstr "Date de baja"
 msgid "You are not allowed to access this resource."
 msgstr "No tienes permiso para acceder a este recurso."
 
-#: includes/Core/Admin/Screens.php:604
+#: includes/Core/Admin/Screens.php:786
 msgid "Key Metrics Setup"
 msgstr "Configuración de las métricas clave"
 
@@ -506,16 +1196,16 @@ msgid "Google tag gateway for advertisers: Service healthy"
 msgstr "Puerta de enlace de etiquetas de Google para anunciantes: servicio en buen estato"
 
 #: includes/Core/Tags/Google_Tag_Gateway/Google_Tag_Gateway.php:193
-#: dist/assets/js/googlesitekit-modules-ads-862e5f7674756ddb9cef.js:1
-#: dist/assets/js/googlesitekit-modules-ads-862e5f7674756ddb9cef.js:5
-#: dist/assets/js/googlesitekit-modules-analytics-4-d32e8a1b0cc6a2f34111.js:7
-#: dist/assets/js/googlesitekit-modules-analytics-4-d32e8a1b0cc6a2f34111.js:59
-#: dist/assets/js/googlesitekit-modules-tagmanager-4bd00774d98213b4bfc2.js:5
-#: dist/assets/js/googlesitekit-modules-tagmanager-4bd00774d98213b4bfc2.js:12
+#: dist/assets/js/googlesitekit-modules-ads-644e6c6a292707a87796.js:1
+#: dist/assets/js/googlesitekit-modules-ads-644e6c6a292707a87796.js:31
+#: dist/assets/js/googlesitekit-modules-analytics-4-d0576e00f2bde3a78cfa.js:7
+#: dist/assets/js/googlesitekit-modules-analytics-4-d0576e00f2bde3a78cfa.js:134
+#: dist/assets/js/googlesitekit-modules-tagmanager-2ee7236aa2e633af7d5e.js:5
+#: dist/assets/js/googlesitekit-modules-tagmanager-2ee7236aa2e633af7d5e.js:36
 msgid "Google tag gateway for advertisers"
 msgstr "Puerta de enlace de etiquetas de Google para anunciantes"
 
-#: includes/Core/Conversion_Tracking/Conversion_Event_Providers/WooCommerce.php:175
+#: includes/Core/Conversion_Tracking/Conversion_Event_Providers/WooCommerce.php:189
 msgid "Events tracked through Analytics integration addon"
 msgstr "Seguimiento de eventos a través de extensión de integración con Analytics"
 
@@ -562,7 +1252,7 @@ msgstr "CTA de Reader Revenue"
 msgid "User does not have permission to save audience settings."
 msgstr "El usuario no tiene permisos para guardar ajustes de audiencia."
 
-#: includes/Modules/Ads.php:381
+#: includes/Modules/Ads.php:394
 msgid "Ads: Conversion ID"
 msgstr "Ads: ID de conversión"
 
@@ -581,155 +1271,159 @@ msgstr "Accede con Google"
 #: includes/Modules/Reader_Revenue_Manager/Admin_Post_List.php:115
 #: includes/Modules/Reader_Revenue_Manager/Admin_Post_List.php:154
 #: dist/assets/blocks/reader-revenue-manager/block-editor-plugin/index.js:2
-#: dist/assets/js/googlesitekit-modules-reader-revenue-manager-210441df6a28c3022cb9.js:3
-#: dist/assets/js/googlesitekit-modules-reader-revenue-manager-210441df6a28c3022cb9.js:6
+#: dist/assets/js/googlesitekit-modules-reader-revenue-manager-8a9b17eab6fde5b11129.js:3
+#: dist/assets/js/googlesitekit-modules-reader-revenue-manager-8a9b17eab6fde5b11129.js:6
 msgid "Open access"
 msgstr "Acceso abierto"
 
 #. translators: %1$s: Sign in with Google service name, %2$s: Plugin name
-#: includes/Modules/Sign_In_With_Google.php:861
+#: includes/Modules/Sign_In_With_Google.php:1150
 msgid "%1$s (via %2$s)"
 msgstr "%1$s (a través de %2$s)"
 
-#: includes/Modules/Reader_Revenue_Manager.php:913
+#: includes/Modules/Reader_Revenue_Manager.php:938
 msgid "Reader Revenue Manager: Payment option"
 msgstr "Reader Revenue Manager: opción de pago"
 
-#: includes/Modules/Reader_Revenue_Manager.php:908
+#: includes/Modules/Reader_Revenue_Manager.php:933
 msgid "Reader Revenue Manager: Available product IDs"
 msgstr "Reader Revenue Manager: IDs de productos disponibles"
 
-#: includes/Modules/Reader_Revenue_Manager.php:923
+#: includes/Modules/Reader_Revenue_Manager.php:948
 msgid "Reader Revenue Manager: Product ID"
 msgstr "Reader Revenue Manager: ID del producto"
 
-#: includes/Modules/Reader_Revenue_Manager.php:931
+#: includes/Modules/Reader_Revenue_Manager.php:956
 msgid "Reader Revenue Manager: Post types"
 msgstr "Reader Revenue Manager: tipos de contenido"
 
-#: includes/Modules/Reader_Revenue_Manager.php:918
+#: includes/Modules/Reader_Revenue_Manager.php:943
 msgid "Reader Revenue Manager: Snippet placement"
 msgstr "Reader Revenue Manager: ubicación del fragmento de código"
 
-#: includes/Modules/Reader_Revenue_Manager.php:880
+#: includes/Modules/Reader_Revenue_Manager.php:905
 msgid "Sitewide"
 msgstr "En todo el sitio"
 
-#: includes/Modules/Reader_Revenue_Manager.php:879
+#: includes/Modules/Reader_Revenue_Manager.php:904
 msgid "Per post"
 msgstr "Por entrada"
 
+#: includes/Core/Site_Health/Debug_Data.php:677
+msgid "Conversion Tracking"
+msgstr "Seguimiento de conversiones"
+
 #. translators: %s: Sign in with Google service name
-#: includes/Modules/Sign_In_With_Google.php:782
+#: includes/Modules/Sign_In_With_Google.php:1061
 msgid "%s button added by Site Kit"
 msgstr "Botón %s añadido por Site Kit"
 
 #. translators: %1$s: Sign in with Google service name
-#: includes/Modules/Sign_In_With_Google.php:685
+#: includes/Modules/Sign_In_With_Google.php:873
 msgid "%1$s: Number of users who have authenticated using %1$s"
 msgstr "%1$s: Número de usuarios que se han identificado usando %1$s"
 
 #. translators: %s: Sign in with Google service name
-#: includes/Modules/Sign_In_With_Google.php:673
+#: includes/Modules/Sign_In_With_Google.php:861
 msgid "%s: One Tap Enabled"
 msgstr "%s: Activado un toque"
 
 #. translators: %s: Sign in with Google service name
-#: includes/Modules/Sign_In_With_Google.php:667
+#: includes/Modules/Sign_In_With_Google.php:855
 msgid "%s: Theme"
 msgstr "%s: Tema"
 
 #. translators: %s: Sign in with Google service name
-#: includes/Modules/Sign_In_With_Google.php:661
+#: includes/Modules/Sign_In_With_Google.php:849
 msgid "%s: Text"
 msgstr "%s: Texto"
 
 #. translators: %s: Sign in with Google service name
-#: includes/Modules/Sign_In_With_Google.php:655
+#: includes/Modules/Sign_In_With_Google.php:843
 msgid "%s: Shape"
 msgstr "%s: Forma"
 
 #. translators: %s: Sign in with Google service name
-#: includes/Modules/Sign_In_With_Google.php:649
+#: includes/Modules/Sign_In_With_Google.php:837
 msgid "%s: Client ID"
 msgstr "%s: ID de cliente"
 
 #. translators: %s: Sign in with Google service name
-#: includes/Modules/Sign_In_With_Google.php:302
+#: includes/Modules/Sign_In_With_Google.php:456
 msgid "Login with %s failed."
 msgstr "El acceso con %s ha fallado."
 
-#: includes/Core/Admin/Screens.php:582
+#: includes/Core/Admin/Screens.php:764
 msgid "Select Key Metrics"
 msgstr "Selecciona métricas clave"
 
-#: includes/Modules/Sign_In_With_Google.php:881
+#: includes/Modules/Sign_In_With_Google.php:1165
 msgid "Disconnect Google Account"
 msgstr "Desconectar la cuenta de Google"
 
-#: includes/Modules/Sign_In_With_Google.php:872
+#: includes/Modules/Sign_In_With_Google.php:1159
 msgid "This user can sign in with their Google account."
 msgstr "Este usuario puede acceder con su cuenta de Google."
 
-#: includes/Modules/Sign_In_With_Google.php:867
+#: includes/Modules/Sign_In_With_Google.php:1158
 msgid "You can sign in with your Google account."
 msgstr "Puedes acceder con tu cuenta de Google."
 
-#: includes/Modules/Sign_In_With_Google.php:305
+#: includes/Modules/Sign_In_With_Google.php:459
 msgid "The user is not registered on this site."
 msgstr "El usuario no está registrado en este sitio."
 
-#: includes/Modules/Reader_Revenue_Manager.php:405
-#: includes/Modules/Reader_Revenue_Manager.php:420
+#: includes/Modules/Reader_Revenue_Manager.php:597
+#: includes/Modules/Reader_Revenue_Manager.php:612
 msgid "Publication not found."
 msgstr "Publicación no encontrada."
 
-#: includes/Modules/AdSense.php:293
+#: includes/Modules/AdSense.php:289
 msgid "AdSense: Ad Blocking Recovery setup status"
 msgstr "Adsense: Estado de la configuración de la recuperación del bloqueo de anuncios"
 
-#: includes/Modules/AdSense.php:277
+#: includes/Modules/AdSense.php:273
 msgid "AdSense: Ad Blocking Recovery snippet placed"
 msgstr "Adsense: Fragmento de recuperación de bloqueo de anuncios colocado"
 
-#: includes/Modules/AdSense.php:264
+#: includes/Modules/AdSense.php:260
 msgid "AdSense: Web Stories Ad Unit ID"
 msgstr "Adsense: ID de unidad de anuncios de historias web"
 
-#: includes/Core/Site_Health/Debug_Data.php:692
+#: includes/Core/Site_Health/Debug_Data.php:721
 msgid "Key Metrics Source"
 msgstr "Origen de las métricas clave"
 
-#: includes/Core/Site_Health/Debug_Data.php:684
+#: includes/Core/Site_Health/Debug_Data.php:713
 msgid "Tailored Metrics"
 msgstr "Métricas a medida"
 
-#: includes/Core/Site_Health/Debug_Data.php:683
+#: includes/Core/Site_Health/Debug_Data.php:712
 msgid "Manual Selection"
 msgstr "Selección manual"
 
-#: includes/Core/Site_Health/Debug_Data.php:679
+#: includes/Core/Site_Health/Debug_Data.php:708
 msgid "Setup and Enabled"
 msgstr "Configuradas y activas"
 
-#: includes/Core/Site_Health/Debug_Data.php:678
+#: includes/Core/Site_Health/Debug_Data.php:707
 msgid "Setup and Disabled"
 msgstr "Configuradas e inactivas"
 
-#: includes/Core/Site_Health/Debug_Data.php:672
+#: includes/Core/Site_Health/Debug_Data.php:701
 msgid "Not setup"
 msgstr "Sin configurar"
 
-#: includes/Core/Site_Health/Debug_Data.php:671
-#: includes/Core/Site_Health/Debug_Data.php:688
+#: includes/Core/Site_Health/Debug_Data.php:700
+#: includes/Core/Site_Health/Debug_Data.php:717
 msgid "Key Metrics Status"
 msgstr "Estado de las métricas clave"
 
-#: includes/Modules/Sign_In_With_Google/Web_Tag.php:265
+#: includes/Modules/Sign_In_With_Google/Web_Tag.php:216
 msgid "End Sign in with Google button added by Site Kit"
 msgstr "Fin del botón añadido por Site Kit de acceso con Google"
 
-#: includes/Modules/Sign_In_With_Google/Web_Tag.php:256
+#: includes/Modules/Sign_In_With_Google/Web_Tag.php:202
 msgid "Sign in with Google button added by Site Kit"
 msgstr "Acceder con el botón de Google añadido por Site Kit"
 
@@ -737,17 +1431,17 @@ msgstr "Acceder con el botón de Google añadido por Site Kit"
 msgid "User must be authenticated to sync audiences."
 msgstr "El usuario debe estar identificado para sincronizar audiencias."
 
-#: includes/Modules/Ads.php:288
-msgid "Grow sales, leads or awareness for your business by advertising with Google Ads"
-msgstr "Aumenta las ventas, los contactos o la notoriedad de tu empresa anunciándote con Google Ads"
+#: includes/Modules/Ads.php:301
+msgid "Grow sales, leads, or awareness for your business by advertising with Google Ads"
+msgstr "Aumenta las ventas, los clientes potenciales o la notoriedad de tu empresa anunciándote con Google Ads"
 
-#: includes/Modules/Sign_In_With_Google.php:356
+#: includes/Modules/Sign_In_With_Google.php:530
 msgid "https://developers.google.com/identity/gsi/web/guides/overview"
 msgstr "https://developers.google.com/identity/gsi/web/guides/overview"
 
-#: includes/Modules/Sign_In_With_Google.php:355
-msgid "Improve user engagement, trust and data privacy, while creating a simple, secure and personalized experience for your visitors"
-msgstr "Mejora la implicación de los usuarios, la confianza y la privacidad de los datos, al tiempo que creas una experiencia sencilla, segura y personalizada para tus visitantes"
+#: includes/Modules/Sign_In_With_Google.php:529
+msgid "Improve user engagement, trust, and data privacy, while creating a simple, secure, and personalized experience for your visitors"
+msgstr "Mejora la participación de los usuarios, la confianza y la privacidad de los datos, al tiempo que creas una experiencia sencilla, segura y personalizada para tus visitantes"
 
 #: includes/Modules/Reader_Revenue_Manager/Web_Tag.php:140
 msgid "End Google Reader Revenue Manager snippet added by Site Kit"
@@ -757,11 +1451,11 @@ msgstr "Fin del fragmento de código Google Reader Revenue Manager añadido por 
 msgid "Google Reader Revenue Manager snippet added by Site Kit"
 msgstr "Fragmento de código de Google Reader Revenue Manager añadido por Site Kit"
 
-#: includes/Modules/Reader_Revenue_Manager.php:903
+#: includes/Modules/Reader_Revenue_Manager.php:928
 msgid "Reader Revenue Manager: Publication onboarding state"
 msgstr "Reader Revenue Manager: Estado de puesta en marcha de la publicación"
 
-#: includes/Modules/Reader_Revenue_Manager.php:898
+#: includes/Modules/Reader_Revenue_Manager.php:923
 msgid "Reader Revenue Manager: Publication ID"
 msgstr "Reader Revenue Manager: ID de la publicación"
 
@@ -769,24 +1463,19 @@ msgstr "Reader Revenue Manager: ID de la publicación"
 msgid "You do not have permission to activate plugins on this site."
 msgstr "No tienes permiso para activar plugins en este sitio."
 
-#: includes/Modules/Reader_Revenue_Manager.php:598
-#: dist/assets/js/googlesitekit-modules-reader-revenue-manager-210441df6a28c3022cb9.js:6
+#: includes/Modules/Reader_Revenue_Manager.php:657
+#: dist/assets/js/googlesitekit-modules-reader-revenue-manager-8a9b17eab6fde5b11129.js:10
 msgctxt "Service name"
 msgid "Reader Revenue Manager"
 msgstr "Reader Revenue Manager"
 
-#: includes/Modules/Analytics_4.php:687
+#: includes/Modules/Analytics_4.php:905
 msgid "Analytics: Site created audiences"
 msgstr "Analytics: Audiencias creadas en el sitio"
 
-#: includes/Core/Admin/Authorize_Application.php:126
+#: includes/Core/Admin/Authorize_Application.php:123
 msgid "Powered by Site Kit"
 msgstr "Funciona con Site Kit"
-
-#. translators: %s: Missing parameter name
-#: includes/Core/Expirables/REST_Expirable_Items_Controller.php:134
-msgid "Request parameter is invalid: %s."
-msgstr "El parámetro solicitado no es válido: %s."
 
 #: includes/Core/Site_Health/Debug_Data.php:651
 msgid "Active conversion event providers"
@@ -795,21 +1484,6 @@ msgstr "Proveedores de eventos de conversión activos"
 #: includes/Modules/Analytics_4/Web_Tag.php:74
 msgid "Please use the consent mode feature instead."
 msgstr "Por favor, usa la característica de modo de consentimiento en su lugar."
-
-#. translators: 1: provider classname 2: Conversion_Events_Provider classname
-#: includes/Core/Conversion_Tracking/Conversion_Tracking.php:237
-msgid "The '%1$s' class must extend the base conversion event provider class: %2$s"
-msgstr "La clase '%1$s' debe ampliar la clase de proveedor de eventos de conversión base: %2$s"
-
-#. translators: %s: provider classname
-#: includes/Core/Conversion_Tracking/Conversion_Tracking.php:227
-msgid "The '%s' class does not exist"
-msgstr "La clase '%s' no existe"
-
-#. translators: %s: provider slug
-#: includes/Core/Conversion_Tracking/Conversion_Tracking.php:217
-msgid "A conversion event provider class name is required to instantiate a provider: %s"
-msgstr "Se requiere un nombre de clase de proveedor de eventos de conversión para iniciar un proveedor. %s"
 
 #: includes/Modules/Ads/AMP_Tag.php:83
 msgid "Google Ads AMP snippet added by Site Kit"
@@ -827,19 +1501,19 @@ msgstr "Detectado"
 msgid "WP Consent API"
 msgstr "API de consentimiento de WP"
 
-#: includes/Modules/Analytics_4.php:676
+#: includes/Modules/Analytics_4.php:894
 msgid "Analytics: AdSense Linked Last Synced At"
 msgstr "Analytics: AdSense realizó la última sincronización a las"
 
-#: includes/Modules/Analytics_4.php:670
+#: includes/Modules/Analytics_4.php:888
 msgid "Analytics: AdSense Linked"
 msgstr "Analytics: AdSense vinculado"
 
-#: includes/Modules/Analytics_4.php:662
+#: includes/Modules/Analytics_4.php:880
 msgid "Analytics: Ads Linked Last Synced At"
 msgstr "Analytics: Anuncios sincronizados por última vez a las"
 
-#: includes/Modules/Analytics_4.php:657
+#: includes/Modules/Analytics_4.php:875
 msgid "Analytics: Ads Linked"
 msgstr "Analytics: Anuncios vinculados"
 
@@ -857,7 +1531,7 @@ msgid "Invalid parameter: %s."
 msgstr "Parámetro no válido: %s."
 
 #: includes/Core/Site_Health/Debug_Data.php:620
-#: dist/assets/js/googlesitekit-settings-e0eeed37ad66a5a24b78.js:8
+#: dist/assets/js/googlesitekit-settings-b95fb8905e819c5db5af.js:8
 msgid "Consent mode"
 msgstr "Modo de consentimiento"
 
@@ -869,16 +1543,16 @@ msgstr "Fin de la etiqueta Google (gtag.js) modo de consentimiento dataLayer añ
 msgid "Google tag (gtag.js) consent mode dataLayer added by Site Kit"
 msgstr "Etiqueta de Google (gtag.js) modo de consentimiento dataLayer añadido por Site Kit"
 
-#: includes/Modules/Analytics_4.php:663 includes/Modules/Analytics_4.php:677
+#: includes/Modules/Analytics_4.php:881 includes/Modules/Analytics_4.php:895
 msgid "Never synced"
 msgstr "Nunca sincronizado"
 
-#: includes/Modules/Ads.php:289
+#: includes/Modules/Ads.php:302
 msgid "https://google.com/ads"
 msgstr "https://google.com/ads"
 
-#: includes/Modules/Ads.php:287
-#: dist/assets/js/googlesitekit-modules-ads-862e5f7674756ddb9cef.js:1
+#: includes/Modules/Ads.php:300
+#: dist/assets/js/googlesitekit-modules-ads-644e6c6a292707a87796.js:1
 msgctxt "Service name"
 msgid "Ads"
 msgstr "Ads"
@@ -888,15 +1562,15 @@ msgstr "Ads"
 msgid "Invalid properties in audience: %s."
 msgstr "Propiedades no válidas en al audiencia: %s."
 
-#: includes/Modules/Analytics_4.php:946
+#: includes/Modules/Analytics_4.php:1204
 msgid "You’ll need to grant Site Kit permission to create new audiences for your Analytics property on your behalf."
 msgstr "Tendrás que conceder a Site Kit permiso para crear nuevos públicos para tu propiedad de Analytics en tu nombre."
 
-#: includes/Modules/AdSense.php:983
+#: includes/Modules/AdSense.php:684
 msgid "End Google AdSense meta tags added by Site Kit"
 msgstr "Acabar con las metaetiquetas de Google AdSense añadidas por Site Kit"
 
-#: includes/Modules/AdSense.php:979
+#: includes/Modules/AdSense.php:680
 msgid "Google AdSense meta tags added by Site Kit"
 msgstr "Metaetiquetas de Google AdSense añadidas por Site Kit"
 
@@ -946,42 +1620,45 @@ msgstr "Fragmento de Google %s añadido por Site Kit"
 
 #: includes/Core/Email_Reporting/Email_Reporting_Site_Health.php:96
 #: includes/Core/Site_Health/Debug_Data.php:621
+#: includes/Core/Site_Health/Debug_Data.php:680
 #: includes/Core/Tags/Google_Tag_Gateway/Google_Tag_Gateway.php:194
-#: dist/assets/js/googlesitekit-modules-ads-862e5f7674756ddb9cef.js:6
-#: dist/assets/js/googlesitekit-modules-analytics-4-d32e8a1b0cc6a2f34111.js:60
-#: dist/assets/js/googlesitekit-modules-sign-in-with-google-c98346038184d1c09161.js:5
-#: dist/assets/js/googlesitekit-modules-tagmanager-4bd00774d98213b4bfc2.js:12
+#: dist/assets/js/googlesitekit-modules-ads-644e6c6a292707a87796.js:32
+#: dist/assets/js/googlesitekit-modules-analytics-4-d0576e00f2bde3a78cfa.js:135
+#: dist/assets/js/googlesitekit-modules-sign-in-with-google-6e43e60495c65b40c539.js:6
+#: dist/assets/js/googlesitekit-modules-tagmanager-2ee7236aa2e633af7d5e.js:36
 msgid "Disabled"
 msgstr "Desactivado"
 
 #: includes/Core/Email_Reporting/Email_Reporting_Site_Health.php:96
 #: includes/Core/Site_Health/Debug_Data.php:621
 #: includes/Core/Tags/Google_Tag_Gateway/Google_Tag_Gateway.php:194
-#: dist/assets/js/googlesitekit-modules-ads-862e5f7674756ddb9cef.js:6
-#: dist/assets/js/googlesitekit-modules-analytics-4-d32e8a1b0cc6a2f34111.js:60
-#: dist/assets/js/googlesitekit-modules-sign-in-with-google-c98346038184d1c09161.js:5
-#: dist/assets/js/googlesitekit-modules-tagmanager-4bd00774d98213b4bfc2.js:12
+#: dist/assets/js/googlesitekit-modules-ads-644e6c6a292707a87796.js:32
+#: dist/assets/js/googlesitekit-modules-analytics-4-d0576e00f2bde3a78cfa.js:135
+#: dist/assets/js/googlesitekit-modules-sign-in-with-google-6e43e60495c65b40c539.js:6
+#: dist/assets/js/googlesitekit-modules-tagmanager-2ee7236aa2e633af7d5e.js:36
 msgid "Enabled"
 msgstr "Activado"
 
-#: includes/Core/Email_Reporting/Sections_Map.php:44
-#: dist/assets/js/googlesitekit-datastore-user-bd01adc6515c68c24c28.js:1
-#: dist/assets/js/googlesitekit-main-dashboard-aaba8bfbb64fff8fffed.js:22
-#: dist/assets/js/googlesitekit-metric-selection-c1fe6311f583b356bd9f.js:13
-#: dist/assets/js/googlesitekit-modules-adsense-92b16ba82685a12b822e.js:22
-#: dist/assets/js/googlesitekit-modules-analytics-4-d32e8a1b0cc6a2f34111.js:48
-#: dist/assets/js/googlesitekit-modules-search-console-0a97fdb5b0931df88ac5.js:13
-#: dist/assets/js/googlesitekit-settings-e0eeed37ad66a5a24b78.js:15
-#: dist/assets/js/googlesitekit-widgets-9eabad7897339ab9d8a8.js:7
+#: includes/Core/Email_Reporting/Sections_Map.php:45
+#: dist/assets/js/googlesitekit-datastore-user-fd70867c216574e3f5e7.js:23
+#: dist/assets/js/googlesitekit-main-dashboard-fa8452856087760c013a.js:47
+#: dist/assets/js/googlesitekit-metric-selection-2103a2f88f9985e054f6.js:35
+#: dist/assets/js/googlesitekit-modules-adsense-c52e2b57bc47a92cddb8.js:46
+#: dist/assets/js/googlesitekit-modules-analytics-4-d0576e00f2bde3a78cfa.js:123
+#: dist/assets/js/googlesitekit-modules-search-console-1c407245d06579f6a6ac.js:33
+#: dist/assets/js/googlesitekit-settings-b95fb8905e819c5db5af.js:37
+#: dist/assets/js/googlesitekit-widgets-5117b93d1aab8a381f70.js:43
 msgid "Top categories by pageviews"
 msgstr "Principales categorías por páginas vistas"
 
-#: includes/Core/Email_Reporting/Notices/Analytics_Setup_Email_Notice.php:164
-#: dist/assets/js/googlesitekit-entity-dashboard-f1768a126ca2c3d8f735.js:24
-#: dist/assets/js/googlesitekit-main-dashboard-aaba8bfbb64fff8fffed.js:37
-#: dist/assets/js/googlesitekit-modules-analytics-4-d32e8a1b0cc6a2f34111.js:9
-#: dist/assets/js/googlesitekit-notifications-4dfa960213a113a5610a.js:5
-#: dist/assets/js/googlesitekit-settings-e0eeed37ad66a5a24b78.js:27
+#: includes/Core/Email_Reporting/Notices/Analytics_Setup_Email_Notice.php:153
+#: dist/assets/js/googlesitekit-entity-dashboard-38b6e2bd6505afc89ae9.js:50
+#: dist/assets/js/googlesitekit-features-537161bc5af572c135fc.js:40
+#: dist/assets/js/googlesitekit-main-dashboard-fa8452856087760c013a.js:63
+#: dist/assets/js/googlesitekit-modules-analytics-4-d0576e00f2bde3a78cfa.js:11
+#: dist/assets/js/googlesitekit-modules-analytics-4-d0576e00f2bde3a78cfa.js:51
+#: dist/assets/js/googlesitekit-notifications-d244569d446e62004a2f.js:5
+#: dist/assets/js/googlesitekit-settings-b95fb8905e819c5db5af.js:41
 msgid "Understand how visitors interact with your content"
 msgstr "Comprende cómo interactúan los visitantes con tu contenido"
 
@@ -990,7 +1667,7 @@ msgstr "Comprende cómo interactúan los visitantes con tu contenido"
 msgid "Invalid custom dimension slug: %s."
 msgstr "Slug de dimensión personalizada no válido: %s."
 
-#: includes/Modules/Analytics_4.php:644
+#: includes/Modules/Analytics_4.php:862
 msgid "Analytics: Available Custom Dimensions"
 msgstr "Analytics: Dimensiones personalizadas disponibles"
 
@@ -1009,37 +1686,34 @@ msgstr "Propiedades no válidas en customDimension: %s."
 msgid "Invalid properties in enhancedMeasurementSettings: %s."
 msgstr "Propiedades no válidas en enhancedMeasurementSettings: %s."
 
-#: includes/Modules/Analytics_4.php:902
+#: includes/Modules/Analytics_4.php:1153
 msgid "You’ll need to grant Site Kit permission to update enhanced measurement settings for this Analytics web data stream on your behalf."
 msgstr "Tendrás que conceder permiso a Site Kit para que actualice la configuración de medición mejorada para este flujo de datos web de Analytics en tu nombre."
 
-#: includes/Core/Key_Metrics/REST_Key_Metrics_Controller.php:128
-msgid "Selected metrics cannot be empty."
-msgstr "Las métricas seleccionadas no pueden estar vacías."
-
-#: includes/Modules/AdSense.php:1122
+#: includes/Modules/AdSense.php:733
 msgid "Not set up"
 msgstr "No configurado"
 
-#: includes/Modules/AdSense.php:1120
+#: includes/Modules/AdSense.php:731
+#: dist/assets/js/googlesitekit-modules-reader-revenue-manager-8a9b17eab6fde5b11129.js:10
 msgid "Setup complete"
 msgstr "Configuración completada"
 
-#: includes/Modules/AdSense.php:1118
+#: includes/Modules/AdSense.php:729
 msgid "Snippet is placed"
 msgstr "El fragmento está colocado"
 
-#: includes/Modules/AdSense.php:285
+#: includes/Modules/AdSense.php:281
 msgid "AdSense: Ad Blocking Recovery error protection snippet placed"
 msgstr "AdSense: Fragmento de código de recuperación del bloqueo de anuncios colocado"
 
 #: includes/Core/Email_Reporting/Email_Reporting_Site_Health.php:70
 #: includes/Core/Email_Reporting/Email_Reporting_Site_Health.php:142
-#: includes/Modules/AdSense.php:273
+#: includes/Modules/AdSense.php:269
 msgid "Not available"
 msgstr "No disponible"
 
-#: includes/Modules/AdSense.php:269
+#: includes/Modules/AdSense.php:265
 msgid "AdSense: Setup completed at"
 msgstr "AdSense: Configuración completada a las"
 
@@ -1060,26 +1734,31 @@ msgid "Google AdSense Ad Blocking Recovery snippet added by Site Kit"
 msgstr "Fragmento de código de recuperación de bloqueo de anuncios de Google AdSense añadido por Site Kit."
 
 #: includes/Core/Email_Reporting/Email_Report_Section_Builder.php:102
-#: dist/assets/js/googlesitekit-datastore-user-bd01adc6515c68c24c28.js:1
-#: dist/assets/js/googlesitekit-main-dashboard-aaba8bfbb64fff8fffed.js:9
-#: dist/assets/js/googlesitekit-main-dashboard-aaba8bfbb64fff8fffed.js:22
-#: dist/assets/js/googlesitekit-metric-selection-c1fe6311f583b356bd9f.js:13
-#: dist/assets/js/googlesitekit-modules-adsense-92b16ba82685a12b822e.js:22
-#: dist/assets/js/googlesitekit-modules-analytics-4-d32e8a1b0cc6a2f34111.js:38
-#: dist/assets/js/googlesitekit-modules-analytics-4-d32e8a1b0cc6a2f34111.js:48
-#: dist/assets/js/googlesitekit-modules-search-console-0a97fdb5b0931df88ac5.js:13
-#: dist/assets/js/googlesitekit-settings-e0eeed37ad66a5a24b78.js:15
-#: dist/assets/js/googlesitekit-widgets-9eabad7897339ab9d8a8.js:7
+#: dist/assets/js/googlesitekit-datastore-user-fd70867c216574e3f5e7.js:23
+#: dist/assets/js/googlesitekit-main-dashboard-fa8452856087760c013a.js:10
+#: dist/assets/js/googlesitekit-main-dashboard-fa8452856087760c013a.js:47
+#: dist/assets/js/googlesitekit-metric-selection-2103a2f88f9985e054f6.js:35
+#: dist/assets/js/googlesitekit-modules-adsense-c52e2b57bc47a92cddb8.js:46
+#: dist/assets/js/googlesitekit-modules-analytics-4-d0576e00f2bde3a78cfa.js:37
+#: dist/assets/js/googlesitekit-modules-analytics-4-d0576e00f2bde3a78cfa.js:52
+#: dist/assets/js/googlesitekit-modules-analytics-4-d0576e00f2bde3a78cfa.js:123
+#: dist/assets/js/googlesitekit-modules-search-console-1c407245d06579f6a6ac.js:33
+#: dist/assets/js/googlesitekit-settings-b95fb8905e819c5db5af.js:37
+#: dist/assets/js/googlesitekit-widgets-5117b93d1aab8a381f70.js:9
+#: dist/assets/js/googlesitekit-widgets-5117b93d1aab8a381f70.js:43
 msgid "New visitors"
 msgstr "Visitantes nuevos"
 
 #: includes/Core/Email_Reporting/Email_Report_Section_Builder.php:101
+#: dist/assets/js/googlesitekit-modules-analytics-4-d0576e00f2bde3a78cfa.js:34
+#: dist/assets/js/googlesitekit-modules-analytics-4-d0576e00f2bde3a78cfa.js:37
+#: dist/assets/js/googlesitekit-modules-analytics-4-d0576e00f2bde3a78cfa.js:39
 msgid "Total visitors"
 msgstr "Total de visitantes"
 
-#: includes/Core/Admin/Screens.php:573
-#: dist/assets/js/googlesitekit-ad-blocking-recovery-04759e051c27a83a5a63.js:13
-#: dist/assets/js/googlesitekit-modules-adsense-92b16ba82685a12b822e.js:28
+#: includes/Core/Admin/Screens.php:755
+#: dist/assets/js/googlesitekit-ad-blocking-recovery-4326895721c41184b55e.js:37
+#: dist/assets/js/googlesitekit-modules-adsense-c52e2b57bc47a92cddb8.js:52
 msgid "Ad Blocking Recovery"
 msgstr "Recuperación del bloqueo de anuncios"
 
@@ -1095,47 +1774,44 @@ msgstr "El nombre de la métrica debe coincidir con la expresión %1$s: %2$s"
 msgid "Metric names should match the expression %1$s: %2$s"
 msgstr "Los nombres de las métricas deben coincidir con la expresión %1$s: %2$s"
 
-#: includes/Core/Modules/REST_Modules_Controller.php:552
+#: includes/Core/Modules/REST_Modules_Controller.php:586
 msgid "Module does not support setting data available state."
 msgstr "El módulo no admite el ajuste del estado de datos disponibles."
 
-#: includes/Modules/Analytics_4.php:1788
+#: includes/Modules/Analytics_4.php:2154
 #: includes/Modules/Analytics_4/Datapoints/Create_Audience.php:65
 #: includes/Modules/Analytics_4/Datapoints/Get_Batch_Report.php:100
 #: includes/Modules/Analytics_4/Datapoints/Get_Key_Events.php:64
+#: includes/Modules/Analytics_4/Datapoints/Get_Plain_Permalink_Top_Posts.php:140
 #: includes/Modules/Analytics_4/Datapoints/Get_Report.php:93
 #: includes/Modules/Analytics_4/Datapoints/Sync_Audiences.php:90
 #: includes/Modules/Analytics_4/Datapoints/Sync_Custom_Dimensions.php:73
 msgid "No connected Google Analytics property ID."
 msgstr "No hay ID de propiedad de Google Analytics conectado."
 
-#: includes/Core/Key_Metrics/REST_Key_Metrics_Controller.php:140
-msgid "No more than 4 key metrics can be selected."
-msgstr "No se pueden seleccionar más de 4 métricas clave."
-
-#: includes/Core/Modules/REST_Modules_Controller.php:161
+#: includes/Core/Modules/REST_Modules_Controller.php:159
 msgid "Whether the module is recoverable."
 msgstr "Si el módulo es recuperable."
 
-#: includes/Core/Modules/REST_Modules_Controller.php:157
+#: includes/Core/Modules/REST_Modules_Controller.php:155
 msgid "Whether the module is shareable."
 msgstr "Si el módulo se puede compartir."
 
 #. translators: %s: is replaced with a comma separated list of the invalid
 #. dimensions.
-#: includes/Modules/AdSense.php:1085
-#: includes/Modules/Analytics_4/Report/RequestHelpers.php:310
+#: includes/Modules/AdSense/Datapoints/Get_Report.php:319
+#: includes/Modules/Analytics_4/Report/RequestHelpers.php:315
 msgid "Unsupported dimensions requested: %s"
 msgstr "Solicitadas dimensiones no admitidas: %s"
 
 #. translators: %s: is replaced with a comma separated list of the invalid
 #. metrics.
-#: includes/Modules/AdSense.php:1041
-#: includes/Modules/Analytics_4/Report/RequestHelpers.php:241
+#: includes/Modules/AdSense/Datapoints/Get_Report.php:276
+#: includes/Modules/Analytics_4/Report/RequestHelpers.php:242
 msgid "Unsupported metrics requested: %s"
 msgstr "Solicitadas métricas no admitidas: %s"
 
-#: includes/Core/Modules/REST_Modules_Controller.php:659
+#: includes/Core/Modules/REST_Modules_Controller.php:735
 msgid "Request parameter slugs is not valid."
 msgstr "Los slugs del parámetro de la solicitud no son válidos."
 
@@ -1147,13 +1823,13 @@ msgstr "El plugin Site Kit by Google <strong>todavía no ofrece</strong> un modo
 msgid "Inactive widgets"
 msgstr "Widgets inactivos"
 
-#: includes/Core/Modules/REST_Modules_Controller.php:584
-#: includes/Core/Modules/REST_Modules_Controller.php:608
+#: includes/Core/Modules/REST_Modules_Controller.php:646
+#: includes/Core/Modules/REST_Modules_Controller.php:670
 msgid "Module must be active to request data."
 msgstr "El módulo debe estar activo para solicitar datos."
 
 #. translators: 1: Admin splash URL. 2: Support link URL.
-#: includes/Core/Authentication/Authentication.php:1342
+#: includes/Core/Authentication/Authentication.php:1434
 msgid "<a href=\"%1$s\">Please try again</a>. Retry didn’t work? <a href=\"%2$s\" target=\"_blank\">Get help</a>."
 msgstr "<a href=\"%1$s\">Por favor, inténtalo de nuevo</a>. ¿No ha funcionado reintentarlo? <a href=\"%2$s\" target=\"_blank\">Consigue ayuda</a>."
 
@@ -1167,6 +1843,33 @@ msgstr "Site Kit requiere la versión %s de WordPress o superior"
 msgid "Site Kit requires PHP version %s or higher"
 msgstr "Site Kit requiere la versión %s de PHP o superior"
 
+#: includes/Core/Email_Reporting/Content_Map.php:320
+#: includes/Core/Email_Reporting/Content_Map.php:326
+#: dist/assets/js/googlesitekit-adminbar-badce2ec97d9be731c88.js:38
+#: dist/assets/js/googlesitekit-entity-dashboard-38b6e2bd6505afc89ae9.js:42
+#: dist/assets/js/googlesitekit-entity-dashboard-38b6e2bd6505afc89ae9.js:51
+#: dist/assets/js/googlesitekit-features-537161bc5af572c135fc.js:41
+#: dist/assets/js/googlesitekit-main-dashboard-fa8452856087760c013a.js:55
+#: dist/assets/js/googlesitekit-main-dashboard-fa8452856087760c013a.js:64
+#: dist/assets/js/googlesitekit-main-dashboard-fa8452856087760c013a.js:65
+#: dist/assets/js/googlesitekit-main-dashboard-fa8452856087760c013a.js:69
+#: dist/assets/js/googlesitekit-main-dashboard-fa8452856087760c013a.js:71
+#: dist/assets/js/googlesitekit-modules-adsense-c52e2b57bc47a92cddb8.js:47
+#: dist/assets/js/googlesitekit-modules-analytics-4-d0576e00f2bde3a78cfa.js:131
+#: dist/assets/js/googlesitekit-modules-analytics-4-d0576e00f2bde3a78cfa.js:135
+#: dist/assets/js/googlesitekit-modules-analytics-4-d0576e00f2bde3a78cfa.js:139
+#: dist/assets/js/googlesitekit-modules-analytics-4-d0576e00f2bde3a78cfa.js:141
+#: dist/assets/js/googlesitekit-modules-pagespeed-insights-d4436da7e131f0d7009a.js:31
+#: dist/assets/js/googlesitekit-modules-search-console-1c407245d06579f6a6ac.js:35
+#: dist/assets/js/googlesitekit-settings-b95fb8905e819c5db5af.js:42
+#: dist/assets/js/googlesitekit-widgets-5117b93d1aab8a381f70.js:51
+#: dist/assets/js/googlesitekit-widgets-5117b93d1aab8a381f70.js:54
+#: dist/assets/js/googlesitekit-widgets-5117b93d1aab8a381f70.js:58
+#: dist/assets/js/googlesitekit-widgets-5117b93d1aab8a381f70.js:60
+#: dist/assets/js/googlesitekit-wp-dashboard-7457be3ef545ef656f3d.js:38
+msgid "Request access"
+msgstr "Solicitar acceso"
+
 #: includes/Core/Dashboard_Sharing/View_Only_Pointer.php:81
 msgid "Check Site Kit’s dashboard to find out how much traffic your site is getting, your most popular pages, top keywords people use to find your site on Search, and more."
 msgstr "Revisa el escritorio de Site Kit para descubrir cuánto tráfico está teniendo tu sitio, tus páginas más populares, las principales palabras clave que usa la gente para encontrar tu sitio en las búsquedas y más."
@@ -1176,117 +1879,122 @@ msgid "You now have access to Site Kit"
 msgstr "Ahora tienes acceso a Site Kit"
 
 #. translators: %s: is replaced with the invalid dimension.
-#: includes/Modules/AdSense.php:1096
-#: includes/Modules/Analytics_4/Report/RequestHelpers.php:321
+#: includes/Modules/AdSense/Datapoints/Get_Report.php:330
+#: includes/Modules/Analytics_4/Report/RequestHelpers.php:326
 msgid "Unsupported dimension requested: %s"
 msgstr "Solicitada una dimensión no admitida: %s"
 
 #. translators: %s: is replaced with the invalid metric.
-#: includes/Modules/AdSense.php:1052
-#: includes/Modules/Analytics_4/Report/RequestHelpers.php:252
+#: includes/Modules/AdSense/Datapoints/Get_Report.php:287
+#: includes/Modules/Analytics_4/Report/RequestHelpers.php:253
 msgid "Unsupported metric requested: %s"
 msgstr "Solicitada una métrica no admitida: %s"
 
-#: includes/Modules/Reader_Revenue_Manager.php:878
+#: includes/Modules/Reader_Revenue_Manager.php:903
 msgid "Post types"
 msgstr "Tipos de contenido"
 
 #. translators: 1: Support link URL. 2: Get help string.
-#: includes/Core/Authentication/Setup.php:136
+#: includes/Core/Authentication/Setup.php:138
 msgid "<a href=\"%1$s\" target=\"_blank\">%2$s</a>"
 msgstr "<a href=\"%1$s\" target=\"_blank\">%2$s</a>"
 
 #. translators: 1: Plugin name. 2: URL change message. 3: Proxy setup URL. 4:
 #. Reconnect string. 5: Proxy support link for the url-has-changed help page.
 #. 6: Help link message.
-#: includes/Core/Authentication/Authentication.php:1071
+#: includes/Core/Authentication/Authentication.php:1131
 msgid "%1$s: %2$s <a href=\"%3$s\">%4$s</a>. <a target=\"_blank\" href=\"%5$s\">%6$s</a>"
 msgstr "%1$s: %2$s <a href=\"%3$s\">%4$s</a>. <a target=\"_blank\" href=\"%5$s\">%6$s</a>"
 
-#: includes/Core/Authentication/Authentication.php:1077
-#: includes/Core/Authentication/Setup.php:138
-#: dist/assets/js/googlesitekit-ad-blocking-recovery-04759e051c27a83a5a63.js:10
-#: dist/assets/js/googlesitekit-adminbar-37fd6d2b23c2380ff5b0.js:14
-#: dist/assets/js/googlesitekit-entity-dashboard-f1768a126ca2c3d8f735.js:17
-#: dist/assets/js/googlesitekit-entity-dashboard-f1768a126ca2c3d8f735.js:24
-#: dist/assets/js/googlesitekit-entity-dashboard-f1768a126ca2c3d8f735.js:25
-#: dist/assets/js/googlesitekit-entity-dashboard-f1768a126ca2c3d8f735.js:26
-#: dist/assets/js/googlesitekit-main-dashboard-aaba8bfbb64fff8fffed.js:5
-#: dist/assets/js/googlesitekit-main-dashboard-aaba8bfbb64fff8fffed.js:30
-#: dist/assets/js/googlesitekit-main-dashboard-aaba8bfbb64fff8fffed.js:37
-#: dist/assets/js/googlesitekit-main-dashboard-aaba8bfbb64fff8fffed.js:38
-#: dist/assets/js/googlesitekit-main-dashboard-aaba8bfbb64fff8fffed.js:39
-#: dist/assets/js/googlesitekit-main-dashboard-aaba8bfbb64fff8fffed.js:43
-#: dist/assets/js/googlesitekit-main-dashboard-aaba8bfbb64fff8fffed.js:45
-#: dist/assets/js/googlesitekit-modules-10acee58292c82b9c84a.js:5
-#: dist/assets/js/googlesitekit-modules-ads-862e5f7674756ddb9cef.js:6
-#: dist/assets/js/googlesitekit-modules-adsense-92b16ba82685a12b822e.js:22
-#: dist/assets/js/googlesitekit-modules-adsense-92b16ba82685a12b822e.js:23
-#: dist/assets/js/googlesitekit-modules-adsense-92b16ba82685a12b822e.js:25
-#: dist/assets/js/googlesitekit-modules-analytics-4-d32e8a1b0cc6a2f34111.js:48
-#: dist/assets/js/googlesitekit-modules-analytics-4-d32e8a1b0cc6a2f34111.js:56
-#: dist/assets/js/googlesitekit-modules-analytics-4-d32e8a1b0cc6a2f34111.js:60
-#: dist/assets/js/googlesitekit-modules-analytics-4-d32e8a1b0cc6a2f34111.js:64
-#: dist/assets/js/googlesitekit-modules-analytics-4-d32e8a1b0cc6a2f34111.js:66
-#: dist/assets/js/googlesitekit-modules-pagespeed-insights-bac72b388bb32d31255c.js:8
-#: dist/assets/js/googlesitekit-modules-search-console-0a97fdb5b0931df88ac5.js:13
-#: dist/assets/js/googlesitekit-modules-search-console-0a97fdb5b0931df88ac5.js:15
-#: dist/assets/js/googlesitekit-notifications-4dfa960213a113a5610a.js:9
-#: dist/assets/js/googlesitekit-settings-e0eeed37ad66a5a24b78.js:23
-#: dist/assets/js/googlesitekit-settings-e0eeed37ad66a5a24b78.js:27
-#: dist/assets/js/googlesitekit-settings-e0eeed37ad66a5a24b78.js:28
-#: dist/assets/js/googlesitekit-settings-e0eeed37ad66a5a24b78.js:29
-#: dist/assets/js/googlesitekit-settings-e0eeed37ad66a5a24b78.js:30
-#: dist/assets/js/googlesitekit-settings-e0eeed37ad66a5a24b78.js:31
-#: dist/assets/js/googlesitekit-settings-e0eeed37ad66a5a24b78.js:35
-#: dist/assets/js/googlesitekit-settings-e0eeed37ad66a5a24b78.js:37
-#: dist/assets/js/googlesitekit-splash-86ddd506e4d3e8c9b919.js:4
-#: dist/assets/js/googlesitekit-splash-86ddd506e4d3e8c9b919.js:7
-#: dist/assets/js/googlesitekit-splash-86ddd506e4d3e8c9b919.js:10
-#: dist/assets/js/googlesitekit-widgets-9eabad7897339ab9d8a8.js:7
-#: dist/assets/js/googlesitekit-widgets-9eabad7897339ab9d8a8.js:15
-#: dist/assets/js/googlesitekit-widgets-9eabad7897339ab9d8a8.js:18
-#: dist/assets/js/googlesitekit-widgets-9eabad7897339ab9d8a8.js:22
-#: dist/assets/js/googlesitekit-widgets-9eabad7897339ab9d8a8.js:24
-#: dist/assets/js/googlesitekit-wp-dashboard-2bf4137f4e05c84f2f90.js:14
+#: includes/Core/Authentication/Authentication.php:1137
+#: includes/Core/Authentication/Setup.php:140
+#: dist/assets/js/googlesitekit-ad-blocking-recovery-4326895721c41184b55e.js:37
+#: dist/assets/js/googlesitekit-adminbar-badce2ec97d9be731c88.js:38
+#: dist/assets/js/googlesitekit-entity-dashboard-38b6e2bd6505afc89ae9.js:42
+#: dist/assets/js/googlesitekit-entity-dashboard-38b6e2bd6505afc89ae9.js:50
+#: dist/assets/js/googlesitekit-entity-dashboard-38b6e2bd6505afc89ae9.js:51
+#: dist/assets/js/googlesitekit-entity-dashboard-38b6e2bd6505afc89ae9.js:52
+#: dist/assets/js/googlesitekit-features-537161bc5af572c135fc.js:4
+#: dist/assets/js/googlesitekit-features-537161bc5af572c135fc.js:40
+#: dist/assets/js/googlesitekit-features-537161bc5af572c135fc.js:41
+#: dist/assets/js/googlesitekit-features-537161bc5af572c135fc.js:42
+#: dist/assets/js/googlesitekit-main-dashboard-fa8452856087760c013a.js:3
+#: dist/assets/js/googlesitekit-main-dashboard-fa8452856087760c013a.js:55
+#: dist/assets/js/googlesitekit-main-dashboard-fa8452856087760c013a.js:63
+#: dist/assets/js/googlesitekit-main-dashboard-fa8452856087760c013a.js:64
+#: dist/assets/js/googlesitekit-main-dashboard-fa8452856087760c013a.js:65
+#: dist/assets/js/googlesitekit-main-dashboard-fa8452856087760c013a.js:69
+#: dist/assets/js/googlesitekit-main-dashboard-fa8452856087760c013a.js:71
+#: dist/assets/js/googlesitekit-modules-ads-644e6c6a292707a87796.js:32
+#: dist/assets/js/googlesitekit-modules-adsense-c52e2b57bc47a92cddb8.js:46
+#: dist/assets/js/googlesitekit-modules-adsense-c52e2b57bc47a92cddb8.js:47
+#: dist/assets/js/googlesitekit-modules-adsense-c52e2b57bc47a92cddb8.js:52
+#: dist/assets/js/googlesitekit-modules-analytics-4-d0576e00f2bde3a78cfa.js:123
+#: dist/assets/js/googlesitekit-modules-analytics-4-d0576e00f2bde3a78cfa.js:131
+#: dist/assets/js/googlesitekit-modules-analytics-4-d0576e00f2bde3a78cfa.js:135
+#: dist/assets/js/googlesitekit-modules-analytics-4-d0576e00f2bde3a78cfa.js:139
+#: dist/assets/js/googlesitekit-modules-analytics-4-d0576e00f2bde3a78cfa.js:141
+#: dist/assets/js/googlesitekit-modules-b5b605c6302ff00c6984.js:27
+#: dist/assets/js/googlesitekit-modules-pagespeed-insights-d4436da7e131f0d7009a.js:31
+#: dist/assets/js/googlesitekit-modules-search-console-1c407245d06579f6a6ac.js:33
+#: dist/assets/js/googlesitekit-modules-search-console-1c407245d06579f6a6ac.js:35
+#: dist/assets/js/googlesitekit-notifications-d244569d446e62004a2f.js:9
+#: dist/assets/js/googlesitekit-settings-b95fb8905e819c5db5af.js:41
+#: dist/assets/js/googlesitekit-settings-b95fb8905e819c5db5af.js:42
+#: dist/assets/js/googlesitekit-settings-b95fb8905e819c5db5af.js:43
+#: dist/assets/js/googlesitekit-settings-b95fb8905e819c5db5af.js:44
+#: dist/assets/js/googlesitekit-splash-5e9709031f575dad3c43.js:4
+#: dist/assets/js/googlesitekit-splash-5e9709031f575dad3c43.js:8
+#: dist/assets/js/googlesitekit-widgets-5117b93d1aab8a381f70.js:43
+#: dist/assets/js/googlesitekit-widgets-5117b93d1aab8a381f70.js:51
+#: dist/assets/js/googlesitekit-widgets-5117b93d1aab8a381f70.js:54
+#: dist/assets/js/googlesitekit-widgets-5117b93d1aab8a381f70.js:58
+#: dist/assets/js/googlesitekit-widgets-5117b93d1aab8a381f70.js:60
+#: dist/assets/js/googlesitekit-wp-dashboard-7457be3ef545ef656f3d.js:38
 msgid "Get help"
 msgstr "Obtener ayuda"
 
 #. translators: %s: Sign in with Google service name
 #. translators: %1$s: Sign in with Google service name
 #. translators: %1$s: Sign in with Google service name, %2$s: Plugin name
-#: includes/Modules/Sign_In_With_Google.php:302
-#: includes/Modules/Sign_In_With_Google.php:354
-#: includes/Modules/Sign_In_With_Google.php:649
-#: includes/Modules/Sign_In_With_Google.php:655
-#: includes/Modules/Sign_In_With_Google.php:661
-#: includes/Modules/Sign_In_With_Google.php:667
-#: includes/Modules/Sign_In_With_Google.php:673
-#: includes/Modules/Sign_In_With_Google.php:679
-#: includes/Modules/Sign_In_With_Google.php:685
-#: includes/Modules/Sign_In_With_Google.php:782
+#: includes/Modules/Sign_In_With_Google.php:456
+#: includes/Modules/Sign_In_With_Google.php:467
+#: includes/Modules/Sign_In_With_Google.php:477
+#: includes/Modules/Sign_In_With_Google.php:528
+#: includes/Modules/Sign_In_With_Google.php:837
+#: includes/Modules/Sign_In_With_Google.php:843
+#: includes/Modules/Sign_In_With_Google.php:849
+#: includes/Modules/Sign_In_With_Google.php:855
 #: includes/Modules/Sign_In_With_Google.php:861
-#: dist/assets/js/googlesitekit-ad-blocking-recovery-04759e051c27a83a5a63.js:8
-#: dist/assets/js/googlesitekit-entity-dashboard-f1768a126ca2c3d8f735.js:9
-#: dist/assets/js/googlesitekit-key-metrics-setup-827d3f5a9f77941087d0.js:5
-#: dist/assets/js/googlesitekit-main-dashboard-aaba8bfbb64fff8fffed.js:17
-#: dist/assets/js/googlesitekit-metric-selection-c1fe6311f583b356bd9f.js:8
-#: dist/assets/js/googlesitekit-modules-adsense-92b16ba82685a12b822e.js:17
-#: dist/assets/js/googlesitekit-modules-sign-in-with-google-c98346038184d1c09161.js:2
-#: dist/assets/js/googlesitekit-modules-sign-in-with-google-c98346038184d1c09161.js:3
-#: dist/assets/js/googlesitekit-modules-sign-in-with-google-c98346038184d1c09161.js:4
-#: dist/assets/js/googlesitekit-modules-sign-in-with-google-c98346038184d1c09161.js:5
-#: dist/assets/js/googlesitekit-modules-sign-in-with-google-c98346038184d1c09161.js:7
-#: dist/assets/js/googlesitekit-modules-sign-in-with-google-c98346038184d1c09161.js:8
-#: dist/assets/js/googlesitekit-modules-sign-in-with-google-c98346038184d1c09161.js:9
-#: dist/assets/js/googlesitekit-modules-sign-in-with-google-c98346038184d1c09161.js:10
-#: dist/assets/js/googlesitekit-modules-sign-in-with-google-c98346038184d1c09161.js:11
-#: dist/assets/js/googlesitekit-modules-sign-in-with-google-c98346038184d1c09161.js:12
-#: dist/assets/js/googlesitekit-settings-e0eeed37ad66a5a24b78.js:15
-#: dist/assets/js/googlesitekit-splash-86ddd506e4d3e8c9b919.js:2
-#: dist/assets/js/googlesitekit-splash-86ddd506e4d3e8c9b919.js:4
-#: dist/assets/js/googlesitekit-splash-86ddd506e4d3e8c9b919.js:19
-#: dist/assets/js/googlesitekit-user-input-82d4842bfaca05d05ea4.js:9
+#: includes/Modules/Sign_In_With_Google.php:867
+#: includes/Modules/Sign_In_With_Google.php:873
+#: includes/Modules/Sign_In_With_Google.php:1061
+#: includes/Modules/Sign_In_With_Google.php:1150
+#: dist/assets/js/googlesitekit-ad-blocking-recovery-4326895721c41184b55e.js:32
+#: dist/assets/js/googlesitekit-entity-dashboard-38b6e2bd6505afc89ae9.js:34
+#: dist/assets/js/googlesitekit-features-537161bc5af572c135fc.js:33
+#: dist/assets/js/googlesitekit-key-metrics-setup-688e68a1dca1dc521d85.js:27
+#: dist/assets/js/googlesitekit-main-dashboard-fa8452856087760c013a.js:42
+#: dist/assets/js/googlesitekit-metric-selection-2103a2f88f9985e054f6.js:30
+#: dist/assets/js/googlesitekit-modules-adsense-c52e2b57bc47a92cddb8.js:41
+#: dist/assets/js/googlesitekit-modules-analytics-4-d0576e00f2bde3a78cfa.js:118
+#: dist/assets/js/googlesitekit-modules-reader-revenue-manager-8a9b17eab6fde5b11129.js:54
+#: dist/assets/js/googlesitekit-modules-sign-in-with-google-6e43e60495c65b40c539.js:2
+#: dist/assets/js/googlesitekit-modules-sign-in-with-google-6e43e60495c65b40c539.js:3
+#: dist/assets/js/googlesitekit-modules-sign-in-with-google-6e43e60495c65b40c539.js:4
+#: dist/assets/js/googlesitekit-modules-sign-in-with-google-6e43e60495c65b40c539.js:5
+#: dist/assets/js/googlesitekit-modules-sign-in-with-google-6e43e60495c65b40c539.js:6
+#: dist/assets/js/googlesitekit-modules-sign-in-with-google-6e43e60495c65b40c539.js:8
+#: dist/assets/js/googlesitekit-modules-sign-in-with-google-6e43e60495c65b40c539.js:9
+#: dist/assets/js/googlesitekit-modules-sign-in-with-google-6e43e60495c65b40c539.js:10
+#: dist/assets/js/googlesitekit-modules-sign-in-with-google-6e43e60495c65b40c539.js:11
+#: dist/assets/js/googlesitekit-modules-sign-in-with-google-6e43e60495c65b40c539.js:12
+#: dist/assets/js/googlesitekit-modules-sign-in-with-google-6e43e60495c65b40c539.js:13
+#: dist/assets/js/googlesitekit-settings-b95fb8905e819c5db5af.js:37
+#: dist/assets/js/googlesitekit-splash-5e9709031f575dad3c43.js:2
+#: dist/assets/js/googlesitekit-splash-5e9709031f575dad3c43.js:4
+#: dist/assets/js/googlesitekit-splash-5e9709031f575dad3c43.js:37
+#: dist/assets/js/googlesitekit-user-input-30a0acaecd87e5b989d4.js:31
 msgctxt "Service name"
 msgid "Sign in with Google"
 msgstr "Acceder con Google"
@@ -1296,8 +2004,9 @@ msgid "Owner"
 msgstr "Propietario"
 
 #: includes/Core/Site_Health/Debug_Data.php:499
-#: dist/assets/js/googlesitekit-entity-dashboard-f1768a126ca2c3d8f735.js:20
-#: dist/assets/js/googlesitekit-main-dashboard-aaba8bfbb64fff8fffed.js:33
+#: dist/assets/js/googlesitekit-entity-dashboard-38b6e2bd6505afc89ae9.js:45
+#: dist/assets/js/googlesitekit-features-537161bc5af572c135fc.js:35
+#: dist/assets/js/googlesitekit-main-dashboard-fa8452856087760c013a.js:58
 msgid "Any admin signed in with Google"
 msgstr "Cualquier administrador conectado con Google"
 
@@ -1315,106 +2024,116 @@ msgstr "%s: Perfiles compartidos"
 msgid "Recoverable Modules"
 msgstr "Módulos recuperables"
 
-#: includes/Core/Modules/REST_Modules_Controller.php:392
+#: includes/Core/Modules/REST_Modules_Controller.php:375
 msgid "Module access cannot be checked."
 msgstr "No se puede marcar el acceso al módulo."
 
 #. translators: 1: Error message or error code. 2: Get help link.
-#: includes/Core/Authentication/Setup.php:177
+#: includes/Core/Authentication/Setup.php:180
 msgid "The request to the authentication proxy has failed with an error: %1$s %2$s."
 msgstr "Ha fallado la solicitud de identificación del proxy con un error: %1$s %2$s."
 
 #. translators: 1: Plugin name. 2: Message.
 #. translators: 1: Module name, 2: Error message
-#: includes/Core/Authentication/Authentication.php:1128
-#: dist/assets/js/googlesitekit-notifications-4dfa960213a113a5610a.js:3
+#: includes/Core/Authentication/Authentication.php:1192
+#: dist/assets/js/googlesitekit-notifications-d244569d446e62004a2f.js:3
 msgid "%1$s: %2$s"
 msgstr "%1$s: %2$s"
 
-#: includes/Core/Email_Reporting/Batch_Error_Notifier.php:289
-#: dist/assets/js/googlesitekit-activation-2f407c2f7fe7291aab8d.js:1
-#: dist/assets/js/googlesitekit-ad-blocking-recovery-04759e051c27a83a5a63.js:8
-#: dist/assets/js/googlesitekit-entity-dashboard-f1768a126ca2c3d8f735.js:9
-#: dist/assets/js/googlesitekit-key-metrics-setup-827d3f5a9f77941087d0.js:5
-#: dist/assets/js/googlesitekit-main-dashboard-aaba8bfbb64fff8fffed.js:17
-#: dist/assets/js/googlesitekit-metric-selection-c1fe6311f583b356bd9f.js:8
-#: dist/assets/js/googlesitekit-modules-adsense-92b16ba82685a12b822e.js:17
-#: dist/assets/js/googlesitekit-settings-e0eeed37ad66a5a24b78.js:15
-#: dist/assets/js/googlesitekit-splash-86ddd506e4d3e8c9b919.js:2
-#: dist/assets/js/googlesitekit-splash-86ddd506e4d3e8c9b919.js:4
-#: dist/assets/js/googlesitekit-splash-86ddd506e4d3e8c9b919.js:19
-#: dist/assets/js/googlesitekit-user-input-82d4842bfaca05d05ea4.js:9
+#: includes/Core/Admin/Screens.php:385
+#: dist/assets/js/googlesitekit-activation-a52c47e47cce4e8f7ccb.js:1
+#: dist/assets/js/googlesitekit-ad-blocking-recovery-4326895721c41184b55e.js:32
+#: dist/assets/js/googlesitekit-entity-dashboard-38b6e2bd6505afc89ae9.js:34
+#: dist/assets/js/googlesitekit-features-537161bc5af572c135fc.js:33
+#: dist/assets/js/googlesitekit-key-metrics-setup-688e68a1dca1dc521d85.js:27
+#: dist/assets/js/googlesitekit-main-dashboard-fa8452856087760c013a.js:42
+#: dist/assets/js/googlesitekit-metric-selection-2103a2f88f9985e054f6.js:30
+#: dist/assets/js/googlesitekit-modules-ads-644e6c6a292707a87796.js:1
+#: dist/assets/js/googlesitekit-modules-adsense-c52e2b57bc47a92cddb8.js:41
+#: dist/assets/js/googlesitekit-modules-analytics-4-d0576e00f2bde3a78cfa.js:118
+#: dist/assets/js/googlesitekit-modules-reader-revenue-manager-8a9b17eab6fde5b11129.js:54
+#: dist/assets/js/googlesitekit-settings-b95fb8905e819c5db5af.js:37
+#: dist/assets/js/googlesitekit-splash-5e9709031f575dad3c43.js:2
+#: dist/assets/js/googlesitekit-splash-5e9709031f575dad3c43.js:4
+#: dist/assets/js/googlesitekit-splash-5e9709031f575dad3c43.js:37
+#: dist/assets/js/googlesitekit-user-input-30a0acaecd87e5b989d4.js:31
 msgid "Go to dashboard"
 msgstr "Ir al escritorio"
 
-#: includes/Core/Modules/REST_Modules_Controller.php:737
+#: includes/Core/Modules/REST_Modules_Controller.php:996
 msgid "Module is not accessible by current user."
 msgstr "El módulo no es accesible para el usuario actual."
 
-#: includes/Core/Modules/REST_Modules_Controller.php:704
+#: includes/Core/Modules/REST_Modules_Controller.php:964
 msgid "Module is not recoverable."
 msgstr "El módulo no se puede recuperar."
 
-#: includes/Core/Modules/REST_Modules_Controller.php:691
+#: includes/Core/Modules/REST_Modules_Controller.php:952
 msgid "Module is not shareable."
 msgstr "El módulo no se puede compartir."
 
-#: includes/Core/Modules/REST_Modules_Controller.php:380
-#: includes/Core/Modules/REST_Modules_Controller.php:548
-#: includes/Modules/AdSense.php:492
+#: includes/Core/Modules/REST_Modules_Controller.php:363
+#: includes/Core/Modules/REST_Modules_Controller.php:582
+#: includes/Modules/AdSense/Datapoints/Sync_Ad_Blocking_Recovery_Tags.php:87
 msgid "Module is not connected."
 msgstr "El módulo no está conectado."
 
 #. translators: %s: The module name
-#: includes/Core/Admin/Screens.php:479
+#: includes/Core/Admin/Screens.php:626
 msgid "The %s module cannot be set up as it has not been activated yet."
 msgstr "El módulo %s no se puede configurar, ya que todavía no está activado."
 
-#: includes/Modules/AdSense.php:255
+#: includes/Modules/AdSense.php:251
 msgid "AdSense: Site status"
 msgstr "AdSense: Estado del sitio"
 
 #. translators: %s: Get help link.
-#: includes/Core/Authentication/Setup.php:196
+#: includes/Core/Authentication/Setup.php:199
 msgid "The request to the authentication proxy has failed. Please, try again later. %s."
 msgstr "Ha fallado la solicitud de identificación del proxy. Por favor, inténtalo de nuevo más tarde. %s."
 
-#: includes/Core/Authentication/Google_Proxy.php:487
+#: includes/Core/Authentication/Google_Proxy.php:668
 msgid "Failed to retrieve redirect URL."
 msgstr "Fallo al recuperar la URL de redirección."
 
-#: includes/Core/Authentication/Google_Proxy.php:140
+#: includes/Core/Authentication/Google_Proxy.php:174
 msgid "Missing site_id or site_code parameter for setup URL."
 msgstr "Falta el parámetro site_id o site_code para configurar la URL."
 
-#: includes/Core/Authentication/Google_Proxy.php:137
+#: includes/Core/Authentication/Google_Proxy.php:171
 msgid "Missing code parameter for setup URL."
 msgstr "Falta un parámetro de código para configurar la URL."
 
-#: includes/Modules/PageSpeed_Insights.php:188
+#: includes/Modules/PageSpeed_Insights.php:189
 msgid "https://pagespeed.web.dev"
 msgstr "https://pagespeed.web.dev"
 
-#: includes/Core/Authentication/Setup.php:244
+#: includes/Core/Authentication/Setup.php:255
 msgid "Verifying site ownership requires a token and verification method."
 msgstr "La verificación del propietario del sitio necesita un token y un método de verificación."
 
-#: includes/Core/Authentication/Setup.php:240
-#: includes/Core/Authentication/Setup.php:297
+#: includes/Core/Authentication/Setup.php:251
+#: includes/Core/Authentication/Setup.php:308
 msgid "Invalid request."
 msgstr "Petición no válida."
 
 #. translators: %s: Current URL
-#: includes/Core/Authentication/Authentication.php:1092
+#. translators: %s: the URL the site currently uses, eg.
+#. "https://newsite.com/".
+#: includes/Core/Authentication/Authentication.php:1156
+#: dist/assets/js/googlesitekit-splash-5e9709031f575dad3c43.js:8
 msgid "New URL: %s"
 msgstr "Nueva URL: %s"
 
 #. translators: %s: Previous URL
-#: includes/Core/Authentication/Authentication.php:1087
+#. translators: %s: the URL the site connected with, eg.
+#. "https://oldsite.com/".
+#: includes/Core/Authentication/Authentication.php:1151
+#: dist/assets/js/googlesitekit-splash-5e9709031f575dad3c43.js:7
 msgid "Old URL: %s"
 msgstr "URL anterior: %s"
 
-#: includes/Core/Authentication/Authentication.php:1338
+#: includes/Core/Authentication/Authentication.php:1430
 msgid "The link you followed has expired."
 msgstr "El enlace que has seguido ha caducado."
 
@@ -1459,19 +2178,19 @@ msgstr "Final del fragmento de código para AMP de Google Analytics añadido por
 msgid "Google Analytics AMP snippet added by Site Kit"
 msgstr "Fragmento de código para AMP de Google Analytics añadido por Site Kit"
 
-#: includes/Modules/Analytics_4.php:1119
+#: includes/Modules/Analytics_4.php:1467
 msgid "End Google Analytics opt-out snippet added by Site Kit"
 msgstr "Final del fragmento de código de exclusión de Google Analytics añadido por Site Kit"
 
-#: includes/Modules/Analytics_4.php:1110
+#: includes/Modules/Analytics_4.php:1458
 msgid "Google Analytics opt-out snippet added by Site Kit"
 msgstr "Fragmento de código de exclusión de Google Analytics añadido por Site Kit"
 
-#: includes/Modules/Analytics_4.php:1108
+#: includes/Modules/Analytics_4.php:1456
 msgid "End Google Analytics AMP opt-out snippet added by Site Kit"
 msgstr "Final del fragmento de código de exclusión para AMP de Google Analytics añadido por Site Kit"
 
-#: includes/Modules/Analytics_4.php:1106
+#: includes/Modules/Analytics_4.php:1454
 msgid "Google Analytics AMP opt-out snippet added by Site Kit"
 msgstr "Fragmento de código de exclusión para AMP de Google Analytics añadido por Site Kit"
 
@@ -1495,7 +2214,7 @@ msgstr "Final del fragmento de código para AMP de Google AdSense añadido por S
 msgid "Google AdSense AMP snippet added by Site Kit"
 msgstr "Fragmento de código para AMP de Google AdSense añadido por Site Kit"
 
-#: includes/Modules/Analytics_4.php:827
+#: includes/Modules/Analytics_4.php:1078
 msgid "You’ll need to grant Site Kit permission to create a new Analytics web data stream for this site on your behalf."
 msgstr "Tendrás que conceder a Site Kit permiso para crear un nuevo flujo de datos web de Analytics para este sitio en tu nombre."
 
@@ -1520,7 +2239,7 @@ msgid "Verification Status"
 msgstr "Estado de la verificación"
 
 #. translators: %s: module name
-#: includes/Core/Modules/Module.php:459
+#: includes/Core/Modules/Module.php:565
 msgid "Site Kit can’t access the relevant data from %s because you haven’t granted all permissions requested during setup."
 msgstr "Site Kit no puede acceder a datos relevantes desde %s porque no has facilitado todos los permisos solicitados durante la configuración."
 
@@ -1533,28 +2252,30 @@ msgstr "Parámetro(s) no válido(s): %s"
 msgid "Resetting will disconnect all users and remove all Site Kit settings and data within WordPress. You and any other users who wish to use Site Kit will need to reconnect to restore access."
 msgstr "El restablecimiento desconectará a todos los usuarios y eliminará todos los ajustes y datos de Site Kit dentro de WordPress. Tú y cualquier otro usuario que quiera utilizar el Site Kit tendréis que volver a conectaros para restablecer vuestro acceso."
 
-#: includes/Modules/Analytics_4.php:911
+#: includes/Modules/Analytics_4.php:1162
 msgid "You’ll need to grant Site Kit permission to create a new Analytics custom dimension on your behalf."
 msgstr "Tendrás que conceder permiso a Site Kit para que cree una nueva dimensión personalizada de Analytics en tu nombre."
 
-#: includes/Modules/Analytics_4.php:634
+#: includes/Modules/Analytics_4.php:852
 msgid "Analytics: Measurement ID"
 msgstr "Analytics: ID de medición"
 
-#: includes/Modules/Analytics_4.php:629
+#: includes/Modules/Analytics_4.php:847
 msgid "Analytics: Web data stream ID"
 msgstr "Analytics: ID del flujo de datos web"
 
-#: includes/Core/Authentication/Google_Proxy.php:326
+#: includes/Core/Authentication/Google_Proxy.php:382
 msgid "Failed to parse response."
 msgstr "Fallo al analizar la respuesta."
 
-#: includes/Core/Authentication/Google_Proxy.php:269
-#: includes/Core/Authentication/Google_Proxy.php:523
+#: includes/Core/Authentication/Google_Proxy.php:328
+#: includes/Core/Authentication/Google_Proxy.php:704
 msgid "OAuth credentials haven't been found."
 msgstr "No se han encontrado las credenciales de OAuth."
 
 #: includes/Core/Site_Health/Debug_Data.php:594
+#: dist/assets/js/googlesitekit-entity-dashboard-38b6e2bd6505afc89ae9.js:2
+#: dist/assets/js/googlesitekit-main-dashboard-fa8452856087760c013a.js:2
 msgid "Features"
 msgstr "Características"
 
@@ -1575,45 +2296,41 @@ msgid "You’ll need to grant Site Kit permission to do this."
 msgstr "Tendrás que conceder a Site Kit permisos para hacer esto."
 
 #: includes/Core/Email_Reporting/Email_Reporting_Site_Health.php:204
-#: dist/assets/js/googlesitekit-key-metrics-setup-827d3f5a9f77941087d0.js:7
-#: dist/assets/js/googlesitekit-modules-analytics-4-d32e8a1b0cc6a2f34111.js:60
-#: dist/assets/js/googlesitekit-settings-e0eeed37ad66a5a24b78.js:31
-#: dist/assets/js/googlesitekit-user-input-82d4842bfaca05d05ea4.js:11
+#: dist/assets/js/googlesitekit-key-metrics-setup-688e68a1dca1dc521d85.js:29
+#: dist/assets/js/googlesitekit-modules-analytics-4-d0576e00f2bde3a78cfa.js:135
+#: dist/assets/js/googlesitekit-settings-b95fb8905e819c5db5af.js:45
+#: dist/assets/js/googlesitekit-user-input-30a0acaecd87e5b989d4.js:33
 msgid "Never"
 msgstr "Nunca"
 
-#: includes/Core/User_Input/REST_User_Input_Controller.php:145
-msgid "Missing settings data."
-msgstr "Faltan datos de los ajustes."
-
-#: includes/Core/Authentication/Authentication.php:1346
+#: includes/Core/Authentication/Authentication.php:1438
 #: includes/Core/Golinks/Golinks.php:161
 msgid "Something went wrong."
 msgstr "Algo ha salido mal."
 
-#: includes/Core/Authentication/Authentication.php:1286
+#: includes/Core/Authentication/Authentication.php:1378
 msgid "You have insufficient permissions to manage Site Kit permissions."
 msgstr "No tienes permisos suficientes para gestionar los permisos de Site Kit."
 
-#: includes/Core/Admin/Screens.php:564
+#: includes/Core/Admin/Screens.php:746
 msgid "User Input"
 msgstr "Entrada del usuario"
 
-#: includes/Core/Authentication/Authentication.php:1290
-#: includes/Core/Authentication/Setup.php:158
+#: includes/Core/Authentication/Authentication.php:1382
+#: includes/Core/Authentication/Setup.php:161
 msgid "Site Kit is not configured to use the authentication proxy."
 msgstr "Site Kit no está configurado para usar la identificación proxy."
 
-#: includes/Core/Authentication/Setup.php:154
+#: includes/Core/Authentication/Setup.php:157
 msgid "You have insufficient permissions to connect Site Kit."
 msgstr "No tienes suficientes permisos para conectar Site Kit."
 
-#: includes/Core/Authentication/Authentication.php:1075
+#: includes/Core/Authentication/Authentication.php:1135
 msgid "Reconnect"
 msgstr "Volver a conectar"
 
-#: includes/Core/Authentication/Authentication.php:1073
-#: dist/assets/js/googlesitekit-splash-86ddd506e4d3e8c9b919.js:13
+#: includes/Core/Authentication/Authentication.php:1133
+#: dist/assets/js/googlesitekit-splash-5e9709031f575dad3c43.js:9
 msgid "Looks like the URL of your site has changed. In order to continue using Site Kit, you’ll need to reconnect, so that your plugin settings are updated with the new URL."
 msgstr "Parece que la URL de tu sitio ha cambiado. Para seguir usando Site Kit tendrás que reconectar para que tus ajustes del plugin se actualicen con la nueva URL."
 
@@ -1626,138 +2343,138 @@ msgstr "Verificación del sitio"
 msgid "Connected user count"
 msgstr "Recuento de usuarios conectados"
 
-#: includes/Core/Modules/REST_Modules_Controller.php:173
+#: includes/Core/Modules/REST_Modules_Controller.php:171
 msgid "Owner login."
 msgstr "Acceso del propietario."
 
-#: includes/Core/Modules/REST_Modules_Controller.php:168
+#: includes/Core/Modules/REST_Modules_Controller.php:166
 msgid "Owner ID."
 msgstr "ID del propietario."
 
 #. translators: 1: Title prefix. 2: Title.
-#: includes/Core/Util/Entity_Factory.php:498
+#: includes/Core/Util/Entity_Factory.php:497
 msgctxt "archive title"
 msgid "%1$s %2$s"
 msgstr "%1$s %2$s"
 
-#: includes/Core/Util/Entity_Factory.php:408
+#: includes/Core/Util/Entity_Factory.php:407
 msgctxt "daily archives date format"
 msgid "F j, Y"
 msgstr "j \\d\\e F \\d\\e Y"
 
-#: includes/Core/Util/Entity_Factory.php:407
+#: includes/Core/Util/Entity_Factory.php:406
 msgctxt "date archive title prefix"
 msgid "Day:"
 msgstr "Día:"
 
-#: includes/Core/Util/Entity_Factory.php:401
+#: includes/Core/Util/Entity_Factory.php:400
 msgctxt "monthly archives date format"
 msgid "F Y"
 msgstr "F Y"
 
-#: includes/Core/Util/Entity_Factory.php:400
+#: includes/Core/Util/Entity_Factory.php:399
 msgctxt "date archive title prefix"
 msgid "Month:"
 msgstr "Mes:"
 
-#: includes/Core/Util/Entity_Factory.php:395
+#: includes/Core/Util/Entity_Factory.php:394
 msgctxt "yearly archives date format"
 msgid "Y"
 msgstr "Y"
 
-#: includes/Core/Util/Entity_Factory.php:394
+#: includes/Core/Util/Entity_Factory.php:393
 msgctxt "date archive title prefix"
 msgid "Year:"
 msgstr "Año:"
 
-#: includes/Core/Util/Entity_Factory.php:366
+#: includes/Core/Util/Entity_Factory.php:365
 msgctxt "post type archive title prefix"
 msgid "Archives:"
 msgstr "Archivos:"
 
-#: includes/Core/Util/Entity_Factory.php:341
+#: includes/Core/Util/Entity_Factory.php:340
 msgctxt "author archive title prefix"
 msgid "Author:"
 msgstr "Autor:"
 
 #. translators: %s: Taxonomy singular name.
-#: includes/Core/Util/Entity_Factory.php:313
+#: includes/Core/Util/Entity_Factory.php:312
 msgctxt "taxonomy term archive title prefix"
 msgid "%s:"
 msgstr "%s:"
 
-#: includes/Core/Util/Entity_Factory.php:305
+#: includes/Core/Util/Entity_Factory.php:304
 msgctxt "post format archive title"
 msgid "Chats"
 msgstr "Chats"
 
-#: includes/Core/Util/Entity_Factory.php:302
+#: includes/Core/Util/Entity_Factory.php:301
 msgctxt "post format archive title"
 msgid "Audio"
 msgstr "Audio"
 
-#: includes/Core/Util/Entity_Factory.php:299
+#: includes/Core/Util/Entity_Factory.php:298
 msgctxt "post format archive title"
 msgid "Statuses"
 msgstr "Estados"
 
-#: includes/Core/Util/Entity_Factory.php:296
+#: includes/Core/Util/Entity_Factory.php:295
 msgctxt "post format archive title"
 msgid "Links"
 msgstr "Enlaces"
 
-#: includes/Core/Util/Entity_Factory.php:293
+#: includes/Core/Util/Entity_Factory.php:292
 msgctxt "post format archive title"
 msgid "Quotes"
 msgstr "Citas"
 
-#: includes/Core/Util/Entity_Factory.php:290
+#: includes/Core/Util/Entity_Factory.php:289
 msgctxt "post format archive title"
 msgid "Videos"
 msgstr "Vídeos"
 
-#: includes/Core/Util/Entity_Factory.php:287
+#: includes/Core/Util/Entity_Factory.php:286
 msgctxt "post format archive title"
 msgid "Images"
 msgstr "Imágenes"
 
-#: includes/Core/Util/Entity_Factory.php:284
+#: includes/Core/Util/Entity_Factory.php:283
 msgctxt "post format archive title"
 msgid "Galleries"
 msgstr "Galerías"
 
-#: includes/Core/Util/Entity_Factory.php:281
+#: includes/Core/Util/Entity_Factory.php:280
 msgctxt "post format archive title"
 msgid "Asides"
 msgstr "Minientradas"
 
-#: includes/Core/Util/Entity_Factory.php:275
+#: includes/Core/Util/Entity_Factory.php:274
 msgctxt "tag archive title prefix"
 msgid "Tag:"
 msgstr "Etiqueta:"
 
-#: includes/Core/Util/Entity_Factory.php:272
+#: includes/Core/Util/Entity_Factory.php:271
 msgctxt "category archive title prefix"
 msgid "Category:"
 msgstr "Categoría:"
 
-#: includes/Core/Authentication/Clients/OAuth_Client_Base.php:305
+#: includes/Core/Authentication/Clients/OAuth_Client_Base.php:308
 msgid "Looks like the verification token for your site is missing."
 msgstr "Parece que falta el token de verificación para tu sitio."
 
-#: includes/Core/Authentication/Clients/OAuth_Client_Base.php:303
+#: includes/Core/Authentication/Clients/OAuth_Client_Base.php:306
 msgid "Looks like there is no Search Console property for your site."
 msgstr "Parece que no hay ninguna propiedad de Search Console para tu sitio."
 
-#: includes/Core/Authentication/Clients/OAuth_Client_Base.php:301
+#: includes/Core/Authentication/Clients/OAuth_Client_Base.php:304
 msgid "Looks like your site is not allowed access to Google account data and can’t display stats in the dashboard."
 msgstr "Parece que tu sitio no tiene permiso para acceder a los datos de la cuenta de Google y no puede mostrar las estadísticas en el escritorio."
 
-#: includes/Core/Util/Entity_Factory.php:251
+#: includes/Core/Util/Entity_Factory.php:250
 msgid "Home"
 msgstr "Inicio"
 
-#: includes/Core/Modules/Module.php:402
+#: includes/Core/Modules/Module.php:497
 msgid "Invalid datapoint request."
 msgstr "Solicitud de punto de datos no válida."
 
@@ -1765,35 +2482,35 @@ msgstr "Solicitud de punto de datos no válida."
 msgid "Additional permissions are required to create a new Tag Manager container on your behalf."
 msgstr "Se necesitan permisos adicionales para crear un nuevo contenedor de Tag Manager."
 
-#: includes/Modules/Analytics_4.php:817
+#: includes/Modules/Analytics_4.php:1068
 msgid "You’ll need to grant Site Kit permission to create a new Analytics property on your behalf."
 msgstr "Deberás conceder permisos a Site Kit para crear una nueva propiedad de Analytics en tu nombre."
 
-#: includes/Modules/Analytics_4.php:797
+#: includes/Modules/Analytics_4.php:1048
 msgid "You’ll need to grant Site Kit permission to create a new Analytics account on your behalf."
 msgstr "Deberás conceder permisos a Site Kit para crear una nueva cuenta de Analytics en tu nombre."
 
-#: includes/Core/Authentication/Authentication.php:735
-#: includes/Core/Authentication/Authentication.php:755
-#: includes/Core/Authentication/Authentication.php:789
+#: includes/Core/Authentication/Authentication.php:802
+#: includes/Core/Authentication/Authentication.php:822
+#: includes/Core/Authentication/Authentication.php:857
 msgid "You don’t have permissions to authenticate with Site Kit."
 msgstr "No tienes permiso para identificarte con Site Kit."
 
-#: includes/Core/Authentication/Setup.php:236
-#: includes/Core/Authentication/Setup.php:293 includes/Core/Util/Reset.php:370
+#: includes/Core/Authentication/Setup.php:247
+#: includes/Core/Authentication/Setup.php:304 includes/Core/Util/Reset.php:370
 msgid "You don’t have permissions to set up Site Kit."
 msgstr "No tienes permiso para configurar Site Kit."
 
-#: includes/Core/Authentication/Clients/OAuth_Client_Base.php:287
+#: includes/Core/Authentication/Clients/OAuth_Client_Base.php:288
 msgid "Setup was interrupted because you did not grant the necessary permissions."
 msgstr "La configuración de Site Kit se ha interrumpido porque no has dado los permisos necesarios."
 
-#: includes/Core/Modules/REST_Modules_Controller.php:516
+#: includes/Core/Modules/REST_Modules_Controller.php:536
 msgid "Settings to set."
 msgstr "Ajustes para establecer."
 
-#: includes/Core/Modules/REST_Modules_Controller.php:469
-#: includes/Core/Modules/REST_Modules_Controller.php:502
+#: includes/Core/Modules/REST_Modules_Controller.php:489
+#: includes/Core/Modules/REST_Modules_Controller.php:522
 msgid "Module does not support settings."
 msgstr "El módulo no es compatible con los ajustes."
 
@@ -1810,40 +2527,45 @@ msgstr "Ámbitos necesarios"
 #: includes/Core/Site_Health/Debug_Data.php:388
 #: includes/Core/Site_Health/Debug_Data.php:409
 #: includes/Core/Site_Health/Debug_Data.php:479
-#: includes/Modules/AdSense.php:1047 includes/Modules/AdSense.php:1091
-#: includes/Modules/Analytics_4.php:649 includes/Modules/Analytics_4.php:692
+#: includes/Modules/AdSense/Datapoints/Get_Report.php:282
+#: includes/Modules/AdSense/Datapoints/Get_Report.php:325
+#: includes/Modules/Analytics_4.php:867 includes/Modules/Analytics_4.php:910
+#: includes/Modules/Analytics_4.php:936
 #: includes/Modules/Analytics_4/Report/RequestHelpers.php:177
-#: includes/Modules/Analytics_4/Report/RequestHelpers.php:247
-#: includes/Modules/Analytics_4/Report/RequestHelpers.php:316
-#: dist/assets/js/googlesitekit-activation-2f407c2f7fe7291aab8d.js:24
-#: dist/assets/js/googlesitekit-ad-blocking-recovery-04759e051c27a83a5a63.js:39
-#: dist/assets/js/googlesitekit-admin-pointers-tracking-73d38dbecbcb613a4dd8.js:23
-#: dist/assets/js/googlesitekit-adminbar-37fd6d2b23c2380ff5b0.js:38
-#: dist/assets/js/googlesitekit-api-e05825192e8cbdc8acce.js:23
-#: dist/assets/js/googlesitekit-block-tracking-6988fc212daa50381d07.js:23
-#: dist/assets/js/googlesitekit-datastore-forms-6dfb2c70ee29cba73603.js:23
-#: dist/assets/js/googlesitekit-datastore-site-64d14bde052e6280667d.js:23
-#: dist/assets/js/googlesitekit-datastore-ui-606e835702ad420f40ff.js:23
-#: dist/assets/js/googlesitekit-datastore-user-bd01adc6515c68c24c28.js:23
-#: dist/assets/js/googlesitekit-entity-dashboard-f1768a126ca2c3d8f735.js:48
-#: dist/assets/js/googlesitekit-key-metrics-setup-827d3f5a9f77941087d0.js:29
-#: dist/assets/js/googlesitekit-main-dashboard-aaba8bfbb64fff8fffed.js:69
-#: dist/assets/js/googlesitekit-metric-selection-c1fe6311f583b356bd9f.js:37
-#: dist/assets/js/googlesitekit-modules-10acee58292c82b9c84a.js:27
-#: dist/assets/js/googlesitekit-modules-ads-862e5f7674756ddb9cef.js:28
-#: dist/assets/js/googlesitekit-modules-adsense-92b16ba82685a12b822e.js:58
-#: dist/assets/js/googlesitekit-modules-analytics-4-d32e8a1b0cc6a2f34111.js:92
-#: dist/assets/js/googlesitekit-modules-pagespeed-insights-bac72b388bb32d31255c.js:30
-#: dist/assets/js/googlesitekit-modules-reader-revenue-manager-210441df6a28c3022cb9.js:31
-#: dist/assets/js/googlesitekit-modules-search-console-0a97fdb5b0931df88ac5.js:41
-#: dist/assets/js/googlesitekit-modules-sign-in-with-google-c98346038184d1c09161.js:37
-#: dist/assets/js/googlesitekit-modules-tagmanager-4bd00774d98213b4bfc2.js:34
-#: dist/assets/js/googlesitekit-notifications-4dfa960213a113a5610a.js:40
-#: dist/assets/js/googlesitekit-settings-e0eeed37ad66a5a24b78.js:59
-#: dist/assets/js/googlesitekit-splash-86ddd506e4d3e8c9b919.js:42
-#: dist/assets/js/googlesitekit-user-input-82d4842bfaca05d05ea4.js:33
-#: dist/assets/js/googlesitekit-widgets-9eabad7897339ab9d8a8.js:46
-#: dist/assets/js/googlesitekit-wp-dashboard-2bf4137f4e05c84f2f90.js:42
+#: includes/Modules/Analytics_4/Report/RequestHelpers.php:248
+#: includes/Modules/Analytics_4/Report/RequestHelpers.php:321
+#: dist/assets/js/googlesitekit-activation-a52c47e47cce4e8f7ccb.js:23
+#: dist/assets/js/googlesitekit-ad-blocking-recovery-4326895721c41184b55e.js:27
+#: dist/assets/js/googlesitekit-admin-pointers-55680fdfd7282d4450a9.js:23
+#: dist/assets/js/googlesitekit-adminbar-badce2ec97d9be731c88.js:28
+#: dist/assets/js/googlesitekit-api-b16398e13c6d7e7d543c.js:26
+#: dist/assets/js/googlesitekit-block-tracking-ef8af3b8b094bc20d0ea.js:23
+#: dist/assets/js/googlesitekit-datastore-forms-25684c913c20e2af752b.js:23
+#: dist/assets/js/googlesitekit-datastore-site-9cd77f68ff8411c583f1.js:23
+#: dist/assets/js/googlesitekit-datastore-ui-f0fa3fa8f2d3e739ad3d.js:23
+#: dist/assets/js/googlesitekit-datastore-user-fd70867c216574e3f5e7.js:23
+#: dist/assets/js/googlesitekit-entity-dashboard-38b6e2bd6505afc89ae9.js:29
+#: dist/assets/js/googlesitekit-feature-discovery-28b9b06c1b5608f0efde.js:23
+#: dist/assets/js/googlesitekit-features-537161bc5af572c135fc.js:30
+#: dist/assets/js/googlesitekit-intents-c67cfd0fe75dcdd7e668.js:23
+#: dist/assets/js/googlesitekit-key-metrics-setup-688e68a1dca1dc521d85.js:24
+#: dist/assets/js/googlesitekit-main-dashboard-fa8452856087760c013a.js:37
+#: dist/assets/js/googlesitekit-metric-selection-2103a2f88f9985e054f6.js:27
+#: dist/assets/js/googlesitekit-modules-ads-644e6c6a292707a87796.js:28
+#: dist/assets/js/googlesitekit-modules-adsense-c52e2b57bc47a92cddb8.js:36
+#: dist/assets/js/googlesitekit-modules-analytics-4-d0576e00f2bde3a78cfa.js:113
+#: dist/assets/js/googlesitekit-modules-b5b605c6302ff00c6984.js:26
+#: dist/assets/js/googlesitekit-modules-pagespeed-insights-d4436da7e131f0d7009a.js:31
+#: dist/assets/js/googlesitekit-modules-reader-revenue-manager-8a9b17eab6fde5b11129.js:49
+#: dist/assets/js/googlesitekit-modules-search-console-1c407245d06579f6a6ac.js:29
+#: dist/assets/js/googlesitekit-modules-sign-in-with-google-6e43e60495c65b40c539.js:38
+#: dist/assets/js/googlesitekit-modules-tagmanager-2ee7236aa2e633af7d5e.js:34
+#: dist/assets/js/googlesitekit-notifications-d244569d446e62004a2f.js:38
+#: dist/assets/js/googlesitekit-settings-b95fb8905e819c5db5af.js:34
+#: dist/assets/js/googlesitekit-splash-5e9709031f575dad3c43.js:34
+#: dist/assets/js/googlesitekit-user-input-30a0acaecd87e5b989d4.js:28
+#: dist/assets/js/googlesitekit-widgets-5117b93d1aab8a381f70.js:36
+#: dist/assets/js/googlesitekit-wp-dashboard-7457be3ef545ef656f3d.js:28
 msgid ", "
 msgstr ", "
 
@@ -1864,12 +2586,12 @@ msgid "User Status"
 msgstr "Estado del usuario"
 
 #: includes/Core/Site_Health/Debug_Data.php:281
-#: dist/assets/js/googlesitekit-modules-adsense-92b16ba82685a12b822e.js:8
+#: dist/assets/js/googlesitekit-modules-adsense-c52e2b57bc47a92cddb8.js:10
 msgid "Site Status"
 msgstr "Estado del sitio"
 
 #: includes/Core/Site_Health/Debug_Data.php:269
-#: includes/Modules/Analytics_4.php:658 includes/Modules/Analytics_4.php:671
+#: includes/Modules/Analytics_4.php:876 includes/Modules/Analytics_4.php:889
 msgid "Not connected"
 msgstr "No conectado"
 
@@ -1895,45 +2617,46 @@ msgstr "Principal"
 
 #: includes/Core/Site_Health/Debug_Data.php:220
 #: includes/Core/Site_Health/Debug_Data.php:462
-#: includes/Modules/Analytics_4.php:646 includes/Modules/Analytics_4.php:689
+#: includes/Modules/Analytics_4.php:864 includes/Modules/Analytics_4.php:907
+#: includes/Modules/Analytics_4.php:933
 #: includes/Modules/Reader_Revenue_Manager/Admin_Post_List.php:112
 #: includes/Modules/Reader_Revenue_Manager/Admin_Post_List.php:135
 #: includes/Modules/Reader_Revenue_Manager/Admin_Post_List.php:153
 #: dist/assets/blocks/reader-revenue-manager/block-editor-plugin/index.js:2
-#: dist/assets/js/googlesitekit-modules-ads-862e5f7674756ddb9cef.js:1
-#: dist/assets/js/googlesitekit-modules-adsense-92b16ba82685a12b822e.js:8
+#: dist/assets/js/googlesitekit-modules-ads-644e6c6a292707a87796.js:1
+#: dist/assets/js/googlesitekit-modules-adsense-c52e2b57bc47a92cddb8.js:10
 msgid "None"
 msgstr "Ninguno"
 
-#: includes/Core/Site_Health/Debug_Data.php:189
+#: includes/Core/Site_Health/Debug_Data.php:191
 msgid "Reference Site URL"
 msgstr "URL de referencia del sitio"
 
-#: includes/Core/Site_Health/Debug_Data.php:185
+#: includes/Core/Site_Health/Debug_Data.php:187
 msgid "WordPress Version"
 msgstr "Versión de WordPress"
 
-#: includes/Core/Site_Health/Debug_Data.php:181
+#: includes/Core/Site_Health/Debug_Data.php:183
 msgid "PHP Version"
 msgstr "Versión de PHP"
 
-#: includes/Core/Site_Health/Debug_Data.php:177
+#: includes/Core/Site_Health/Debug_Data.php:179
 msgid "Version"
 msgstr "Versión"
 
-#: includes/Modules/AdSense.php:259
+#: includes/Modules/AdSense.php:255
 msgid "AdSense: Snippet placed"
 msgstr "AdSense: Colocado el fragmento de código"
 
-#: includes/Modules/AdSense.php:251
+#: includes/Modules/AdSense.php:247
 msgid "AdSense: Account status"
 msgstr "AdSense: Estado de la cuenta"
 
-#: includes/Modules/AdSense.php:246
+#: includes/Modules/AdSense.php:242
 msgid "AdSense: Client ID"
 msgstr "AdSense: ID de cliente"
 
-#: includes/Modules/AdSense.php:241
+#: includes/Modules/AdSense.php:237
 msgid "AdSense: Account ID"
 msgstr "AdSense: ID de cuenta"
 
@@ -1953,150 +2676,174 @@ msgstr "Tag Manager: ID del contenedor"
 msgid "Tag Manager: Account ID"
 msgstr "Tag Manager: ID de cuenta"
 
-#: includes/Modules/Analytics_4.php:639
+#: includes/Modules/Analytics_4.php:857
 msgid "Analytics: Snippet placed"
 msgstr "Analytics: Colocado el fragmento de código"
 
-#: includes/Modules/Analytics_4.php:624
+#: includes/Modules/Analytics_4.php:842
 msgid "Analytics: Property ID"
 msgstr "Analytics: ID de propiedad"
 
-#: includes/Modules/Analytics_4.php:619
+#: includes/Modules/Analytics_4.php:837
 msgid "Analytics: Account ID"
 msgstr "Analytics: ID de cuenta"
 
-#: includes/Modules/Search_Console.php:173
+#: includes/Modules/Search_Console.php:179
 msgid "Search Console: Property"
 msgstr "Propiedad: Search Console"
 
-#: includes/Core/Authentication/Clients/OAuth_Client_Base.php:307
+#: includes/Core/Authentication/Clients/OAuth_Client_Base.php:310
 msgid "Unable to authenticate Site Kit, as no client credentials exist."
 msgstr "No se ha podido identificar Site Kit, ya que no existen credenciales de cliente."
 
-#: includes/Core/Email_Reporting/Notices/Analytics_Setup_Email_Notice.php:168
-#: dist/assets/js/googlesitekit-adminbar-37fd6d2b23c2380ff5b0.js:3
-#: dist/assets/js/googlesitekit-modules-analytics-4-d32e8a1b0cc6a2f34111.js:9
-#: dist/assets/js/googlesitekit-modules-search-console-0a97fdb5b0931df88ac5.js:8
-#: dist/assets/js/googlesitekit-notifications-4dfa960213a113a5610a.js:5
-#: dist/assets/js/googlesitekit-wp-dashboard-2bf4137f4e05c84f2f90.js:3
+#: includes/Core/Email_Reporting/Notices/Analytics_Setup_Email_Notice.php:157
+#: dist/assets/js/googlesitekit-adminbar-badce2ec97d9be731c88.js:30
+#: dist/assets/js/googlesitekit-modules-analytics-4-d0576e00f2bde3a78cfa.js:9
+#: dist/assets/js/googlesitekit-modules-analytics-4-d0576e00f2bde3a78cfa.js:51
+#: dist/assets/js/googlesitekit-modules-analytics-4-d0576e00f2bde3a78cfa.js:115
+#: dist/assets/js/googlesitekit-modules-search-console-1c407245d06579f6a6ac.js:31
+#: dist/assets/js/googlesitekit-notifications-d244569d446e62004a2f.js:5
+#: dist/assets/js/googlesitekit-widgets-5117b93d1aab8a381f70.js:38
+#: dist/assets/js/googlesitekit-wp-dashboard-7457be3ef545ef656f3d.js:30
 msgid "Set up Analytics"
 msgstr "Configurar Analytics"
 
-#: includes/Core/Email_Reporting/Notices/Analytics_Setup_Email_Notice.php:166
-#: includes/Core/Email_Reporting/Plain_Text_Formatter.php:117
+#: includes/Core/Email_Reporting/Notices/Analytics_Setup_Email_Notice.php:155
+#: includes/Core/Email_Reporting/Plain_Text_Formatter.php:118
 #: includes/Core/Email_Reporting/templates/simple-email/parts/content.php:90
-#: dist/assets/js/googlesitekit-activation-2f407c2f7fe7291aab8d.js:1
-#: dist/assets/js/googlesitekit-ad-blocking-recovery-04759e051c27a83a5a63.js:1
-#: dist/assets/js/googlesitekit-ad-blocking-recovery-04759e051c27a83a5a63.js:10
-#: dist/assets/js/googlesitekit-adminbar-37fd6d2b23c2380ff5b0.js:1
-#: dist/assets/js/googlesitekit-entity-dashboard-f1768a126ca2c3d8f735.js:1
-#: dist/assets/js/googlesitekit-entity-dashboard-f1768a126ca2c3d8f735.js:10
-#: dist/assets/js/googlesitekit-entity-dashboard-f1768a126ca2c3d8f735.js:24
-#: dist/assets/js/googlesitekit-key-metrics-setup-827d3f5a9f77941087d0.js:1
-#: dist/assets/js/googlesitekit-main-dashboard-aaba8bfbb64fff8fffed.js:1
-#: dist/assets/js/googlesitekit-main-dashboard-aaba8bfbb64fff8fffed.js:23
-#: dist/assets/js/googlesitekit-main-dashboard-aaba8bfbb64fff8fffed.js:37
-#: dist/assets/js/googlesitekit-metric-selection-c1fe6311f583b356bd9f.js:1
-#: dist/assets/js/googlesitekit-modules-ads-862e5f7674756ddb9cef.js:1
-#: dist/assets/js/googlesitekit-modules-ads-862e5f7674756ddb9cef.js:5
-#: dist/assets/js/googlesitekit-modules-adsense-92b16ba82685a12b822e.js:1
-#: dist/assets/js/googlesitekit-modules-adsense-92b16ba82685a12b822e.js:4
-#: dist/assets/js/googlesitekit-modules-adsense-92b16ba82685a12b822e.js:8
-#: dist/assets/js/googlesitekit-modules-adsense-92b16ba82685a12b822e.js:23
-#: dist/assets/js/googlesitekit-modules-adsense-92b16ba82685a12b822e.js:25
-#: dist/assets/js/googlesitekit-modules-adsense-92b16ba82685a12b822e.js:32
-#: dist/assets/js/googlesitekit-modules-analytics-4-d32e8a1b0cc6a2f34111.js:1
-#: dist/assets/js/googlesitekit-modules-analytics-4-d32e8a1b0cc6a2f34111.js:3
-#: dist/assets/js/googlesitekit-modules-analytics-4-d32e8a1b0cc6a2f34111.js:9
-#: dist/assets/js/googlesitekit-modules-analytics-4-d32e8a1b0cc6a2f34111.js:49
-#: dist/assets/js/googlesitekit-modules-analytics-4-d32e8a1b0cc6a2f34111.js:66
-#: dist/assets/js/googlesitekit-modules-pagespeed-insights-bac72b388bb32d31255c.js:2
-#: dist/assets/js/googlesitekit-modules-reader-revenue-manager-210441df6a28c3022cb9.js:1
-#: dist/assets/js/googlesitekit-modules-reader-revenue-manager-210441df6a28c3022cb9.js:2
-#: dist/assets/js/googlesitekit-modules-reader-revenue-manager-210441df6a28c3022cb9.js:6
-#: dist/assets/js/googlesitekit-modules-reader-revenue-manager-210441df6a28c3022cb9.js:9
-#: dist/assets/js/googlesitekit-modules-search-console-0a97fdb5b0931df88ac5.js:1
-#: dist/assets/js/googlesitekit-modules-search-console-0a97fdb5b0931df88ac5.js:13
-#: dist/assets/js/googlesitekit-modules-sign-in-with-google-c98346038184d1c09161.js:1
-#: dist/assets/js/googlesitekit-notifications-4dfa960213a113a5610a.js:1
-#: dist/assets/js/googlesitekit-notifications-4dfa960213a113a5610a.js:5
-#: dist/assets/js/googlesitekit-notifications-4dfa960213a113a5610a.js:16
-#: dist/assets/js/googlesitekit-settings-e0eeed37ad66a5a24b78.js:1
-#: dist/assets/js/googlesitekit-settings-e0eeed37ad66a5a24b78.js:8
-#: dist/assets/js/googlesitekit-settings-e0eeed37ad66a5a24b78.js:16
-#: dist/assets/js/googlesitekit-settings-e0eeed37ad66a5a24b78.js:27
-#: dist/assets/js/googlesitekit-splash-86ddd506e4d3e8c9b919.js:1
-#: dist/assets/js/googlesitekit-splash-86ddd506e4d3e8c9b919.js:7
-#: dist/assets/js/googlesitekit-splash-86ddd506e4d3e8c9b919.js:9
-#: dist/assets/js/googlesitekit-splash-86ddd506e4d3e8c9b919.js:10
-#: dist/assets/js/googlesitekit-user-input-82d4842bfaca05d05ea4.js:1
-#: dist/assets/js/googlesitekit-widgets-9eabad7897339ab9d8a8.js:1
-#: dist/assets/js/googlesitekit-widgets-9eabad7897339ab9d8a8.js:8
-#: dist/assets/js/googlesitekit-wp-dashboard-2bf4137f4e05c84f2f90.js:1
-#: dist/assets/js/googlesitekit-wp-dashboard-2bf4137f4e05c84f2f90.js:16
+#: dist/assets/js/6174-0ffb9711e5b159d3dff7.js:3
+#: dist/assets/js/googlesitekit-activation-a52c47e47cce4e8f7ccb.js:1
+#: dist/assets/js/googlesitekit-ad-blocking-recovery-4326895721c41184b55e.js:1
+#: dist/assets/js/googlesitekit-ad-blocking-recovery-4326895721c41184b55e.js:37
+#: dist/assets/js/googlesitekit-adminbar-badce2ec97d9be731c88.js:1
+#: dist/assets/js/googlesitekit-entity-dashboard-38b6e2bd6505afc89ae9.js:1
+#: dist/assets/js/googlesitekit-entity-dashboard-38b6e2bd6505afc89ae9.js:35
+#: dist/assets/js/googlesitekit-entity-dashboard-38b6e2bd6505afc89ae9.js:50
+#: dist/assets/js/googlesitekit-feature-discovery-28b9b06c1b5608f0efde.js:23
+#: dist/assets/js/googlesitekit-features-537161bc5af572c135fc.js:1
+#: dist/assets/js/googlesitekit-features-537161bc5af572c135fc.js:4
+#: dist/assets/js/googlesitekit-features-537161bc5af572c135fc.js:40
+#: dist/assets/js/googlesitekit-key-metrics-setup-688e68a1dca1dc521d85.js:1
+#: dist/assets/js/googlesitekit-main-dashboard-fa8452856087760c013a.js:1
+#: dist/assets/js/googlesitekit-main-dashboard-fa8452856087760c013a.js:9
+#: dist/assets/js/googlesitekit-main-dashboard-fa8452856087760c013a.js:48
+#: dist/assets/js/googlesitekit-main-dashboard-fa8452856087760c013a.js:63
+#: dist/assets/js/googlesitekit-metric-selection-2103a2f88f9985e054f6.js:1
+#: dist/assets/js/googlesitekit-modules-ads-644e6c6a292707a87796.js:1
+#: dist/assets/js/googlesitekit-modules-ads-644e6c6a292707a87796.js:31
+#: dist/assets/js/googlesitekit-modules-adsense-c52e2b57bc47a92cddb8.js:1
+#: dist/assets/js/googlesitekit-modules-adsense-c52e2b57bc47a92cddb8.js:6
+#: dist/assets/js/googlesitekit-modules-adsense-c52e2b57bc47a92cddb8.js:10
+#: dist/assets/js/googlesitekit-modules-adsense-c52e2b57bc47a92cddb8.js:45
+#: dist/assets/js/googlesitekit-modules-adsense-c52e2b57bc47a92cddb8.js:47
+#: dist/assets/js/googlesitekit-modules-adsense-c52e2b57bc47a92cddb8.js:52
+#: dist/assets/js/googlesitekit-modules-analytics-4-d0576e00f2bde3a78cfa.js:1
+#: dist/assets/js/googlesitekit-modules-analytics-4-d0576e00f2bde3a78cfa.js:3
+#: dist/assets/js/googlesitekit-modules-analytics-4-d0576e00f2bde3a78cfa.js:9
+#: dist/assets/js/googlesitekit-modules-analytics-4-d0576e00f2bde3a78cfa.js:40
+#: dist/assets/js/googlesitekit-modules-analytics-4-d0576e00f2bde3a78cfa.js:51
+#: dist/assets/js/googlesitekit-modules-analytics-4-d0576e00f2bde3a78cfa.js:122
+#: dist/assets/js/googlesitekit-modules-analytics-4-d0576e00f2bde3a78cfa.js:124
+#: dist/assets/js/googlesitekit-modules-analytics-4-d0576e00f2bde3a78cfa.js:141
+#: dist/assets/js/googlesitekit-modules-pagespeed-insights-d4436da7e131f0d7009a.js:2
+#: dist/assets/js/googlesitekit-modules-reader-revenue-manager-8a9b17eab6fde5b11129.js:1
+#: dist/assets/js/googlesitekit-modules-reader-revenue-manager-8a9b17eab6fde5b11129.js:2
+#: dist/assets/js/googlesitekit-modules-reader-revenue-manager-8a9b17eab6fde5b11129.js:24
+#: dist/assets/js/googlesitekit-modules-reader-revenue-manager-8a9b17eab6fde5b11129.js:55
+#: dist/assets/js/googlesitekit-modules-search-console-1c407245d06579f6a6ac.js:1
+#: dist/assets/js/googlesitekit-modules-search-console-1c407245d06579f6a6ac.js:32
+#: dist/assets/js/googlesitekit-modules-search-console-1c407245d06579f6a6ac.js:33
+#: dist/assets/js/googlesitekit-modules-sign-in-with-google-6e43e60495c65b40c539.js:1
+#: dist/assets/js/googlesitekit-notifications-d244569d446e62004a2f.js:1
+#: dist/assets/js/googlesitekit-notifications-d244569d446e62004a2f.js:5
+#: dist/assets/js/googlesitekit-notifications-d244569d446e62004a2f.js:38
+#: dist/assets/js/googlesitekit-settings-b95fb8905e819c5db5af.js:1
+#: dist/assets/js/googlesitekit-settings-b95fb8905e819c5db5af.js:8
+#: dist/assets/js/googlesitekit-settings-b95fb8905e819c5db5af.js:38
+#: dist/assets/js/googlesitekit-settings-b95fb8905e819c5db5af.js:41
+#: dist/assets/js/googlesitekit-splash-5e9709031f575dad3c43.js:1
+#: dist/assets/js/googlesitekit-splash-5e9709031f575dad3c43.js:6
+#: dist/assets/js/googlesitekit-user-input-30a0acaecd87e5b989d4.js:1
+#: dist/assets/js/googlesitekit-widgets-5117b93d1aab8a381f70.js:1
+#: dist/assets/js/googlesitekit-widgets-5117b93d1aab8a381f70.js:8
+#: dist/assets/js/googlesitekit-widgets-5117b93d1aab8a381f70.js:42
+#: dist/assets/js/googlesitekit-widgets-5117b93d1aab8a381f70.js:44
+#: dist/assets/js/googlesitekit-widgets-5117b93d1aab8a381f70.js:54
+#: dist/assets/js/googlesitekit-widgets-5117b93d1aab8a381f70.js:60
+#: dist/assets/js/googlesitekit-wp-dashboard-7457be3ef545ef656f3d.js:1
 msgid "Learn more"
 msgstr "Aprende más"
 
 #: includes/Core/Notifications/Notification.php:71
-#: dist/assets/js/googlesitekit-main-dashboard-aaba8bfbb64fff8fffed.js:5
-#: dist/assets/js/googlesitekit-modules-sign-in-with-google-c98346038184d1c09161.js:7
-#: dist/assets/js/googlesitekit-notifications-4dfa960213a113a5610a.js:5
+#: dist/assets/js/googlesitekit-entity-dashboard-38b6e2bd6505afc89ae9.js:50
+#: dist/assets/js/googlesitekit-features-537161bc5af572c135fc.js:40
+#: dist/assets/js/googlesitekit-main-dashboard-fa8452856087760c013a.js:6
+#: dist/assets/js/googlesitekit-main-dashboard-fa8452856087760c013a.js:63
+#: dist/assets/js/googlesitekit-modules-sign-in-with-google-6e43e60495c65b40c539.js:8
+#: dist/assets/js/googlesitekit-notifications-d244569d446e62004a2f.js:5
+#: dist/assets/js/googlesitekit-settings-b95fb8905e819c5db5af.js:41
 msgid "Dismiss"
 msgstr "Descartar"
 
-#: includes/Modules/Analytics_4.php:658 includes/Modules/Analytics_4.php:671
-#: dist/assets/js/googlesitekit-modules-10acee58292c82b9c84a.js:1
-#: dist/assets/js/googlesitekit-modules-reader-revenue-manager-210441df6a28c3022cb9.js:1
+#: includes/Modules/Analytics_4.php:876 includes/Modules/Analytics_4.php:889
+#: dist/assets/js/googlesitekit-modules-b5b605c6302ff00c6984.js:1
+#: dist/assets/js/googlesitekit-modules-reader-revenue-manager-8a9b17eab6fde5b11129.js:1
 msgid "Connected"
 msgstr "Conectado"
 
 #: includes/Core/Admin/Available_Tools.php:47
 #: includes/Core/Admin/Available_Tools.php:61
-#: dist/assets/js/googlesitekit-settings-e0eeed37ad66a5a24b78.js:25
-#: dist/assets/js/googlesitekit-splash-86ddd506e4d3e8c9b919.js:20
+#: dist/assets/js/googlesitekit-modules-analytics-4-d0576e00f2bde3a78cfa.js:40
+#: dist/assets/js/googlesitekit-modules-analytics-4-d0576e00f2bde3a78cfa.js:133
+#: dist/assets/js/googlesitekit-settings-b95fb8905e819c5db5af.js:38
+#: dist/assets/js/googlesitekit-splash-5e9709031f575dad3c43.js:38
 msgid "Reset Site Kit"
 msgstr "Restablecer Site Kit"
 
-#: includes/Modules/AdSense.php:758
-#: dist/assets/js/googlesitekit-ad-blocking-recovery-04759e051c27a83a5a63.js:10
-#: dist/assets/js/googlesitekit-ad-blocking-recovery-04759e051c27a83a5a63.js:17
-#: dist/assets/js/googlesitekit-modules-adsense-92b16ba82685a12b822e.js:8
-#: dist/assets/js/googlesitekit-modules-adsense-92b16ba82685a12b822e.js:25
-#: dist/assets/js/googlesitekit-modules-adsense-92b16ba82685a12b822e.js:32
+#: includes/Modules/AdSense.php:521
+#: dist/assets/js/googlesitekit-ad-blocking-recovery-4326895721c41184b55e.js:37
+#: dist/assets/js/googlesitekit-ad-blocking-recovery-4326895721c41184b55e.js:41
+#: dist/assets/js/googlesitekit-modules-adsense-c52e2b57bc47a92cddb8.js:10
+#: dist/assets/js/googlesitekit-modules-adsense-c52e2b57bc47a92cddb8.js:52
+#: dist/assets/js/googlesitekit-modules-adsense-c52e2b57bc47a92cddb8.js:56
+#: dist/assets/js/googlesitekit-widgets-5117b93d1aab8a381f70.js:54
 msgctxt "Service name"
 msgid "AdSense"
 msgstr "AdSense"
 
-#: includes/Modules/PageSpeed_Insights.php:186
-#: dist/assets/js/googlesitekit-modules-pagespeed-insights-bac72b388bb32d31255c.js:5
+#: includes/Modules/PageSpeed_Insights.php:187
+#: dist/assets/js/googlesitekit-modules-pagespeed-insights-d4436da7e131f0d7009a.js:6
 msgctxt "Service name"
 msgid "PageSpeed Insights"
 msgstr "PageSpeed Insights"
 
 #: includes/Modules/Tag_Manager.php:513
-#: dist/assets/js/googlesitekit-modules-tagmanager-4bd00774d98213b4bfc2.js:9
+#: dist/assets/js/googlesitekit-modules-tagmanager-2ee7236aa2e633af7d5e.js:9
 msgctxt "Service name"
 msgid "Tag Manager"
 msgstr "Tag Manager"
 
-#: includes/Modules/Search_Console.php:547
-#: dist/assets/js/googlesitekit-modules-search-console-0a97fdb5b0931df88ac5.js:4
-#: dist/assets/js/googlesitekit-modules-search-console-0a97fdb5b0931df88ac5.js:6
-#: dist/assets/js/googlesitekit-splash-86ddd506e4d3e8c9b919.js:4
+#: includes/Modules/Search_Console.php:457
+#: dist/assets/js/googlesitekit-modules-analytics-4-d0576e00f2bde3a78cfa.js:24
+#: dist/assets/js/googlesitekit-modules-analytics-4-d0576e00f2bde3a78cfa.js:42
+#: dist/assets/js/googlesitekit-modules-search-console-1c407245d06579f6a6ac.js:3
+#: dist/assets/js/googlesitekit-splash-5e9709031f575dad3c43.js:4
 msgctxt "Service name"
 msgid "Search Console"
 msgstr "Search Console"
 
-#: includes/Modules/Analytics_4.php:1419
-#: dist/assets/js/googlesitekit-main-dashboard-aaba8bfbb64fff8fffed.js:45
-#: dist/assets/js/googlesitekit-modules-adsense-92b16ba82685a12b822e.js:8
-#: dist/assets/js/googlesitekit-modules-analytics-4-d32e8a1b0cc6a2f34111.js:9
-#: dist/assets/js/googlesitekit-modules-analytics-4-d32e8a1b0cc6a2f34111.js:14
-#: dist/assets/js/googlesitekit-modules-analytics-4-d32e8a1b0cc6a2f34111.js:15
-#: dist/assets/js/googlesitekit-modules-analytics-4-d32e8a1b0cc6a2f34111.js:66
-#: dist/assets/js/googlesitekit-modules-search-console-0a97fdb5b0931df88ac5.js:6
-#: dist/assets/js/googlesitekit-settings-e0eeed37ad66a5a24b78.js:37
-#: dist/assets/js/googlesitekit-widgets-9eabad7897339ab9d8a8.js:24
+#: includes/Modules/Analytics_4.php:1771
+#: dist/assets/js/googlesitekit-main-dashboard-fa8452856087760c013a.js:71
+#: dist/assets/js/googlesitekit-modules-adsense-c52e2b57bc47a92cddb8.js:10
+#: dist/assets/js/googlesitekit-modules-analytics-4-d0576e00f2bde3a78cfa.js:9
+#: dist/assets/js/googlesitekit-modules-analytics-4-d0576e00f2bde3a78cfa.js:11
+#: dist/assets/js/googlesitekit-modules-analytics-4-d0576e00f2bde3a78cfa.js:12
+#: dist/assets/js/googlesitekit-modules-analytics-4-d0576e00f2bde3a78cfa.js:24
+#: dist/assets/js/googlesitekit-modules-analytics-4-d0576e00f2bde3a78cfa.js:41
+#: dist/assets/js/googlesitekit-modules-analytics-4-d0576e00f2bde3a78cfa.js:42
+#: dist/assets/js/googlesitekit-modules-analytics-4-d0576e00f2bde3a78cfa.js:141
+#: dist/assets/js/googlesitekit-modules-search-console-1c407245d06579f6a6ac.js:3
+#: dist/assets/js/googlesitekit-widgets-5117b93d1aab8a381f70.js:60
 msgctxt "Service name"
 msgid "Analytics"
 msgstr "Analytics"
@@ -2106,109 +2853,109 @@ msgstr "Analytics"
 msgid "Dismiss this notice."
 msgstr "Descartar este aviso."
 
-#: includes/Core/Authentication/Authentication.php:1137
+#: includes/Core/Authentication/Authentication.php:1201
 msgid "Click here"
 msgstr "Haz clic aquí"
 
-#: includes/Core/Authentication/Authentication.php:1130
+#: includes/Core/Authentication/Authentication.php:1194
 msgid "You need to reauthenticate your Google account."
 msgstr "Necesitas volver a identificar tu cuenta de Google."
 
 #. translators: %s: error code from API
-#: includes/Core/Authentication/Clients/OAuth_Client_Base.php:316
+#: includes/Core/Authentication/Clients/OAuth_Client_Base.php:319
 msgid "Unknown Error (code: %s)."
 msgstr "Error desconocido (código: %s)."
 
-#: includes/Core/Authentication/Clients/OAuth_Client_Base.php:313
+#: includes/Core/Authentication/Clients/OAuth_Client_Base.php:316
 msgid "Unable to receive access token because of an unsupported grant type."
 msgstr "No se puede recibir el token de acceso debido a un tipo de permiso no admitido."
 
-#: includes/Core/Authentication/Clients/OAuth_Client_Base.php:311
+#: includes/Core/Authentication/Clients/OAuth_Client_Base.php:314
 msgid "Unable to receive access token because of an unauthorized client."
 msgstr "No se puede recibir el token de acceso debido a un cliente no autorizado."
 
-#: includes/Core/Authentication/Clients/OAuth_Client_Base.php:297
+#: includes/Core/Authentication/Clients/OAuth_Client_Base.php:298
 msgid "Unable to receive access token because of an invalid authorization code or refresh token."
 msgstr "No se puede recibir el token de acceso debido a un código de autorización no válido o un token de actualización."
 
-#: includes/Core/Authentication/Clients/OAuth_Client_Base.php:293
+#: includes/Core/Authentication/Clients/OAuth_Client_Base.php:294
 msgid "Unable to receive access token because of an invalid client."
 msgstr "No se puede recibir el token de acceso debido a un cliente no válido."
 
-#: includes/Core/Authentication/Clients/OAuth_Client_Base.php:299
+#: includes/Core/Authentication/Clients/OAuth_Client_Base.php:300
 msgid "Unable to receive access token because of an invalid OAuth request."
 msgstr "No se puede recibir el token de acceso debido a una solicitud de OAuth no válida."
 
-#: includes/Core/Authentication/Clients/OAuth_Client_Base.php:289
+#: includes/Core/Authentication/Clients/OAuth_Client_Base.php:290
 msgid "Unable to receive access token because of an unknown error."
 msgstr "No se puede recibir el token de acceso debido a un error desconocido."
 
-#: includes/Core/Authentication/Clients/OAuth_Client_Base.php:295
+#: includes/Core/Authentication/Clients/OAuth_Client_Base.php:296
 msgid "Unable to receive access token because of an empty authorization code."
 msgstr "No se puede recibir el token de acceso debido a un código de autorización vacío."
 
-#: includes/Core/Authentication/Clients/OAuth_Client_Base.php:291
+#: includes/Core/Authentication/Clients/OAuth_Client_Base.php:292
 msgid "Internal error that the Google login redirect failed."
 msgstr "Error interno que hace la redirección de acceso de Google haya fallado."
 
-#: includes/Core/Authentication/Clients/OAuth_Client_Base.php:309
+#: includes/Core/Authentication/Clients/OAuth_Client_Base.php:312
 msgid "Unable to refresh access token, as no refresh token exists."
 msgstr "No se puede actualizar el token de acceso, ya que no existe un token de actualización."
 
 #: includes/Core/Admin/Plugin_Action_Links.php:59
-#: dist/assets/js/googlesitekit-activation-2f407c2f7fe7291aab8d.js:1
-#: dist/assets/js/googlesitekit-modules-ads-862e5f7674756ddb9cef.js:1
+#: dist/assets/js/googlesitekit-activation-a52c47e47cce4e8f7ccb.js:1
+#: dist/assets/js/googlesitekit-modules-ads-644e6c6a292707a87796.js:1
 msgid "Start setup"
 msgstr "Iniciar la configuración"
 
 #: includes/Core/Site_Health/Debug_Data.php:251
 #: includes/Core/Tags/Google_Tag_Gateway/Google_Tag_Gateway.php:154
-#: includes/Modules/AdSense.php:260 includes/Modules/AdSense.php:281
-#: includes/Modules/AdSense.php:289 includes/Modules/Analytics_4.php:640
-#: includes/Modules/Sign_In_With_Google.php:674
-#: includes/Modules/Sign_In_With_Google.php:680
+#: includes/Modules/AdSense.php:256 includes/Modules/AdSense.php:277
+#: includes/Modules/AdSense.php:285 includes/Modules/Analytics_4.php:858
+#: includes/Modules/Sign_In_With_Google.php:862
+#: includes/Modules/Sign_In_With_Google.php:868
 #: includes/Modules/Tag_Manager.php:238
 msgid "No"
 msgstr "No"
 
 #: includes/Core/Tags/Google_Tag_Gateway/Google_Tag_Gateway.php:152
-#: includes/Modules/AdSense.php:260 includes/Modules/AdSense.php:281
-#: includes/Modules/AdSense.php:289 includes/Modules/Analytics_4.php:640
-#: includes/Modules/Sign_In_With_Google.php:674
-#: includes/Modules/Sign_In_With_Google.php:680
+#: includes/Modules/AdSense.php:256 includes/Modules/AdSense.php:277
+#: includes/Modules/AdSense.php:285 includes/Modules/Analytics_4.php:858
+#: includes/Modules/Sign_In_With_Google.php:862
+#: includes/Modules/Sign_In_With_Google.php:868
 #: includes/Modules/Tag_Manager.php:238
 msgid "Yes"
 msgstr "Sí"
 
-#: includes/Core/Modules/REST_Modules_Controller.php:149
+#: includes/Core/Modules/REST_Modules_Controller.php:147
 msgid "List of slugs of other modules depending on the module."
 msgstr "Lista de slugs de otros módulos que dependen del módulo."
 
-#: includes/Core/Modules/REST_Modules_Controller.php:141
+#: includes/Core/Modules/REST_Modules_Controller.php:139
 msgid "List of slugs of other modules that the module depends on."
 msgstr "Lista de slugs de otros módulos de los que depende el módulo."
 
-#: includes/Core/Modules/REST_Modules_Controller.php:136
+#: includes/Core/Modules/REST_Modules_Controller.php:134
 msgid "Whether the module setup has been completed."
 msgstr "Si la configuración del módulo se ha completado."
 
-#: includes/Core/Modules/REST_Modules_Controller.php:132
+#: includes/Core/Modules/REST_Modules_Controller.php:130
 msgid "Whether the module is active."
 msgstr "Si el módulo está activo."
 
-#: includes/Core/Modules/REST_Modules_Controller.php:127
+#: includes/Core/Modules/REST_Modules_Controller.php:125
 msgid "Whether the module is internal, thus without any UI."
 msgstr "Si el módulo es interno, es decir, sin ninguna interfaz de usuario."
 
-#: includes/Core/Modules/REST_Modules_Controller.php:121
+#: includes/Core/Modules/REST_Modules_Controller.php:119
 msgid "The module homepage."
 msgstr "La página de inicio del módulo."
 
-#: includes/Core/Modules/REST_Modules_Controller.php:116
+#: includes/Core/Modules/REST_Modules_Controller.php:114
 msgid "Description of the module."
 msgstr "Descripción del módulo."
 
-#: includes/Core/Modules/REST_Modules_Controller.php:111
+#: includes/Core/Modules/REST_Modules_Controller.php:109
 msgid "Name of the module."
 msgstr "Nombre del módulo."
 
@@ -2216,68 +2963,68 @@ msgstr "Nombre del módulo."
 msgid "Text content to search for."
 msgstr "Contenido de texto por el que buscar."
 
-#: includes/Core/Modules/REST_Modules_Controller.php:641
+#: includes/Core/Modules/REST_Modules_Controller.php:703
 msgid "Module data point to address."
 msgstr "Los datos del módulo apuntan a la dirección."
 
-#: includes/Core/Modules/REST_Modules_Controller.php:624
+#: includes/Core/Modules/REST_Modules_Controller.php:686
 msgid "Data to set."
 msgstr "Datos a configurar."
 
-#: includes/Core/Modules/REST_Modules_Controller.php:106
-#: includes/Core/Modules/REST_Modules_Controller.php:354
-#: includes/Core/Modules/REST_Modules_Controller.php:411
-#: includes/Core/Modules/REST_Modules_Controller.php:449
-#: includes/Core/Modules/REST_Modules_Controller.php:528
-#: includes/Core/Modules/REST_Modules_Controller.php:564
-#: includes/Core/Modules/REST_Modules_Controller.php:636
+#: includes/Core/Modules/REST_Modules_Controller.php:104
+#: includes/Core/Modules/REST_Modules_Controller.php:321
+#: includes/Core/Modules/REST_Modules_Controller.php:394
+#: includes/Core/Modules/REST_Modules_Controller.php:446
+#: includes/Core/Modules/REST_Modules_Controller.php:548
+#: includes/Core/Modules/REST_Modules_Controller.php:598
+#: includes/Core/Modules/REST_Modules_Controller.php:698
 msgid "Identifier for the module."
 msgstr "Identificador del módulo."
 
-#: includes/Core/Modules/REST_Modules_Controller.php:317
+#: includes/Core/Modules/REST_Modules_Controller.php:914
 msgid "An internal error occurred while trying to deactivate the module."
 msgstr "Se ha producido un error interno al intentar desactivar el módulo."
 
 #. translators: %s: module name
-#: includes/Core/Modules/REST_Modules_Controller.php:312
+#: includes/Core/Modules/REST_Modules_Controller.php:902
 msgid "Module cannot be deactivated because deactivation of dependant %s failed."
 msgstr "El módulo no se puede desactivar porque la desactivación de %s dependiente ha fallado."
 
-#: includes/Core/Modules/REST_Modules_Controller.php:303
+#: includes/Core/Modules/REST_Modules_Controller.php:874
 msgid "An internal error occurred while trying to activate the module."
 msgstr "Se ha producido un error interno al intentar activar el módulo."
 
 #. translators: %s: module name
-#: includes/Core/Modules/REST_Modules_Controller.php:299
+#: includes/Core/Modules/REST_Modules_Controller.php:863
 msgid "Module cannot be activated because of inactive dependency %s."
 msgstr "El módulo no se puede activar debido a la dependencia inactiva %s."
 
-#: includes/Core/Modules/REST_Modules_Controller.php:376
-#: includes/Core/Modules/REST_Modules_Controller.php:427
-#: includes/Core/Modules/REST_Modules_Controller.php:465
-#: includes/Core/Modules/REST_Modules_Controller.php:498
-#: includes/Core/Modules/REST_Modules_Controller.php:544
-#: includes/Core/Modules/REST_Modules_Controller.php:580
-#: includes/Core/Modules/REST_Modules_Controller.php:604
+#: includes/Core/Modules/REST_Modules_Controller.php:359
+#: includes/Core/Modules/REST_Modules_Controller.php:424
+#: includes/Core/Modules/REST_Modules_Controller.php:485
+#: includes/Core/Modules/REST_Modules_Controller.php:518
+#: includes/Core/Modules/REST_Modules_Controller.php:578
+#: includes/Core/Modules/REST_Modules_Controller.php:642
+#: includes/Core/Modules/REST_Modules_Controller.php:666
 msgid "Invalid module slug."
 msgstr "Slug de módulo no válido."
 
 #. translators: %s: service identifier
-#: includes/Core/Modules/Module.php:573
+#: includes/Core/Modules/Module.php:679
 msgid "Google service identified by %s does not exist."
 msgstr "El servicio de Google identificado por %s no existe."
 
-#: includes/Core/Modules/Module.php:561 includes/Core/Modules/Module.php:565
+#: includes/Core/Modules/Module.php:667 includes/Core/Modules/Module.php:671
 msgid "Google services not set up correctly."
 msgstr "Los servicios de Google no están configurados correctamente."
 
-#: includes/Core/Modules/Module.php:507
+#: includes/Core/Modules/Module.php:613
 msgid "Google client not set up correctly."
 msgstr "El cliente de Google no está configurado correctamente."
 
 #. translators: %s: module slug
-#: includes/Core/Modules/Modules.php:572 includes/Core/Modules/Modules.php:610
-#: includes/Core/Modules/Modules.php:631
+#: includes/Core/Modules/Modules.php:579 includes/Core/Modules/Modules.php:617
+#: includes/Core/Modules/Modules.php:638
 msgid "Invalid module slug %s."
 msgstr "Slug de módulo %s no válido."
 
@@ -2287,21 +3034,21 @@ msgid "Site Kit"
 msgstr "Site Kit"
 
 #: includes/Core/Admin/Plugin_Action_Links.php:70
-#: includes/Core/Admin/Screens.php:555
-#: dist/assets/js/googlesitekit-settings-e0eeed37ad66a5a24b78.js:9
+#: includes/Core/Admin/Screens.php:707
+#: dist/assets/js/googlesitekit-settings-b95fb8905e819c5db5af.js:9
 msgid "Settings"
 msgstr "Ajustes"
 
-#: includes/Core/Admin/Screens.php:401 includes/Core/Admin/Screens.php:497
+#: includes/Core/Admin/Screens.php:595 includes/Core/Admin/Screens.php:646
 msgid "Dashboard"
 msgstr "Escritorio"
 
-#: includes/Modules/Analytics_4.php:1421
+#: includes/Modules/Analytics_4.php:1773
 msgid "https://analytics.google.com/analytics/web"
 msgstr "https://analytics.google.com/analytics/web"
 
-#: includes/Modules/Analytics_4.php:1420
-#: dist/assets/js/googlesitekit-notifications-4dfa960213a113a5610a.js:5
+#: includes/Modules/Analytics_4.php:1772
+#: dist/assets/js/googlesitekit-notifications-d244569d446e62004a2f.js:5
 msgid "Get a deeper understanding of your customers. Google Analytics gives you the free tools you need to analyze data for your business in one place."
 msgstr "Obtén una comprensión más profunda de tus clientes. Google Analytics te brinda las herramientas gratuitas que necesitas para analizar los datos de tu negocio en un solo lugar."
 
@@ -2317,19 +3064,19 @@ msgstr "La verificación de sitio de Google te permite gestionar la propiedad de
 msgid "Unknown user."
 msgstr "Usuario desconocido."
 
-#: includes/Modules/AdSense.php:759
+#: includes/Modules/AdSense.php:522
 msgid "Earn money by placing ads on your website. It’s free and easy."
 msgstr "Gana dinero poniendo anuncios en tu web. Es gratis y fácil."
 
-#: includes/Modules/AdSense.php:651
+#: includes/Modules/AdSense/Datapoints/Get_Report.php:210
 msgid "Invalid date range."
 msgstr "Rango de fechas no válido."
 
-#: includes/Modules/AdSense.php:410
+#: includes/Modules/AdSense/Datapoints/Get_Notifications.php:118
 msgid "Go to AdSense"
 msgstr "Ir a AdSense"
 
-#: includes/Modules/AdSense.php:686
+#: includes/Modules/AdSense.php:449
 msgid "AdSense account ID not set."
 msgstr "El ID de la cuenta de AdSense no está configurado."
 
@@ -2341,8 +3088,8 @@ msgstr "https://tagmanager.google.com/"
 msgid "Tag Manager creates an easy to manage way to create tags on your site without updating code"
 msgstr "Tag Manager crea una forma fácil de gestionar la creación de etiquetas en tu sitio sin actualizar el código"
 
-#: includes/Modules/PageSpeed_Insights.php:187
-msgid "Google PageSpeed Insights gives you metrics about performance, accessibility, SEO and PWA"
+#: includes/Modules/PageSpeed_Insights.php:188
+msgid "Google PageSpeed Insights gives you metrics about performance, accessibility, SEO, and PWA"
 msgstr "Google PageSpeed Insights te ofrece métricas sobre rendimiento, accesibilidad, SEO y PWA"
 
 #. translators: 1: Invalid parameter name, 2: list of valid values
@@ -2351,11 +3098,11 @@ msgstr "Google PageSpeed Insights te ofrece métricas sobre rendimiento, accesib
 msgid "Request parameter %1$s is not one of %2$s"
 msgstr "El parámetro de solicitud %1$s no es uno de %2$s"
 
-#: includes/Modules/Search_Console.php:550
+#: includes/Modules/Search_Console.php:460
 msgid "https://search.google.com/search-console"
 msgstr "https://search.google.com/search-console"
 
-#: includes/Modules/Search_Console.php:548
+#: includes/Modules/Search_Console.php:458
 msgid "Google Search Console and helps you understand how Google views your site and optimize its performance in search results."
 msgstr "Google Search Console te ayuda a comprender cómo ve Google tu sitio y a optimizar su rendimiento en los resultados de búsqueda."
 
@@ -2363,21 +3110,18 @@ msgstr "Google Search Console te ayuda a comprender cómo ve Google tu sitio y a
 msgid "Invalid datapoint."
 msgstr "Punto de datos no válido."
 
-#: includes/Modules/Search_Console.php:268
+#: includes/Modules/Search_Console.php:278
 msgid "Error adding the site to Search Console."
 msgstr "Error al añadir el sitio a Search Console."
 
 #. translators: %s: Missing parameter name
-#: includes/Core/Dismissals/REST_Dismissals_Controller.php:148
-#: includes/Core/Expirables/REST_Expirable_Items_Controller.php:110
-#: includes/Core/Expirables/REST_Expirable_Items_Controller.php:120
-#: includes/Core/Feature_Tours/REST_Feature_Tours_Controller.php:108
 #: includes/Core/Notifications/Notifications.php:288
-#: includes/Core/Prompts/REST_Prompts_Controller.php:109
 #: includes/Core/REST_API/Exception/Missing_Required_Param_Exception.php:48
-#: includes/Modules/AdSense.php:349 includes/Modules/AdSense.php:354
-#: includes/Modules/AdSense.php:362 includes/Modules/AdSense.php:371
-#: includes/Modules/AdSense.php:483
+#: includes/Modules/AdSense/Datapoints/Get_Adunits.php:70
+#: includes/Modules/AdSense/Datapoints/Get_Adunits.php:75
+#: includes/Modules/AdSense/Datapoints/Get_Alerts.php:41
+#: includes/Modules/AdSense/Datapoints/Get_Clients.php:43
+#: includes/Modules/AdSense/Datapoints/Get_Sites.php:43
 #: includes/Modules/Analytics_4/Datapoints/Get_Batch_Report.php:83
 #: includes/Modules/Analytics_4/Datapoints/Get_Container_Destinations.php:43
 #: includes/Modules/Analytics_4/Datapoints/Get_Container_Destinations.php:51
@@ -2392,8 +3136,7 @@ msgstr "Error al añadir el sitio a Search Console."
 #: includes/Modules/Analytics_4/Datapoints/Update_Enhanced_Measurement_Settings.php:53
 #: includes/Modules/Analytics_4/Datapoints/Update_Enhanced_Measurement_Settings.php:62
 #: includes/Modules/PageSpeed_Insights.php:104
-#: includes/Modules/Search_Console.php:240
-#: includes/Modules/Search_Console/Datapoints/SearchAnalyticsBatch.php:143
+#: includes/Modules/Search_Console.php:250
 #: includes/Modules/Site_Verification.php:173
 #: includes/Modules/Tag_Manager.php:310 includes/Modules/Tag_Manager.php:318
 #: includes/Modules/Tag_Manager.php:361 includes/Modules/Tag_Manager.php:369
@@ -2427,13 +3170,13 @@ msgstr "https://sitekit.withgoogle.com"
 #. Plugin Name of the plugin
 #. translators: %1$s: Sign in with Google service name, %2$s: Plugin name
 #: google-site-kit.php includes/Core/Admin/Screen.php:87
-#: includes/Core/Authentication/Authentication.php:1072
-#: includes/Core/Authentication/Authentication.php:1129
+#: includes/Core/Authentication/Authentication.php:1132
+#: includes/Core/Authentication/Authentication.php:1193
 #: includes/Core/Email_Reporting/Plain_Text_Formatter.php:31
-#: includes/Core/Email_Reporting/Plain_Text_Formatter.php:96
+#: includes/Core/Email_Reporting/Plain_Text_Formatter.php:97
 #: includes/Core/Email_Reporting/templates/email-report/parts/header.php:29
 #: includes/Core/Email_Reporting/templates/simple-email/parts/header.php:21
-#: includes/Core/Site_Health/Debug_Data.php:130
-#: includes/Modules/Sign_In_With_Google.php:861
+#: includes/Core/Site_Health/Debug_Data.php:132
+#: includes/Modules/Sign_In_With_Google.php:1150
 msgid "Site Kit by Google"
 msgstr "Site Kit by Google"

@@ -1,35 +1,224 @@
-# Translation of Plugins - Migration, Backup, Staging – WPvivid Backup &amp; Migration - Stable (latest release) in Spanish (Spain)
-# This file is distributed under the same license as the Plugins - Migration, Backup, Staging – WPvivid Backup &amp; Migration - Stable (latest release) package.
+# Translation of Plugins - WPvivid — Backup, Migration &amp; Staging - Stable (latest release) in Spanish (Spain)
+# This file is distributed under the same license as the Plugins - WPvivid — Backup, Migration &amp; Staging - Stable (latest release) package.
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2025-05-26 15:46:18+0000\n"
+"PO-Revision-Date: 2026-12-21 07:57:48+0000\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
-"X-Generator: GlotPress/4.0.3\n"
+"X-Generator: GlotPress/4.1.0\n"
 "Language: es\n"
-"Project-Id-Version: Plugins - Migration, Backup, Staging – WPvivid Backup &amp; Migration - Stable (latest release)\n"
+"Project-Id-Version: Plugins - WPvivid — Backup, Migration &amp; Staging - Stable (latest release)\n"
+
+#: admin/partials/wpvivid-backup-restore-page-display.php:1524
+msgid "Restore authorization failed. Check the restore task before retrying."
+msgstr "No se pudo restaurar la autorización. Revisa la tarea de restauración antes de volver a intentarlo."
+
+#: includes/class-wpvivid-export-import.php:1042
+#: includes/class-wpvivid-export-import.php:1470
+#: includes/class-wpvivid-export-import.php:1631
+msgid "Invalid post ids."
+msgstr "IDs de entrada no válidos."
+
+#: includes/class-wpvivid-export-import.php:4002
+#: includes/class-wpvivid-export-import.php:4013
+msgid "Invalid import option."
+msgstr "Opción de importación no válida."
+
+#: includes/class-wpvivid-export-import.php:3983
+msgid "Invalid user."
+msgstr "Usuario no válido."
+
+#: includes/class-wpvivid-export-import.php:3940
+#: includes/class-wpvivid-export-import.php:3962
+msgid "Invalid import file name."
+msgstr "Nombre de archivo de importación no válido."
+
+#: includes/class-wpvivid-export-import.php:3818
+msgid "Invalid export id."
+msgstr "ID de exportación no válido."
+
+#: includes/class-wpvivid-export-import.php:3807
+msgid "Invalid export ids."
+msgstr "IDs de exportación no válidos."
+
+#: includes/class-wpvivid-export-import.php:2171
+#: includes/class-wpvivid-export-import.php:2183
+msgid "Invalid file size. Please retry again."
+msgstr "Tamaño de archivo no válido. Inténtalo de nuevo."
+
+#: includes/class-wpvivid-export-import.php:2158
+msgid "Invalid file name. Please retry again."
+msgstr "Nombre de archivo no válido. Inténtalo de nuevo."
+
+#: includes/class-wpvivid-export-import.php:2135
+msgid "Invalid download request. Please retry again."
+msgstr "Solicitud de descarga no válida. Inténtalo de nuevo."
+
+#: includes/class-wpvivid-export-import.php:1925
+#: includes/class-wpvivid-export-import.php:1936
+msgid "Invalid export task id."
+msgstr "ID de tarea de exportación no válido."
+
+#: includes/class-wpvivid-export-import.php:1736
+msgid "You can not use word \"wpvivid\" to comment the post."
+msgstr "No se puede utilizar la palabra «wpvivid» para comentar la entrada."
+
+#: includes/class-wpvivid-export-import.php:1727
+msgid "Only letters and numbers are allowed in the export comment."
+msgstr "Solo se permiten letras y números en el comentario de exportación."
+
+#: includes/class-wpvivid-export-import.php:1713
+msgid "Invalid export comment."
+msgstr "Comentario de exportación no válido."
+
+#: includes/class-wpvivid-export-import.php:1619
+msgid "Invalid export data."
+msgstr "Datos de exportación no válidos."
+
+#: includes/class-wpvivid-export-import.php:1450
+#: includes/class-wpvivid-export-import.php:1459
+#: includes/class-wpvivid-export-import.php:3787
+#: includes/class-wpvivid-export-import.php:3796
+msgid "Invalid page."
+msgstr "Página no válida"
+
+#: includes/class-wpvivid-export-import.php:1424
+#: includes/class-wpvivid-export-import.php:3772
+msgid "Invalid list request."
+msgstr "Petición de lista no válida."
+
+#: includes/class-wpvivid-export-import.php:1291
+msgid "Invalid post title."
+msgstr "Título de la entrada no válido."
+
+#: includes/class-wpvivid-export-import.php:1237
+#: includes/class-wpvivid-export-import.php:1249
+msgid "Invalid post date."
+msgstr "Fecha de la entrada no válida."
+
+#: includes/class-wpvivid-export-import.php:1216
+msgid "Invalid author."
+msgstr "Autor no válido."
+
+#: includes/class-wpvivid-export-import.php:1204
+msgid "Invalid category."
+msgstr "Categoría no válida."
+
+#: includes/class-wpvivid-export-import.php:1181
+msgid "Invalid post query."
+msgstr "Consulta de entrada no válida."
+
+#: includes/class-wpvivid-export-import.php:1079
+#: includes/class-wpvivid-export-import.php:1090
+#: includes/class-wpvivid-export-import.php:1507
+#: includes/class-wpvivid-export-import.php:1518
+#: includes/class-wpvivid-export-import.php:1647
+#: includes/class-wpvivid-export-import.php:1658
+msgid "Invalid post selection."
+msgstr "Selección de entrada no válida."
+
+#: includes/class-wpvivid-export-import.php:1029
+#: includes/class-wpvivid-export-import.php:3830
+#: includes/class-wpvivid-export-import.php:3841
+msgid "Invalid export selection."
+msgstr "Selección de exportación no válido."
+
+#: includes/class-wpvivid-export-import.php:1009
+#: includes/class-wpvivid-export-import.php:1585
+#: includes/class-wpvivid-export-import.php:1594
+msgid "Invalid export request."
+msgstr "Solicitud de exportación no válida."
+
+#: admin/class-wpvivid-admin.php:1137
+msgid "The log directory is invalid or unavailable. Please restore valid log directory settings before continuing."
+msgstr "El directorio de registros no es válido o no está disponible. Restaura unos ajustes validos del directorio de registros antes de continuar."
+
+#: admin/class-wpvivid-admin.php:994 admin/class-wpvivid-admin.php:1036
+msgid "%1$s has updated its bundled phpseclib library. Your current %2$s version may not work correctly with this update, affecting SFTP, Auto Migration, and encrypted database backups and restores. Please update %2$s to version %3$s or later."
+msgstr "%1$s ha actualizado la biblioteca phpseclib que incluye. Es posible que tu versión %2$s actual no funcione correctamente con esta actualización, afectando a SFTP, migración automática y las copias de seguridad y restauraciones de bases de datos cifradas. Actualiza %2$s a la versión %3$s o superior."
+
+#: includes/customclass/class-wpvivid-send-to-site.php:1412
+msgid "unknown"
+msgstr "desconocido"
+
+#: includes/customclass/class-wpvivid-send-to-site.php:1410
+msgid "The source site is using %1$s version %2$s. Please update it to version %3$s or later, generate a new migration key, and try again."
+msgstr "El sitio de origen utiliza la versión %2$s de %1$s. Actualízalo a la versión %3$s o posterior, genera una nueva clave de migración e inténtalo de nuevo."
+
+#: includes/customclass/class-wpvivid-send-to-site.php:1397
+msgid "Invalid migration client."
+msgstr "Cliente de migración no válido."
+
+#: includes/customclass/class-wpvivid-send-to-site.php:1375
+msgid "The source site is using an outdated version of WPvivid. Please update the WPvivid plugin on the source site, generate a new migration key, and try again."
+msgstr "El sitio de origen está usando una versión desactualizada de WPvivid. Actualiza el plugin WPvivid en el sitio de origen, genera una nueva clave de migración e inténtalo de nuevo."
+
+#: includes/class-wpvivid.php:4035
+msgid "Invalid download file name."
+msgstr "El nombre del archivo de descarga no es válido."
+
+#: includes/class-wpvivid-migrate.php:1153
+msgid "Failed to generate a secure migration authentication key."
+msgstr "No se ha podido generar una clave de autenticación segura para la migración."
+
+#: includes/class-wpvivid-function-realize.php:172
+#: includes/class-wpvivid.php:858
+msgid "Invalid log file name."
+msgstr "Nombre de archivo de registro no válido."
+
+#: includes/class-wpvivid-export-import.php:682
+#: includes/class-wpvivid-export-import.php:695
+#: includes/class-wpvivid-export-import.php:1019
+#: includes/class-wpvivid-export-import.php:1191
+#: includes/class-wpvivid-export-import.php:1435
+#: includes/class-wpvivid-export-import.php:1604
+msgid "Invalid post type."
+msgstr "Tipo de contenido no válido."
+
+#: includes/class-wpvivid-export-import.php:1056
+#: includes/class-wpvivid-export-import.php:1067
+#: includes/class-wpvivid-export-import.php:1266
+#: includes/class-wpvivid-export-import.php:1277
+#: includes/class-wpvivid-export-import.php:1484
+#: includes/class-wpvivid-export-import.php:1495
+#: includes/class-wpvivid-export-import.php:1675
+#: includes/class-wpvivid-export-import.php:1686
+msgid "Invalid post id."
+msgstr "ID de entrada no válido"
+
+#: admin/class-wpvivid-admin.php:278
+msgid "Warning: Please enter a download block size."
+msgstr "Aviso: Introduce un tamaño de bloque de descarga."
+
+#: admin/class-wpvivid-admin.php:277
+msgid "Warning: Please enter an upload block size."
+msgstr "Aviso: Introduce un tamaño de bloque de carga."
+
+#: admin/partials/wpvivid-settings-page-display.php:132
+msgid "Merge all backup parts into single zip when a backup completes. This helps save disk spaces but can cause timeouts on restricted servers. We recommended unchecking it on servers with limited resources."
+msgstr "Combina todos los archivos de la copia de seguridad en un único archivo ZIP cuando se complete la copia de seguridad. Esto ayuda a ahorrar espacio en disco, pero puede provocar tiempos de espera en servidores con restricciones. Te recomendamos que desmarques esta opción en servidores con recursos limitados."
 
 #: admin/partials/wpvivid-settings-page-display.php:734
 msgid "This mode allows fine-tuning of backup parameters. Incorrect configuration can lead to backup failures. It is recommended to use only with specific guidance from our support team."
 msgstr "Este modo permite ajustar con precisión los parámetros de la copia de seguridad. Una configuración incorrecta puede provocar fallos en la copia de seguridad. Se recomienda utilizarlo únicamente con la orientación específica de nuestro equipo de soporte."
 
-#: admin/partials/wpvivid-settings-page-display.php:728
-msgid "This mode uses more server resources to reduce backup time, but is only recommended for dedicated servers. If backups time out or get stuck, consider Mid or Low mode. Backups are split into 4GB chunks."
-msgstr "Este modo utiliza más recursos del servidor para reducir el tiempo de copia de seguridad, pero solo se recomienda para servidores dedicados. Si las copias de seguridad se agotan o se bloquean, considera el modo medio o bajo. Las copias de seguridad se dividen en bloques de 4 GB."
-
 #: admin/partials/wpvivid-settings-page-display.php:722
 msgid "This mode offers a good balance between backup speed and resource usage. It's suitable for most web hosting environments."
 msgstr "Este modo ofrece un buen equilibrio entre la velocidad de las copias de seguridad y el uso de recursos. Es adecuado para la mayoría de los entornos de alojamiento web."
 
-#: admin/partials/wpvivid-settings-page-display.php:716
-msgid "Use this default setting for minimal server resource usage, but expect longer backup times. Best for shared hosting or limited resources. Backups are split into 200MB chunks."
-msgstr "Utiliza esta configuración por defecto para minimizar el uso de recursos del servidor, pero espera tiempos de copia de seguridad más largos. Ideal para alojamiento compartido o recursos limitados. Las copias de seguridad se dividen en bloques de 200 MB."
-
 #: admin/partials/wpvivid-settings-page-display.php:711
 msgid "Backup performance mode."
 msgstr "Modo de rendimiento de copia de seguridad."
+
+#: admin/partials/wpvivid-settings-page-display.php:728
+msgid "This mode uses more server resources to reduce backup time, but is only recommended for dedicated servers. If backups time out or get stuck, consider Mid or Low mode. Backups are split into 4GB chunks."
+msgstr "Este modo utiliza más recursos del servidor para reducir el tiempo de copia de seguridad, pero solo se recomienda para servidores dedicados. Si las copias de seguridad se agotan o se bloquean, considera el modo medio o bajo. Las copias de seguridad se dividen en bloques de 4 GB."
+
+#: admin/partials/wpvivid-settings-page-display.php:716
+msgid "Use this default setting for minimal server resource usage, but expect longer backup times. Best for shared hosting or limited resources. Backups are split into 200MB chunks."
+msgstr "Utiliza esta configuración por defecto para minimizar el uso de recursos del servidor, pero espera tiempos de copia de seguridad más largos. Ideal para alojamiento compartido o recursos limitados. Las copias de seguridad se dividen en bloques de 200 MB."
 
 #: admin/partials/wpvivid-settings-page-display.php:150
 msgid "Back up symlink folders. Including symlink folders may cause backup/migration failure. Uncheck this option unless you know how symlink folders work."
@@ -40,7 +229,7 @@ msgstr "Realiza copias de seguridad de las carpetas symlink. La inclusión de ca
 msgid "WPvivid Backup & Migration"
 msgstr "WPvivid Backup & Migration"
 
-#: admin/partials/wpvivid-backup-restore-page-display.php:2404
+#: admin/partials/wpvivid-backup-restore-page-display.php:2442
 msgid "Try our AVIF and WebP conversion tool, it's free"
 msgstr "Prueba nuestra herramienta de conversión AVIF y WebP, es gratis"
 
@@ -49,34 +238,34 @@ msgid "Backup compression method."
 msgstr "Método de compresión de la copia de seguridad."
 
 #: admin/class-wpvivid-admin.php:219
+msgid "Adjust Advanced Settings"
+msgstr "Configura los ajustes avanzados"
+
+#: admin/class-wpvivid-admin.php:220
 msgid " for higher task success rate."
 msgstr " para una mayor tasa de éxito de la tarea."
 
 #: admin/class-wpvivid-admin.php:218
-msgid "Adjust Advanced Settings"
-msgstr "Configura los ajustes avanzados"
-
-#: admin/class-wpvivid-admin.php:217
 msgid "Adjust"
 msgstr "Ajusta"
 
-#: admin/class-wpvivid-admin.php:212
+#: admin/class-wpvivid-admin.php:213
 msgid " for faster solutions."
 msgstr " para soluciones más rápidas."
 
-#: admin/class-wpvivid-admin.php:211
+#: admin/class-wpvivid-admin.php:212
 msgid "Troubleshooting page"
 msgstr "Página de resolución de problemas"
 
-#: admin/class-wpvivid-admin.php:210
+#: admin/class-wpvivid-admin.php:211
 msgid "Read"
 msgstr "Lee"
 
-#: admin/class-wpvivid-admin.php:199
+#: admin/class-wpvivid-admin.php:200
 msgid "review will motivate us a lot."
 msgstr "reseña nos motivará mucho."
 
-#: admin/class-wpvivid-admin.php:196
+#: admin/class-wpvivid-admin.php:197
 msgid "Like the plugin? A"
 msgstr "¿Te gusta el plugin? Una"
 
@@ -84,27 +273,35 @@ msgstr "¿Te gusta el plugin? Una"
 msgid "Exclude images by folder path"
 msgstr "Excluir imágenes por ruta de carpeta"
 
-#: includes/class-wpvivid.php:5824
+#: admin/partials/wpvivid-settings-page-display.php:760
+msgid "Files"
+msgstr "Archivos"
+
+#: admin/partials/wpvivid-settings-page-display.php:765
+msgid "MB"
+msgstr "MB"
+
+#: includes/class-wpvivid.php:5953
 msgid "The value of 'Maximum size of sql file to be imported per request for restoration' can't be empty."
 msgstr "El valor de «Tamaño máximo del archivo sql que se importará por la solicitud» de restauración no puede estar vacío."
 
-#: includes/class-wpvivid.php:5817
+#: includes/class-wpvivid.php:5946
 msgid "The value of 'Maximum rows of data to be processed per request for restoration' can't be empty."
 msgstr "El valor de «Filas máximas de datos que se procesarán por solicitud de restauración» no puede estar vacío."
 
-#: includes/class-wpvivid.php:5810
+#: includes/class-wpvivid.php:5939
 msgid "The value of 'Split a sql file every this size' can't be empty."
 msgstr "El valor de «Dividir un archivo sql a este tamaño» no puede estar vacío."
 
-#: includes/class-wpvivid.php:5803
+#: includes/class-wpvivid.php:5932
 msgid "The value of 'The number of files compressed to the backup zip each time' can't be empty."
 msgstr "El valor de «El número de archivos comprimidos en el zip de la copia de seguridad» no puede estar vacío."
 
-#: includes/class-wpvivid-interface-mainwp.php:189
+#: includes/class-wpvivid-interface-mainwp.php:188
 #: includes/new_backup/class-wpvivid-backup2.php:352
 #: includes/new_backup/class-wpvivid-backup2.php:384
 #: includes/new_backup/class-wpvivid-backup2.php:468
-#: includes/new_backup/class-wpvivid-backup2.php:1744
+#: includes/new_backup/class-wpvivid-backup2.php:1765
 msgid "We detected that there is already a running backup task. Please wait until it completes then try again."
 msgstr "Detectamos que ya hay una tarea de copia de seguridad en ejecución. Espere hasta que se complete e inténtalo de nuevo."
 
@@ -136,25 +333,9 @@ msgstr "Cuanto más pequeño sea, más lenta será la restauración, pero menor 
 msgid "Maximum rows of data to be processed per request for restoration"
 msgstr "Filas máximas de datos que deben procesarse por solicitud de restauración"
 
-#: admin/partials/wpvivid-settings-page-display.php:766
-msgid "Some web hosting providers limit large zip files (e.g. 200MB), and therefore splitting your backup into many parts is an ideal way to avoid hitting the limitation if you are running a big website. Please try to adjust the value if you are encountering backup errors. If you use a value of 0 MB, any backup files won't be split."
-msgstr "Algunos proveedores de alojamiento web limitan los archivos zip grandes (por ejemplo, 200 MB) y, por lo tanto, dividir su copia de seguridad en muchas partes es una forma ideal de evitar llegar a la limitación si está ejecutando una web grande. Intenta ajustar el valor si se producen errores de copia de seguridad. Si usas un valor de 0 MB, los archivos de copia de seguridad no se dividirán."
-
-#: admin/partials/wpvivid-settings-page-display.php:765
-msgid "MB"
-msgstr "MB"
-
 #: admin/partials/wpvivid-settings-page-display.php:763
 msgid "Split a sql file every this size"
 msgstr "Dividir un archivo sql a este tamaño"
-
-#: admin/partials/wpvivid-settings-page-display.php:761
-msgid "When taking a backup, the plugin will compress this number of files to the backup zip each time. The default value is 500. The lower the value, the longer time the backup will take, but the higher the backup success rate. If you encounter a backup timeout issue, try to decrease this value."
-msgstr "Al realizar una copia de seguridad, el plugin comprimirá esta cantidad de archivos en el zip de copia de seguridad cada vez. El valor por defecto es 500. Cuanto menor sea el valor, más tiempo tardará la copia de seguridad, pero mayor será la tasa de éxito de la copia de seguridad. Si encuentras un problema de tiempo de espera de copia de seguridad, intenta disminuir este valor."
-
-#: admin/partials/wpvivid-settings-page-display.php:760
-msgid "Files"
-msgstr "Archivos"
 
 #: admin/partials/wpvivid-settings-page-display.php:758
 msgid "The number of files compressed to the backup zip each time"
@@ -164,11 +345,19 @@ msgstr "El número de archivos comprimidos en el zip de copia de seguridad cada 
 msgid "PclZip is a much slower but more stable zip method that is included in every WordPress install. WPvivid will automatically switch to PclZip if the ZIP extension is not installed within your PHP."
 msgstr "PclZip es un método zip mucho más lento pero más estable que se incluye en cada instalación de WordPress. WPvivid cambiará automáticamente a PclZip si la extensión ZIP no está instalada en tu PHP."
 
+#: admin/partials/wpvivid-settings-page-display.php:761
+msgid "When taking a backup, the plugin will compress this number of files to the backup zip each time. The default value is 500. The lower the value, the longer time the backup will take, but the higher the backup success rate. If you encounter a backup timeout issue, try to decrease this value."
+msgstr "Al realizar una copia de seguridad, el plugin comprimirá esta cantidad de archivos en el zip de copia de seguridad cada vez. El valor por defecto es 500. Cuanto menor sea el valor, más tiempo tardará la copia de seguridad, pero mayor será la tasa de éxito de la copia de seguridad. Si encuentras un problema de tiempo de espera de copia de seguridad, intenta disminuir este valor."
+
+#: admin/partials/wpvivid-settings-page-display.php:766
+msgid "Some web hosting providers limit large zip files (e.g. 200MB), and therefore splitting your backup into many parts is an ideal way to avoid hitting the limitation if you are running a big website. Please try to adjust the value if you are encountering backup errors. If you use a value of 0 MB, any backup files won't be split."
+msgstr "Algunos proveedores de alojamiento web limitan los archivos zip grandes (por ejemplo, 200 MB) y, por lo tanto, dividir su copia de seguridad en muchas partes es una forma ideal de evitar llegar a la limitación si está ejecutando una web grande. Intenta ajustar el valor si se producen errores de copia de seguridad. Si usas un valor de 0 MB, los archivos de copia de seguridad no se dividirán."
+
 #: admin/partials/wpvivid-settings-page-display.php:698
 msgid "ZipArchive has a better flexibility which provides a higher backup success rate and speed. WPvivid Backup Plugin uses ZipArchive method by default. Using this method requires the ZIP extension to be installed within your PHP."
 msgstr "ZipArchive tiene una mayor flexibilidad que proporciona una mayor tasa de éxito y velocidad de copia de seguridad. El plugin WPvivid Backup utiliza el método ZipArchive por defecto. Usar este método requiere que la extensión ZIP esté instalada en tu PHP."
 
-#: admin/class-wpvivid-admin.php:1716
+#: admin/class-wpvivid-admin.php:1835
 msgid "Unlimited domains"
 msgstr "Dominios ilimitados"
 
@@ -188,60 +377,56 @@ msgstr "Tipo"
 msgid "Time"
 msgstr "Hora"
 
+#: includes/snapshot/class-wpvivid-snapshot.php:1710
+msgid "If you need any help with our plugin, start a thread on the plugin support forum and we will respond shortly."
+msgstr "Si necesitas ayuda con nuestro plugin, inicia un hilo de conversación en el foro de soporte del plugin y te responderemos en breve."
+
+#: includes/snapshot/class-wpvivid-snapshot.php:1666
+#: includes/snapshot/class-wpvivid-snapshot.php:1708
+msgid "Get Support on Forum"
+msgstr "Obtén ayuda en el foro"
+
+#: includes/snapshot/class-wpvivid-snapshot.php:1655
+#: includes/snapshot/class-wpvivid-snapshot.php:1696
+msgid "Restore Database Snapshots"
+msgstr "Restaurar instantáneas de bases de datos"
+
+#: includes/snapshot/class-wpvivid-snapshot.php:1652
+#: includes/snapshot/class-wpvivid-snapshot.php:1691
+msgid "Create Database Snapshots"
+msgstr "Crear instantáneas de bases de datos"
+
+#: includes/snapshot/class-wpvivid-snapshot.php:1684
+msgid "Documentation"
+msgstr "Documentación"
+
+#: includes/snapshot/class-wpvivid-snapshot.php:1066
+msgid "Are you sure to delete the selected snapshots? These snapshots will be deleted permanently."
+msgstr "¿Estás seguro de que quieres borrar las instantáneas seleccionadas? Estas instantáneas se borrarán de forma permanente."
+
+#: includes/snapshot/class-wpvivid-snapshot.php:1016
+msgid "Are you sure you want to delete this snapshot?"
+msgstr "¿Estás seguro de que quieres borrar esta instantánea?"
+
+#: includes/snapshot/class-wpvivid-snapshot.php:921
+msgid "Are you sure you want to restore this snapshot?"
+msgstr "¿Estás seguro de que quieres restaurar esta instantánea?"
+
+#: includes/snapshot/class-wpvivid-snapshot.php:84
+msgid "Database Snapshots"
+msgstr "Instantáneas de bases de datos"
+
+#: admin/class-wpvivid-admin.php:1846
+msgid "See Plans"
+msgstr "Ver planes"
+
 #: includes/snapshot/class-wpvivid-snapshots-list.php:37
 msgid "cb"
 msgstr "cb"
 
-#: includes/snapshot/class-wpvivid-snapshot.php:1608
-msgid "If you need any help with our plugin, start a thread on the plugin support forum and we will respond shortly."
-msgstr "Si necesitas ayuda con nuestro plugin, inicia un hilo de conversación en el foro de soporte del plugin y te responderemos en breve."
-
-#: includes/snapshot/class-wpvivid-snapshot.php:1564
-#: includes/snapshot/class-wpvivid-snapshot.php:1606
-msgid "Get Support on Forum"
-msgstr "Obtén ayuda en el foro"
-
-#: includes/snapshot/class-wpvivid-snapshot.php:1553
-#: includes/snapshot/class-wpvivid-snapshot.php:1594
-msgid "Restore Database Snapshots"
-msgstr "Restaurar instantáneas de bases de datos"
-
-#: includes/snapshot/class-wpvivid-snapshot.php:1550
-#: includes/snapshot/class-wpvivid-snapshot.php:1589
-msgid "Create Database Snapshots"
-msgstr "Crear instantáneas de bases de datos"
-
-#: includes/snapshot/class-wpvivid-snapshot.php:1582
-msgid "Documentation"
-msgstr "Documentación"
-
-#: includes/snapshot/class-wpvivid-snapshot.php:1052
-msgid "Are you sure to delete the selected snapshots? These snapshots will be deleted permanently."
-msgstr "¿Estás seguro de que quieres borrar las instantáneas seleccionadas? Estas instantáneas se borrarán de forma permanente."
-
-#: includes/snapshot/class-wpvivid-snapshot.php:1002
-msgid "Are you sure you want to delete this snapshot?"
-msgstr "¿Estás seguro de que quieres borrar esta instantánea?"
-
-#: includes/snapshot/class-wpvivid-snapshot.php:907
-msgid "Are you sure you want to restore this snapshot?"
-msgstr "¿Estás seguro de que quieres restaurar esta instantánea?"
-
-#: includes/snapshot/class-wpvivid-snapshot.php:80
-msgid "Database Snapshots"
-msgstr "Instantáneas de bases de datos"
-
-#: admin/class-wpvivid-admin.php:1727
-msgid "See Plans"
-msgstr "Ver planes"
-
 #: includes/customclass/class-wpvivid-dropbox.php:685
 msgid "To add Dropbox, please get Dropbox authentication first. Once authenticated, you will be redirected to this page, then you can add storage information and save it."
 msgstr "Para añadir Dropbox, primero obtén la autenticación de Dropbox. Una vez autenticado, se te redirigirá a esta página y podrás añadir la información de almacenamiento y guardarla."
-
-#: admin/partials/wpvivid-settings-page-display.php:353
-msgid "Junk Size:"
-msgstr "Tamaño de residuo:"
 
 #: admin/partials/wpvivid-settings-page-display.php:346
 msgid "Backup Cache Size:"
@@ -254,6 +439,10 @@ msgstr "Tamaño de los registros:"
 #: admin/partials/wpvivid-settings-page-display.php:332
 msgid "Backup Size:"
 msgstr "Tamaño de la copia de seguridad:"
+
+#: admin/partials/wpvivid-settings-page-display.php:353
+msgid "Junk Size:"
+msgstr "Tamaño de residuo:"
 
 #: includes/upload-cleaner/class-wpvivid-uploads-cleaner.php:1754
 msgid "lsolated Folder Path: "
@@ -278,10 +467,6 @@ msgstr "Buscar"
 #: includes/upload-cleaner/class-wpvivid-uploads-cleaner.php:1080
 msgid "Clicking the 'Scan' button to find unused images in your media folder. Currently it only scans JPG and PNG images."
 msgstr "Haz clic en el botón «Escanear» para buscar imágenes no utilizadas en tu carpeta multimedia. Actualmente solo escanea imágenes JPG y PNG."
-
-#: includes/upload-cleaner/class-wpvivid-uploads-cleaner.php:1074
-msgid "Media path: "
-msgstr "Ruta de los medios:"
 
 #: includes/upload-cleaner/class-wpvivid-uploads-cleaner.php:1070
 msgid "In the tab, you can scan your media folder (uploads) to find unused images and isolate specific or all unused images."
@@ -320,27 +505,12 @@ msgstr "Restaurar todas las imágenes"
 msgid "Restore selected images"
 msgstr "Restaurar imágenes seleccionadas"
 
-#: includes/upload-cleaner/class-wpvivid-uploads-cleaner.php:351
-#: includes/upload-cleaner/class-wpvivid-uploads-cleaner.php:378
-msgid "Isolating images..."
-msgstr "Aislando imágenes…"
-
 #: includes/upload-cleaner/class-wpvivid-uploads-cleaner.php:347
 #: includes/upload-cleaner/class-wpvivid-uploads-cleaner.php:374
 #: includes/upload-cleaner/class-wpvivid-uploads-cleaner.php:762
 #: includes/upload-cleaner/class-wpvivid-uploads-cleaner.php:800
 msgid "Apply"
 msgstr "Aplicar"
-
-#: includes/upload-cleaner/class-wpvivid-uploads-cleaner.php:345
-#: includes/upload-cleaner/class-wpvivid-uploads-cleaner.php:372
-msgid "Isolate all images"
-msgstr "Aislar todas las imágenes"
-
-#: includes/upload-cleaner/class-wpvivid-uploads-cleaner.php:344
-#: includes/upload-cleaner/class-wpvivid-uploads-cleaner.php:371
-msgid "Isolate selected images"
-msgstr "Aislar las imágenes seleccionadas"
 
 #: includes/upload-cleaner/class-wpvivid-uploads-cleaner.php:343
 #: includes/upload-cleaner/class-wpvivid-uploads-cleaner.php:370
@@ -393,40 +563,35 @@ msgstr "Haz clic en Aceptar para empezar a crear una nueva instalación de WordP
 msgid "Warning: Root directory is forbidden to set to '/'."
 msgstr "Advertencia: Está prohibido establecer el directorio raíz en '/'."
 
-#: includes/customclass/class-wpvivid-dropbox.php:506
-#: includes/customclass/class-wpvivid-one-drive.php:217
-msgid "Authentication is done, please continue to enter the storage information, then click 'Add Now' button to save it."
-msgstr "La identificación está hecha, continúa ingresando la información de almacenamiento, luego haz clic en el botón «Añadir ahora» para guardarla."
-
-#: admin/partials/wpvivid-backup-restore-page-display.php:2473
+#: admin/partials/wpvivid-backup-restore-page-display.php:2511
 #: admin/partials/wpvivid-schedule-page-display.php:203
-#: includes/class-wpvivid.php:7091
+#: includes/class-wpvivid.php:7234
 msgid "Add a storage"
 msgstr "Añadir un almacén"
 
 #: admin/partials/wpvivid-remote-storage-page-display.php:72
-#: includes/class-wpvivid.php:7030
+#: includes/class-wpvivid.php:7173
 msgid "Remove the remote storage"
 msgstr "Quitar el almacén remoto"
 
 #: admin/partials/wpvivid-remote-storage-page-display.php:70
-#: includes/class-wpvivid.php:7028
+#: includes/class-wpvivid.php:7171
 msgid "Edit the remote storage"
 msgstr "Editar el almacén remoto"
 
-#: includes/class-wpvivid.php:6851 includes/class-wpvivid.php:6987
+#: includes/class-wpvivid.php:6994 includes/class-wpvivid.php:7130
 msgid "Delete the backup"
 msgstr "Borrar la copia de seguridad"
 
-#: includes/class-wpvivid.php:6808
+#: includes/class-wpvivid.php:6951
 msgid "Click the button to complete website restore or migration"
 msgstr "Haz clic en el botón para completar la restauración o migración del sitio"
 
-#: includes/class-wpvivid.php:6733 includes/class-wpvivid.php:6874
+#: includes/class-wpvivid.php:6876 includes/class-wpvivid.php:7017
 msgid "Uploaded Backup: "
 msgstr "Copia de seguridad subida: "
 
-#: includes/class-wpvivid.php:5404
+#: includes/class-wpvivid.php:5514
 msgid "You have successfully changed your default remote storage."
 msgstr "Has cambiado correctamente tu almacén remoto predeterminado."
 
@@ -434,27 +599,27 @@ msgstr "Has cambiado correctamente tu almacén remoto predeterminado."
 msgid "Manual"
 msgstr "Manual"
 
-#: includes/class-wpvivid-migrate.php:1339
+#: includes/class-wpvivid-migrate.php:1490
 msgid "Clone then Transfer"
 msgstr "Clonar y transferir"
 
-#: includes/class-wpvivid-migrate.php:1043
-#: includes/class-wpvivid-migrate.php:1181
+#: includes/class-wpvivid-migrate.php:1194
+#: includes/class-wpvivid-migrate.php:1332
 msgid "Save"
 msgstr "Guardar"
 
-#: includes/class-wpvivid-migrate.php:721
-#: includes/new_backup/class-wpvivid-backup2.php:1621
+#: includes/class-wpvivid-migrate.php:769
+#: includes/new_backup/class-wpvivid-backup2.php:1615
 msgid "The key has expired."
 msgstr "La llave ha caducado."
 
-#: includes/class-wpvivid-migrate.php:714
-#: includes/new_backup/class-wpvivid-backup2.php:1613
+#: includes/class-wpvivid-migrate.php:762
+#: includes/new_backup/class-wpvivid-backup2.php:1607
 msgid "The key is invalid."
 msgstr "La llave no es válida."
 
-#: includes/class-wpvivid-migrate.php:702
-#: includes/new_backup/class-wpvivid-backup2.php:1599
+#: includes/class-wpvivid-migrate.php:750
+#: includes/new_backup/class-wpvivid-backup2.php:1593
 msgid "A key is required."
 msgstr "Se necesita una llave."
 
@@ -474,31 +639,31 @@ msgstr "2 horas"
 msgid "Reset Filters"
 msgstr "Restablecer filtros"
 
-#: includes/class-wpvivid-export-import.php:1982
+#: includes/class-wpvivid-export-import.php:2703
 msgid "Please select an existing author to start importing."
 msgstr "Selecciona un autor existente para iniciar la importación."
 
-#: includes/class-wpvivid-export-import.php:1937
+#: includes/class-wpvivid-export-import.php:2658
 msgid "Import failed."
 msgstr "La importación ha fallado."
 
-#: includes/class-wpvivid-export-import.php:1931
+#: includes/class-wpvivid-export-import.php:2652
 msgid "Import completed successfully."
 msgstr "La importación se ha completado correctamente."
 
-#: includes/class-wpvivid-export-import.php:1830
+#: includes/class-wpvivid-export-import.php:2551
 msgid "Are you sure you want to delete all the exported files in the /ImportandExport folder? All the export files in the folder will be permanently deleted."
 msgstr "¿Estás seguro de que quieres eliminar todos los archivos exportados de la carpeta /ImportandExport? Todos los archivos exportados de la carpeta se eliminarán de forma permanente."
 
-#: includes/class-wpvivid-export-import.php:624
+#: includes/class-wpvivid-export-import.php:703
 msgid "Show Pages"
 msgstr "Mostrar páginas"
 
-#: includes/class-wpvivid-export-import.php:624
+#: includes/class-wpvivid-export-import.php:702
 msgid "Show Posts"
 msgstr "Mostrar entradas"
 
-#: includes/class-wpvivid-export-import.php:321
+#: includes/class-wpvivid-export-import.php:342
 msgid "You can not use word 'wpvivid' to comment the post."
 msgstr "No se puede utilizar la palabra 'wpvivid' para comentar el post."
 
@@ -519,8 +684,8 @@ msgstr "Se han borrado las copias de seguridad obsoletas."
 msgid "Deleting a remote storage will make it unavailable until it is added again. Are you sure to continue?"
 msgstr "La eliminación de un almacén remoto hará que no esté disponible hasta que se vuelva a añadir. ¿Estás seguro de continuar?"
 
-#: admin/partials/wpvivid-backup-restore-page-display.php:1541
-#: admin/partials/wpvivid-backup-restore-page-display.php:1704
+#: admin/partials/wpvivid-backup-restore-page-display.php:1555
+#: admin/partials/wpvivid-backup-restore-page-display.php:1726
 msgid "Restore failed."
 msgstr "La restauración ha fallado."
 
@@ -529,13 +694,9 @@ msgid "Are you sure to continue?"
 msgstr "¿Estás seguro de continuar?"
 
 #: admin/partials/wpvivid-backup-restore-page-display.php:761
-#: includes/class-wpvivid.php:6836 includes/class-wpvivid.php:6972
+#: includes/class-wpvivid.php:6979 includes/class-wpvivid.php:7115
 msgid "Prepare to download the backup"
 msgstr "Prepárate para descargar la copia de seguridad"
-
-#: admin/partials/wpvivid-backup-restore-page-display.php:58
-msgid "Downloaded Size: "
-msgstr "Tamaño descargado:"
 
 #: admin/partials/wpvivid-backup-restore-page-display.php:58
 msgid "Retriving (remote storage to web server)"
@@ -544,37 +705,65 @@ msgstr "Recuperando (almacén remoto al servidor web)"
 #: admin/partials/wpvivid-backup-restore-page-display.php:53
 #: admin/partials/wpvivid-backup-restore-page-display.php:70
 #: admin/partials/wpvivid-backup-restore-page-display.php:79
-#: includes/class-wpvivid.php:2816 includes/class-wpvivid.php:2830
+#: includes/class-wpvivid.php:2913 includes/class-wpvivid.php:2927
 msgid "Prepare to Download"
 msgstr "Prepárate para descargar"
 
-#: admin/class-wpvivid-admin.php:1466
+#: admin/class-wpvivid-admin.php:1585
 msgid "Send succeeded."
 msgstr "Enviado correctamente."
 
-#: admin/class-wpvivid-admin.php:1351
+#: admin/class-wpvivid-admin.php:1470
 msgid "VPS hosting"
 msgstr "Alojamiento VPS"
 
-#: admin/class-wpvivid-admin.php:1350
+#: admin/class-wpvivid-admin.php:1469
 msgid "share hosting"
 msgstr "Alojamiento compartido"
 
-#: admin/class-wpvivid-admin.php:697 admin/class-wpvivid-admin.php:715
+#: admin/class-wpvivid-admin.php:734 admin/class-wpvivid-admin.php:752
 msgid "Already Done"
 msgstr "Ya lo he hecho"
 
-#: admin/class-wpvivid-admin.php:698 admin/class-wpvivid-admin.php:716
+#: admin/class-wpvivid-admin.php:735 admin/class-wpvivid-admin.php:753
 msgid "Never"
 msgstr "Nunca"
 
-#: admin/class-wpvivid-admin.php:696 admin/class-wpvivid-admin.php:714
+#: admin/class-wpvivid-admin.php:733 admin/class-wpvivid-admin.php:751
 msgid "Maybe Later"
 msgstr "Quizá más tarde"
 
-#: admin/class-wpvivid-admin.php:695 admin/class-wpvivid-admin.php:713
+#: admin/class-wpvivid-admin.php:732 admin/class-wpvivid-admin.php:750
 msgid "Rate Us"
 msgstr "Valóranos"
+
+#: includes/upload-cleaner/class-wpvivid-uploads-cleaner.php:1074
+msgid "Media path: "
+msgstr "Ruta de los medios:"
+
+#: admin/partials/wpvivid-backup-restore-page-display.php:58
+msgid "Downloaded Size: "
+msgstr "Tamaño descargado:"
+
+#: includes/upload-cleaner/class-wpvivid-uploads-cleaner.php:351
+#: includes/upload-cleaner/class-wpvivid-uploads-cleaner.php:378
+msgid "Isolating images..."
+msgstr "Aislando imágenes…"
+
+#: includes/upload-cleaner/class-wpvivid-uploads-cleaner.php:345
+#: includes/upload-cleaner/class-wpvivid-uploads-cleaner.php:372
+msgid "Isolate all images"
+msgstr "Aislar todas las imágenes"
+
+#: includes/upload-cleaner/class-wpvivid-uploads-cleaner.php:344
+#: includes/upload-cleaner/class-wpvivid-uploads-cleaner.php:371
+msgid "Isolate selected images"
+msgstr "Aislar las imágenes seleccionadas"
+
+#: includes/customclass/class-wpvivid-dropbox.php:506
+#: includes/customclass/class-wpvivid-one-drive.php:217
+msgid "Authentication is done, please continue to enter the storage information, then click 'Add Now' button to save it."
+msgstr "La identificación está hecha, continúa ingresando la información de almacenamiento, luego haz clic en el botón «Añadir ahora» para guardarla."
 
 #: includes/staging/class-wpvivid-staging-setting.php:159
 #: includes/staging/class-wpvivid-staging-setting.php:338
@@ -582,17 +771,23 @@ msgid "Retrying"
 msgstr "Reintentando"
 
 #: admin/partials/wpvivid-schedule-page-display.php:165
-#: includes/class-wpvivid.php:7120
+#: includes/class-wpvivid.php:7263
 msgid "Send backups to remote storage (You can choose whether to keep the backup in localhost after it is uploaded to cloud storage in Settings.)"
 msgstr "Envía copias de seguridad al almacenamiento remoto (en los ajustes puedes elegir mantener o no la copia de seguridad en el servidor local después de subirla al almacenamiento en la nube)."
+
+#: admin/partials/wpvivid-backup-restore-page-display.php:1031
+msgid "Are you sure to remove this backup? This backup will be deleted permanently."
+msgstr "¿Seguro que quieres eliminar esta copia de seguridad? Esta copia de seguridad será borrada permanentemente."
 
 #: admin/partials/wpvivid-backup-restore-page-display.php:1083
 msgid "Are you sure to remove the selected backups? These backups will be deleted permanently."
 msgstr "¿Seguro que quieres eliminar las copias de seguridad seleccionadas? Estas copias de seguridad serán borradas permanentemente."
 
-#: admin/partials/wpvivid-backup-restore-page-display.php:1031
-msgid "Are you sure to remove this backup? This backup will be deleted permanently."
-msgstr "¿Seguro que quieres eliminar esta copia de seguridad? Esta copia de seguridad será borrada permanentemente."
+#: includes/customclass/class-wpvivid-dropbox.php:566
+#: includes/customclass/class-wpvivid-google-drive.php:318
+#: includes/customclass/class-wpvivid-one-drive.php:277
+msgid "Add Now"
+msgstr "Añadir ahora"
 
 #: includes/customclass/class-wpvivid-one-drive.php:411
 msgid "Click to get Microsoft authentication."
@@ -602,11 +797,21 @@ msgstr "Haz clic para identificarte con Microsoft."
 msgid "To add OneDrive, please get Microsoft authentication first. Once authenticated, you will be redirected to this page, then you can add storage information and save it"
 msgstr "Para añadir OneDrive, primero identifícate con Microsoft. Una vez identificado, serás redirigido a esta página, y entonces podrás añadir información del almacenamiento y guardarla"
 
-#: includes/customclass/class-wpvivid-google-drive.php:427
+#: includes/customclass/class-wpvivid-google-drive.php:486
 msgid "Click to get Google authentication."
 msgstr "Haz clic para identificarte con Google."
 
-#: includes/customclass/class-wpvivid-google-drive.php:415
+#: includes/customclass/class-wpvivid-dropbox.php:697
+msgid "Click to get Dropbox authentication."
+msgstr "Haz clic para identificarte con Dropbox."
+
+#: includes/customclass/class-wpvivid-dropbox.php:571
+#: includes/customclass/class-wpvivid-google-drive.php:323
+#: includes/customclass/class-wpvivid-one-drive.php:282
+msgid "Click the button to add the storage."
+msgstr "Haz clic en el botón para añadir el almacenamiento."
+
+#: includes/customclass/class-wpvivid-google-drive.php:474
 msgid "To add Google Drive, please get Google authentication first. Once authenticated, you will be redirected to this page, then you can add storage information and save it"
 msgstr "Para añadir Google Drive, primero identifícate con Google. Una vez identificado, serás redirigido a esta página, y entonces podrás añadir la información del almacenamiento y guardarla"
 
@@ -614,142 +819,126 @@ msgstr "Para añadir Google Drive, primero identifícate con Google. Una vez ide
 msgid "To add Dropbox, please get Dropbox authentication first. Once authenticated, you will be redirected to this page, then you can add storage information and save it"
 msgstr "Para añadir Dropbox, primero identifícate con Dropbox Una vez identificado, serás redirigido a esta página, y entonces podrás añadir la información del almacenamiento y guardarla"
 
-#: includes/customclass/class-wpvivid-dropbox.php:697
-msgid "Click to get Dropbox authentication."
-msgstr "Haz clic para identificarte con Dropbox."
-
-#: includes/customclass/class-wpvivid-dropbox.php:571
-#: includes/customclass/class-wpvivid-google-drive.php:298
-#: includes/customclass/class-wpvivid-one-drive.php:282
-msgid "Click the button to add the storage."
-msgstr "Haz clic en el botón para añadir el almacenamiento."
-
-#: includes/customclass/class-wpvivid-dropbox.php:566
-#: includes/customclass/class-wpvivid-google-drive.php:293
-#: includes/customclass/class-wpvivid-one-drive.php:277
-msgid "Add Now"
-msgstr "Añadir ahora"
-
-#: includes/class-wpvivid.php:5920 includes/class-wpvivid.php:5925
+#: includes/class-wpvivid.php:6049 includes/class-wpvivid.php:6054
 msgid "The value of 'Delay Between Requests' can't be empty."
 msgstr "El valor de «Retraso entre solicitudes» no puede estar vacío. "
 
-#: includes/class-wpvivid.php:5909 includes/class-wpvivid.php:5914
+#: includes/class-wpvivid.php:6038 includes/class-wpvivid.php:6043
 msgid "The value of 'PHP Scripts Execution Timeout' can't be empty."
 msgstr "El valor de «Tiempo de espera de ejecución de scripts PHP» no puede estar vacío."
 
-#: includes/class-wpvivid.php:5898 includes/class-wpvivid.php:5903
+#: includes/class-wpvivid.php:6027 includes/class-wpvivid.php:6032
 msgid "The value of 'Staging Memory Limit' can't be empty."
 msgstr "El valor de «Límite de memoria del sitio de prueba» no puede estar vacío."
 
-#: includes/class-wpvivid.php:5887 includes/class-wpvivid.php:5892
-msgid "The value of 'Max File Size' can't be empty."
-msgstr "El valor de «Tamaño máximo de archivo» no puede estar vacío."
-
-#: includes/class-wpvivid.php:5876 includes/class-wpvivid.php:5881
+#: includes/class-wpvivid.php:6005 includes/class-wpvivid.php:6010
 msgid "The value of 'File Copy Count' can't be empty."
 msgstr "El valor de «Contador de la copia de archivos» no puede estar vacío."
 
-#: includes/class-wpvivid.php:5865 includes/class-wpvivid.php:5870
+#: includes/class-wpvivid.php:5994 includes/class-wpvivid.php:5999
 msgid "The value of 'DB Replace Count' can't be empty."
 msgstr "El valor de «Contador de la sustitución de la BD» no puede estar vacío."
 
-#: includes/class-wpvivid.php:5854 includes/class-wpvivid.php:5859
+#: includes/class-wpvivid.php:5983 includes/class-wpvivid.php:5988
 msgid "The value of 'DB Copy Count' can't be empty."
 msgstr "El valor de «Contador de copias de la BD» no puede estar vacío."
 
-#: includes/class-wpvivid.php:5841 includes/class-wpvivid.php:5846
+#: includes/class-wpvivid.php:5970 includes/class-wpvivid.php:5975
 msgid "The value of 'Media Files Quantity Processed Per Request' can't be empty."
 msgstr "El valor de «Cantidad de archivos de medios procesados ​​por solicitud» no puede estar vacío."
 
-#: includes/class-wpvivid.php:5830 includes/class-wpvivid.php:5835
+#: includes/class-wpvivid.php:5959 includes/class-wpvivid.php:5964
 msgid "The value of 'Posts Quantity Processed Per Request' can't be empty."
 msgstr "El valor de «Cantidad de entradas procesadas ​​por solicitud» no puede estar vacío."
 
-#: includes/class-wpvivid.php:5791 includes/class-wpvivid.php:5796
+#: includes/class-wpvivid.php:5920 includes/class-wpvivid.php:5925
 msgid "The value of 'Chunk Size' can't be empty."
 msgstr "El valor de «Tamaño de bloque de datos» no puede estar vacío."
 
-#: includes/class-wpvivid.php:5780 includes/class-wpvivid.php:5785
+#: includes/class-wpvivid.php:5909 includes/class-wpvivid.php:5914
 msgid "The value of 'PHP memory limit for restoration' can't be empty."
 msgstr "El valor de «Límite de memoria PHP para la restauración» no puede estar vacío."
 
-#: includes/class-wpvivid.php:5769 includes/class-wpvivid.php:5774
+#: includes/class-wpvivid.php:5898 includes/class-wpvivid.php:5903
 msgid "The value of 'PHP memory limit for backup' can't be empty."
 msgstr "El valor de «Límite de memoria PHP para la copia de seguridad» no puede estar vacío."
 
-#: includes/class-wpvivid.php:5758 includes/class-wpvivid.php:5763
+#: includes/class-wpvivid.php:5887 includes/class-wpvivid.php:5892
 msgid "The value of 'PHP scripts execution timeout for restore' can't be empty."
 msgstr "El valor de «Tiempo de espera de ejecución de scripts PHP para la restauración» no puede estar vacío."
 
-#: includes/class-wpvivid.php:5744 includes/class-wpvivid.php:5751
+#: includes/class-wpvivid.php:5874 includes/class-wpvivid.php:5881
 msgid "The value of 'PHP scripts execution timeout for backup' can't be empty."
 msgstr "El valor de «Tiempo de espera de ejecución de scripts PHP para la copia de seguridad» no puede estar vacío."
 
-#: includes/class-wpvivid.php:5731 includes/class-wpvivid.php:5738
-msgid "The value of 'Exclude files which are larger than' can't be empty."
-msgstr "El valor de «Excluir archivos que sean más pequeños que» no puede estar vacío."
-
-#: includes/class-wpvivid.php:5717 includes/class-wpvivid.php:5725
+#: includes/class-wpvivid.php:5847 includes/class-wpvivid.php:5855
 msgid "The value of 'Compress file every' can't be empty."
 msgstr "El valor de «Comprimir archivo cada» no puede estar vacío."
 
-#: includes/class-wpvivid-export-import.php:1622
+#: includes/class-wpvivid.php:6016 includes/class-wpvivid.php:6021
+msgid "The value of 'Max File Size' can't be empty."
+msgstr "El valor de «Tamaño máximo de archivo» no puede estar vacío."
+
+#: includes/class-wpvivid.php:5861 includes/class-wpvivid.php:5868
+msgid "The value of 'Exclude files which are larger than' can't be empty."
+msgstr "El valor de «Excluir archivos que sean más pequeños que» no puede estar vacío."
+
+#: includes/class-wpvivid-export-import.php:2343
 msgid "Back"
 msgstr "Atrás"
 
-#: admin/class-wpvivid-admin.php:825
+#: admin/class-wpvivid-admin.php:862
 msgid "Because Dropbox has upgraded their API on September 30, 2021, the new API is no longer compatible with the previous app's settings. Please re-add your Dropbox storage to ensure that it works properly."
 msgstr "Debido a que Dropbox ha actualizado su API el 30 de septiembre de 2021, la nueva API ya no es compatible con los ajustes anteriores de la aplicación. Por favor, vuelve a añadir tu almacenamiento de Dropbox para asegurarte de que funciona correctamente."
 
-#: admin/class-wpvivid-admin.php:896
+#: admin/class-wpvivid-admin.php:933
 msgid "In order to execute the scheduled backups properly, please set the DISABLE_WP_CRON constant to false. If you are using an external cron system, simply click 'X' to dismiss this message."
 msgstr "Para ejecutar correctamente las copias de seguridad programadas, por favor, establece la constante `DISABLE_WP_CRON` en «false». Si estás usando un sistema cron externo, simplemente haz clic en «X» para descartar este mensaje."
 
-#: includes/class-wpvivid-migrate.php:1428
+#: includes/class-wpvivid-migrate.php:1579
 msgid "<strong>Tips: </strong>Some web hosts may restrict the connection between the two sites, so you may get a 403 error or unstable connection issue when performing auto migration. In that case, it is recommended to manually transfer the site."
 msgstr "<strong>Consejos:</strong> Algunos alojamientos web pueden restringir la conexión entre los dos sitios, por lo que puedes obtener un error 403 o un problema de conexión inestable al realizar la migración automática. En ese caso, te recomendamos transferir el sitio manualmente."
 
-#: includes/staging/class-wpvivid-staging.php:251
-#: includes/staging/class-wpvivid-staging.php:264
-msgid "Staging"
-msgstr "Sitios de pruebas"
-
-#: includes/staging/class-wpvivid-staging.php:100
-msgid "Create A Fresh WordPress Install"
-msgstr "Crear una nueva instalación de WordPress"
-
-#: includes/staging/class-wpvivid-staging.php:99
-msgid "Create A Staging Site"
-msgstr "Crear un sitio de pruebas"
-
-#: includes/staging/class-wpvivid-staging-ui-display.php:1302
-msgid "WPvivid Plugins - Staging"
-msgstr "Plugins de WPvivid - Sitios de prueba"
-
-#: includes/staging/class-wpvivid-staging-sites-list.php:352
-#: includes/staging/class-wpvivid-staging-sites-list.php:723
-msgid "Subsite Description"
-msgstr "Descripción del subsitio"
-
-#: includes/staging/class-wpvivid-staging-sites-list.php:351
-#: includes/staging/class-wpvivid-staging-sites-list.php:722
-msgid "Subsite Title"
-msgstr "Título del subsitio"
-
-#: includes/staging/class-wpvivid-staging-sites-list.php:350
-msgid "Subsite Tables/Folders"
-msgstr "Tablas/carpetas del subsitio"
+#: includes/staging/class-wpvivid-staging-setting.php:199
+#: includes/staging/class-wpvivid-staging-setting.php:378
+msgid "Keep staging sites when deleting the plugin"
+msgstr "Mantener los sitios de prueba al borrar el plugin"
 
 #: includes/staging/class-wpvivid-staging-sites-list.php:349
 #: includes/staging/class-wpvivid-staging-sites-list.php:720
 msgid "Subsite URL"
 msgstr "URL del subsitio"
 
-#: includes/staging/class-wpvivid-staging-setting.php:199
-#: includes/staging/class-wpvivid-staging-setting.php:378
-msgid "Keep staging sites when deleting the plugin"
-msgstr "Mantener los sitios de prueba al borrar el plugin"
+#: includes/staging/class-wpvivid-staging-sites-list.php:350
+msgid "Subsite Tables/Folders"
+msgstr "Tablas/carpetas del subsitio"
+
+#: includes/staging/class-wpvivid-staging-sites-list.php:351
+#: includes/staging/class-wpvivid-staging-sites-list.php:722
+msgid "Subsite Title"
+msgstr "Título del subsitio"
+
+#: includes/staging/class-wpvivid-staging-sites-list.php:352
+#: includes/staging/class-wpvivid-staging-sites-list.php:723
+msgid "Subsite Description"
+msgstr "Descripción del subsitio"
+
+#: includes/staging/class-wpvivid-staging-ui-display.php:1302
+msgid "WPvivid Plugins - Staging"
+msgstr "Plugins de WPvivid - Sitios de prueba"
+
+#: includes/staging/class-wpvivid-staging.php:101
+msgid "Create A Staging Site"
+msgstr "Crear un sitio de pruebas"
+
+#: includes/staging/class-wpvivid-staging.php:102
+msgid "Create A Fresh WordPress Install"
+msgstr "Crear una nueva instalación de WordPress"
+
+#: includes/staging/class-wpvivid-staging.php:231
+#: includes/staging/class-wpvivid-staging.php:244
+msgid "Staging"
+msgstr "Sitios de pruebas"
 
 #: includes/staging/class-wpvivid-staging-setting.php:188
 #: includes/staging/class-wpvivid-staging-setting.php:367
@@ -761,20 +950,20 @@ msgstr "Mantener los enlaces permanentes al transferir la web"
 msgid "Anyone can visit the staging site"
 msgstr "Cualquiera puede visitar el sitio de prueba"
 
-#: includes/staging/class-wpvivid-staging-setting.php:171
-#: includes/staging/class-wpvivid-staging-setting.php:350
-msgid " times when encountering a time-out error"
-msgstr " veces cuando se encuentra un error de tiempo de espera"
+#: includes/staging/class-wpvivid-staging-setting.php:149
+#: includes/staging/class-wpvivid-staging-setting.php:328
+msgid "Delay Between Requests"
+msgstr "Retraso entre solicitudes"
+
+#: includes/staging/class-wpvivid-staging-setting.php:138
+#: includes/staging/class-wpvivid-staging-setting.php:317
+msgid "PHP Script Execution Timeout"
+msgstr "Tiempo de espera de ejecución del script PHP"
 
 #: includes/staging/class-wpvivid-staging-setting.php:155
 #: includes/staging/class-wpvivid-staging-setting.php:334
 msgid "A lower value will help speed up the process of creating a staging site. However, if your server has a limit on the number of requests, a higher value is recommended."
 msgstr "Un valor más bajo ayudará a acelerar el proceso de creación de un sitio de pruebas. No obstante, si tu servidor limita el número de solicitudes, se recomienda un valor más alto. "
-
-#: includes/staging/class-wpvivid-staging-setting.php:149
-#: includes/staging/class-wpvivid-staging-setting.php:328
-msgid "Delay Between Requests"
-msgstr "Retraso entre solicitudes"
 
 #: includes/staging/class-wpvivid-staging-setting.php:144
 #: includes/staging/class-wpvivid-staging-setting.php:323
@@ -787,11 +976,6 @@ msgstr ""
 "                 creando un sitio de pruebas. Si el progreso encuentra un tiempo de espera, significa que tienes un sitio web de tamaño mediano o grande. Intenta\n"
 "                 escalar al valor más grande."
 
-#: includes/staging/class-wpvivid-staging-setting.php:138
-#: includes/staging/class-wpvivid-staging-setting.php:317
-msgid "PHP Script Execution Timeout"
-msgstr "Tiempo de espera de ejecución del script PHP"
-
 #: includes/staging/class-wpvivid-staging-setting.php:133
 #: includes/staging/class-wpvivid-staging-setting.php:312
 msgid ""
@@ -803,10 +987,14 @@ msgstr ""
 "                 Establecemos este valor en 256M por defecto. Aumenta el valor si encuentras un error de agotamiento de memoria. Nota: algunos\n"
 "                 proveedores de alojamiento web no admiten esto."
 
-#: includes/staging/class-wpvivid-staging-setting.php:127
-#: includes/staging/class-wpvivid-staging-setting.php:306
-msgid "Staging Memory Limit"
-msgstr "Límite de memoria del sitio de pruebas"
+#: includes/staging/class-wpvivid-staging-setting.php:171
+#: includes/staging/class-wpvivid-staging-setting.php:350
+msgid " times when encountering a time-out error"
+msgstr " veces cuando se encuentra un error de tiempo de espera"
+
+#: includes/staging/class-wpvivid-staging-log-page.php:27
+msgid "Log File Name\t"
+msgstr "Nombre del archivo de registro\t"
 
 #: includes/staging/class-wpvivid-staging-setting.php:124
 #: includes/staging/class-wpvivid-staging-setting.php:303
@@ -817,15 +1005,6 @@ msgstr "Tamaño máximo de los archivos copiados en un sitio de pruebas. Se igno
 #: includes/staging/class-wpvivid-staging-setting.php:297
 msgid "Max File Size"
 msgstr "Tamaño máximo de archivo"
-
-#: includes/staging/class-wpvivid-staging-setting.php:114
-#: includes/staging/class-wpvivid-staging-setting.php:293
-msgid ""
-"Number of files to copy that will be copied within one ajax request. The higher value makes the file copy process faster. \n"
-"                Please try a high value to find out the highest possible value. If you encounter timeout errors, try lower values until no more errors occur."
-msgstr ""
-"Número de archivos a copiar que se copiarán en una solicitud ajax. El valor más alto hace que el proceso de la copia del archivo sea más rápido.\n"
-"                 Prueba un valor alto para encontrar el valor más alto posible. Si encuentras errores de tiempo de espera, prueba con valores más bajos hasta que non se produzcan más errores. "
 
 #: includes/staging/class-wpvivid-staging-setting.php:108
 #: includes/staging/class-wpvivid-staging-setting.php:287
@@ -846,17 +1025,6 @@ msgstr ""
 msgid "DB Replace Count"
 msgstr "Contador de sustitución de la BD"
 
-#: includes/staging/class-wpvivid-staging-setting.php:93
-#: includes/staging/class-wpvivid-staging-setting.php:272
-msgid ""
-"Number of DB rows, that are copied within one ajax query. The higher value makes the database copy process faster. \n"
-"                Please try a high value to find out the highest possible value. If you encounter timeout errors, try lower values until no \n"
-"                more errors occur."
-msgstr ""
-"Número de filas de la base de datos que se copian en una consulta ajax. El valor más alto hace que el proceso de copia de la base de datos sea más rápido.\n"
-"                 Prueba un valor alto para encontrar el valor más alto posible. Si encuentras errores de tiempo de espera, prueba con valores más bajos hasta que no\n"
-"                 aparezcan más errores. "
-
 #: includes/staging/class-wpvivid-staging-setting.php:87
 #: includes/staging/class-wpvivid-staging-setting.php:266
 msgid "DB Copy Count"
@@ -870,106 +1038,123 @@ msgstr "Ajustes de los sitios de prueba"
 msgid "Staging Logs"
 msgstr "Registro de los sitios de prueba"
 
+#: includes/staging/class-wpvivid-staging-setting.php:114
+#: includes/staging/class-wpvivid-staging-setting.php:293
+msgid ""
+"Number of files to copy that will be copied within one ajax request. The higher value makes the file copy process faster. \n"
+"                Please try a high value to find out the highest possible value. If you encounter timeout errors, try lower values until no more errors occur."
+msgstr ""
+"Número de archivos a copiar que se copiarán en una solicitud ajax. El valor más alto hace que el proceso de la copia del archivo sea más rápido.\n"
+"                 Prueba un valor alto para encontrar el valor más alto posible. Si encuentras errores de tiempo de espera, prueba con valores más bajos hasta que non se produzcan más errores. "
+
+#: includes/staging/class-wpvivid-staging-setting.php:93
+#: includes/staging/class-wpvivid-staging-setting.php:272
+msgid ""
+"Number of DB rows, that are copied within one ajax query. The higher value makes the database copy process faster. \n"
+"                Please try a high value to find out the highest possible value. If you encounter timeout errors, try lower values until no \n"
+"                more errors occur."
+msgstr ""
+"Número de filas de la base de datos que se copian en una consulta ajax. El valor más alto hace que el proceso de copia de la base de datos sea más rápido.\n"
+"                 Prueba un valor alto para encontrar el valor más alto posible. Si encuentras errores de tiempo de espera, prueba con valores más bajos hasta que no\n"
+"                 aparezcan más errores. "
+
+#: includes/staging/class-wpvivid-staging-setting.php:127
+#: includes/staging/class-wpvivid-staging-setting.php:306
+msgid "Staging Memory Limit"
+msgstr "Límite de memoria del sitio de pruebas"
+
 #: includes/staging/class-wpvivid-staging-log-page.php:28
 msgid "Action\t"
 msgstr "Acción\t"
 
-#: includes/staging/class-wpvivid-staging-log-page.php:27
-msgid "Log File Name\t"
-msgstr "Nombre del archivo de registro\t"
-
-#: admin/class-wpvivid-admin.php:1102
+#: admin/class-wpvivid-admin.php:1221
 msgid "Backup Logs"
 msgstr "Registros de las copias de seguridad"
 
-#: admin/class-wpvivid-admin.php:1708
+#: admin/class-wpvivid-admin.php:1827
 msgid "Up to 50 domains"
 msgstr "Hasta 50 dominios"
 
-#: admin/class-wpvivid-admin.php:1700
+#: admin/class-wpvivid-admin.php:1819
 msgid "Up to 10 domains"
 msgstr "Hasta 10 dominios"
 
-#: admin/class-wpvivid-admin.php:1692
+#: admin/class-wpvivid-admin.php:1811
 msgid "2 domains"
 msgstr "2 dominios"
 
-#: admin/class-wpvivid-admin.php:1689
+#: admin/class-wpvivid-admin.php:1808
 msgid "Roles & Capabilities"
 msgstr "Perfiles y capacidades"
 
-#: admin/class-wpvivid-admin.php:1688
+#: admin/class-wpvivid-admin.php:1807
 msgid "White Label"
 msgstr "Marca blanca"
 
-#: admin/class-wpvivid-admin.php:1687
+#: admin/class-wpvivid-admin.php:1806
 msgid "Staging Pro"
 msgstr "Staging Pro"
 
-#: admin/class-wpvivid-admin.php:1686
-msgid "Mulitsite Support"
-msgstr "Soporte de multisitios"
-
-#: admin/class-wpvivid-admin.php:1685
+#: admin/class-wpvivid-admin.php:1804
 msgid "Backup & Migration Pro"
 msgstr "Backup & Migration Pro"
 
-#: admin/class-wpvivid-admin.php:1684
+#: admin/class-wpvivid-admin.php:1803
 msgid "Domains"
 msgstr "Dominios"
 
-#: admin/class-wpvivid-admin.php:1677
+#: admin/class-wpvivid-admin.php:1796
 msgid "Small Business"
 msgstr "Pequeña empresa"
 
-#: admin/class-wpvivid-admin.php:1675
+#: admin/class-wpvivid-admin.php:1794
 msgid "Blogger"
 msgstr "Blogger"
 
-#: admin/class-wpvivid-admin.php:1674
+#: admin/class-wpvivid-admin.php:1793
 msgid "Features"
 msgstr "Caracteristicas"
+
+#: admin/class-wpvivid-admin.php:1805
+msgid "Mulitsite Support"
+msgstr "Soporte de multisitios"
 
 #: admin/partials/wpvivid-backup-restore-page-display.php:49
 msgid "File not found"
 msgstr "Archivo no encontrado"
+
+#: admin/partials/wpvivid-backup-restore-page-display.php:32
+msgid "File"
+msgstr "Archivo"
 
 #: admin/partials/wpvivid-backup-restore-page-display.php:45
 #: admin/partials/wpvivid-backup-restore-page-display.php:53
 #: admin/partials/wpvivid-backup-restore-page-display.php:58
 #: admin/partials/wpvivid-backup-restore-page-display.php:70
 #: admin/partials/wpvivid-backup-restore-page-display.php:79
-#: includes/class-wpvivid.php:2816 includes/class-wpvivid.php:2821
-#: includes/class-wpvivid.php:2830
+#: includes/class-wpvivid.php:2913 includes/class-wpvivid.php:2918
+#: includes/class-wpvivid.php:2927
 msgid "File Size: "
 msgstr "Tamaño del archivo: "
 
-#: admin/partials/wpvivid-backup-restore-page-display.php:32
-msgid "File"
-msgstr "Archivo"
-
-#: includes/upload-cleaner/class-wpvivid-uploads-cleaner.php:2651
-#: includes/upload-cleaner/class-wpvivid-uploads-cleaner.php:2743
-#: includes/upload-cleaner/class-wpvivid-uploads-cleaner.php:2799
+#: includes/upload-cleaner/class-wpvivid-uploads-cleaner.php:2671
+#: includes/upload-cleaner/class-wpvivid-uploads-cleaner.php:2763
+#: includes/upload-cleaner/class-wpvivid-uploads-cleaner.php:2819
 msgid "Total Folders:"
 msgstr "Número total de carpetas:"
 
-#: includes/upload-cleaner/class-wpvivid-uploads-cleaner.php:2394
-#: includes/upload-cleaner/class-wpvivid-uploads-cleaner.php:2563
-#: includes/upload-cleaner/class-wpvivid-uploads-cleaner.php:2655
-#: includes/upload-cleaner/class-wpvivid-uploads-cleaner.php:2747
-#: includes/upload-cleaner/class-wpvivid-uploads-cleaner.php:2803
+#: includes/upload-cleaner/class-wpvivid-uploads-cleaner.php:2404
+#: includes/upload-cleaner/class-wpvivid-uploads-cleaner.php:2583
+#: includes/upload-cleaner/class-wpvivid-uploads-cleaner.php:2675
+#: includes/upload-cleaner/class-wpvivid-uploads-cleaner.php:2767
+#: includes/upload-cleaner/class-wpvivid-uploads-cleaner.php:2823
 msgid "Scanned:"
 msgstr "Explorado:"
 
-#: includes/upload-cleaner/class-wpvivid-uploads-cleaner.php:2390
-#: includes/upload-cleaner/class-wpvivid-uploads-cleaner.php:2559
+#: includes/upload-cleaner/class-wpvivid-uploads-cleaner.php:2400
+#: includes/upload-cleaner/class-wpvivid-uploads-cleaner.php:2579
 msgid "Total Posts:"
 msgstr "Número total de entradas:"
-
-#: includes/upload-cleaner/class-wpvivid-uploads-cleaner.php:1101
-msgid "Please don't refresh the page while running a scan."
-msgstr "Por favor, no actualices la página mientras realizas una exploración. "
 
 #: includes/upload-cleaner/class-wpvivid-uploads-cleaner.php:1076
 msgid "Scan"
@@ -979,10 +1164,9 @@ msgstr "Explorar"
 msgid "WPvivid Image Cleaner"
 msgstr "WPvivid Image Cleaner"
 
-#: includes/upload-cleaner/class-wpvivid-uploads-cleaner.php:935
-#: includes/upload-cleaner/class-wpvivid-uploads-cleaner.php:948
-msgid "Image Cleaner"
-msgstr "Limpiador de imágenes"
+#: includes/upload-cleaner/class-wpvivid-uploads-cleaner.php:1101
+msgid "Please don't refresh the page while running a scan."
+msgstr "Por favor, no actualices la página mientras realizas una exploración. "
 
 #: includes/upload-cleaner/class-wpvivid-uploads-cleaner.php:55
 #: includes/upload-cleaner/class-wpvivid-uploads-cleaner.php:463
@@ -1006,14 +1190,6 @@ msgstr "Establece cuantos archivos de medios hay que procesar por solicitud. El 
 #: includes/upload-cleaner/class-wpvivid-upload-cleaner-setting.php:842
 msgid "Media Files Quantity Processed Per Request"
 msgstr "Número de archivos de medios procesados por solicitud "
-
-#: includes/upload-cleaner/class-wpvivid-upload-cleaner-setting.php:840
-msgid "Set how many posts to process per request. The value should be set depending on your server performance and the recommended value is 20."
-msgstr "Establece cuantas entradas hay que procesar por solicitud. El valor debe establecerse dependiendo del rendimiento del servidor. El valor recomendado es 20."
-
-#: includes/upload-cleaner/class-wpvivid-upload-cleaner-setting.php:835
-msgid "Posts Quantity Processed Per Request"
-msgstr "Número de entradas procesadas por solicitud"
 
 #: includes/upload-cleaner/class-wpvivid-upload-cleaner-setting.php:830
 msgid "With this option checked, when the image is deleted, the corresponding image url in the database that is not used anywhere on your website will also be deleted."
@@ -1043,144 +1219,122 @@ msgstr "Tipo de contenido"
 msgid "File Regex"
 msgstr "Expresión regular de archivo"
 
-#: admin/partials/wpvivid-backup-restore-page-display.php:2871
+#: admin/partials/wpvivid-backup-restore-page-display.php:2909
 msgid "Tip:"
 msgstr "Consejo:"
 
-#: includes/class-wpvivid.php:7319
+#: includes/upload-cleaner/class-wpvivid-upload-cleaner-setting.php:840
+msgid "Set how many posts to process per request. The value should be set depending on your server performance and the recommended value is 20."
+msgstr "Establece cuantas entradas hay que procesar por solicitud. El valor debe establecerse dependiendo del rendimiento del servidor. El valor recomendado es 20."
+
+#: includes/upload-cleaner/class-wpvivid-upload-cleaner-setting.php:835
+msgid "Posts Quantity Processed Per Request"
+msgstr "Número de entradas procesadas por solicitud"
+
+#: includes/upload-cleaner/class-wpvivid-uploads-cleaner.php:935
+#: includes/upload-cleaner/class-wpvivid-uploads-cleaner.php:948
+msgid "Image Cleaner"
+msgstr "Limpiador de imágenes"
+
+#. Plugin Name of the plugin
+#: wpvivid-backuprestore.php admin/class-wpvivid-admin.php:639
+#: admin/partials/wpvivid-admin-display.php:47
+#: includes/class-wpvivid-export-import.php:114
+msgid "WPvivid Backup Plugin"
+msgstr "WPvivid Backup Plugin"
+
+#. Author URI of the plugin
+#: wpvivid-backuprestore.php
+msgid "https://wpvivid.com"
+msgstr "https://wpvivid.com"
+
+#: admin/class-wpvivid-admin.php:147 admin/class-wpvivid-admin.php:161
+#: admin/class-wpvivid-admin.php:1191
+msgid "Backup & Restore"
+msgstr "Copia de seguridad y restauración"
+
+#: admin/class-wpvivid-admin.php:170 admin/class-wpvivid-admin.php:521
+#: admin/class-wpvivid-admin.php:527 admin/class-wpvivid-admin.php:536
+#: admin/class-wpvivid-admin.php:542 admin/class-wpvivid-admin.php:1209
+msgid "Settings"
+msgstr "Ajustes"
+
+#: admin/class-wpvivid-admin.php:187
+#: includes/snapshot/class-wpvivid-snapshot.php:1637
+#: includes/staging/class-wpvivid-staging.php:75
+msgid "Current Version: "
+msgstr "Versión actual:"
+
+#: admin/class-wpvivid-admin.php:190
+#: includes/snapshot/class-wpvivid-snapshot.php:1640
+#: includes/staging/class-wpvivid-staging.php:78
+msgid "ChangeLog"
+msgstr "Registro de cambios"
+
+#: admin/class-wpvivid-admin.php:205
+#: includes/snapshot/class-wpvivid-snapshot.php:1647
+#: includes/staging/class-wpvivid-staging.php:85
+msgid "Troubleshooting"
+msgstr "Diagnosticar"
+
+#: admin/class-wpvivid-admin.php:228
+#: includes/staging/class-wpvivid-staging.php:97
+msgid "How-to"
+msgstr "Guía práctica"
+
+#: admin/class-wpvivid-admin.php:232
+msgid "WPvivid Backup Settings"
+msgstr "Ajustes de WPvivid Backup"
+
+#: admin/class-wpvivid-admin.php:233
+msgid "Create a Manual Backup"
+msgstr "Crear una copia de seguridad manual"
+
+#. Description of the plugin
+#: wpvivid-backuprestore.php
+msgid "Clone or copy WP sites then move or migrate them to new host (new domain), schedule backups, transfer backups to leading remote storage. All in one."
+msgstr "Clona o copia sitios WP y luego muévelos o mígralos a un nuevo servidor (nuevo dominio), programa copias de seguridad, transfiere copias de seguridad a un almacenamiento remoto líder. Todo en uno."
+
+#: includes/class-wpvivid.php:5291
+msgid "The selected junk files have been deleted."
+msgstr "Se han borrado los archivos basura seleccionados."
+
+#: includes/class-wpvivid.php:5217
+msgid "Choose at least one type of junk files for deleting."
+msgstr "Elige al menos un tipo de archivo basura para ser eliminado."
+
+#: includes/class-wpvivid.php:7462
 msgid "Please enter a valid email address."
 msgstr "Por favor, introduce una dirección de correo electrónico válida."
 
-#: includes/class-wpvivid.php:7314
+#: includes/class-wpvivid.php:7457
 msgid "User's email address is required."
 msgstr "Es necesaria una dirección de correo electrónico válida."
 
 #: admin/partials/wpvivid-schedule-page-display.php:161
-#: includes/class-wpvivid.php:7116
+#: includes/class-wpvivid.php:7259
 msgid "Save backups on localhost (web server)"
 msgstr "Guardar las copias de seguridad en el host local (servidor web) "
 
-#: includes/class-wpvivid.php:6825
+#: includes/class-wpvivid.php:6968
 msgid "Type:"
 msgstr "Tipo:"
 
-#: includes/class-wpvivid.php:6125
+#: includes/class-wpvivid.php:6258
 msgid "Invalid email address"
 msgstr "Dirección de correo electrónico no válida"
 
-#: includes/class-wpvivid.php:6097
+#: includes/class-wpvivid.php:6230
 msgid "The selected file is not the setting file for WPvivid. Please upload the right file."
 msgstr "El archivo seleccionado no es el archivo de configuración para WPvivid. Por favor, carga el archivo correcto. "
 
-#: includes/class-wpvivid.php:5960 includes/class-wpvivid.php:5964
+#: includes/class-wpvivid.php:6093 includes/class-wpvivid.php:6097
 msgid "The pdo_mysql extension is not detected. Please install the extension first or choose wpdb option for Database connection method."
 msgstr "No se detectó la extensión pdo_mysql. Instala primero la extensión o escoge la opción wpdb para el método de conexión de la base de datos. "
 
-#: includes/class-wpvivid.php:5951
+#: includes/class-wpvivid.php:6084
 msgid "An email address is required."
 msgstr "Es necesaria una dirección de correo electrónico válida."
-
-#: includes/class-wpvivid.php:5934 includes/class-wpvivid.php:5941
-msgid "The local storage path is required."
-msgstr "Es necesaria la ruta de almacenamiento local."
-
-#: includes/class-wpvivid.php:5375
-msgid "Choose one storage from the list to be the default storage."
-msgstr "Elige un almacenamiento de la lista para que sea el almacenamiento por defecto. "
-
-#: includes/class-wpvivid.php:5181
-msgid "The selected junk files have been deleted."
-msgstr "Se han borrado los archivos basura seleccionados."
-
-#: includes/class-wpvivid.php:5107
-msgid "Choose at least one type of junk files for deleting."
-msgstr "Elige al menos un tipo de archivo basura para ser eliminado."
-
-#: includes/class-wpvivid.php:4692
-msgid "Getting backup directory failed. Please try again later."
-msgstr "Se ha producido un error al obtener el directorio de la copia de seguridad. Por favor inténtalo de nuevo más tarde. "
-
-#: includes/class-wpvivid.php:4444 includes/class-wpvivid.php:4453
-#: includes/class-wpvivid.php:4476 includes/class-wpvivid.php:4487
-msgid "Last Backup: "
-msgstr "Última copia de seguridad: "
-
-#: includes/class-wpvivid.php:4431 includes/class-wpvivid.php:4441
-#: includes/class-wpvivid.php:4453 includes/class-wpvivid.php:4487
-msgid "The last backup message not found."
-msgstr "No se ha encontrado el mensaje de la última copia de seguridad."
-
-#: includes/class-wpvivid.php:4305
-msgid "The restore file not found. Please verify the file exists."
-msgstr "No se ha encontrado el archivo de restauración. Por favor, comprueba que exista el archivo."
-
-#: includes/class-wpvivid.php:4251
-msgid "restore failed error unknown"
-msgstr "error de restauración desconocido"
-
-#: includes/class-wpvivid.php:3345
-msgid "Failed to get the remote storage information. Please try again later."
-msgstr "Se ha producido un error al obtener la información del almacenamiento remoto. Por favor inténtalo de nuevo más tarde. "
-
-#: includes/class-wpvivid.php:3311
-msgid "Failed to delete the remote storage, can not retrieve the storage infomation. Please try again."
-msgstr "Se ha producido un error al eliminar el almacenamiento remoto, no se puede recuperar la información del almacenamiento. Por favor, inténtalo de nuevo."
-
-#: includes/class-wpvivid.php:3253
-#: includes/customclass/class-wpvivid-dropbox.php:883
-#: includes/customclass/class-wpvivid-google-drive.php:1305
-#: includes/customclass/class-wpvivid-one-drive.php:1622
-msgid "You have successfully added a remote storage."
-msgstr "Has añadido un almacenamiento remoto correctamente."
-
-#: includes/class-wpvivid.php:3137
-msgid "Unable to delete the locked backup. Please unlock it first and try again."
-msgstr "No se pudo eliminar la copia de seguridad bloqueada. Por favor, desbloquéala primero e inténtalo de nuevo. "
-
-#: includes/class-wpvivid.php:3127
-msgid "Retrieving the backup(s) information failed while deleting the selected backup(s). Please try again later."
-msgstr "Se produjo un error al recuperar la información de las copias de seguridad al eliminar las copias seleccionadas. Por favor inténtalo de nuevo más tarde. "
-
-#: includes/class-wpvivid.php:1922 includes/class-wpvivid.php:2048
-#: includes/new_backup/class-wpvivid-backup2.php:941
-#: includes/new_backup/class-wpvivid-backup2.php:1347
-msgid "Task timed out."
-msgstr "Se ha agotado el tiempo de espera de la tarea."
-
-#: includes/class-wpvivid.php:1741 includes/class-wpvivid.php:1763
-#: includes/class-wpvivid.php:1789 includes/class-wpvivid.php:1914
-#: includes/class-wpvivid.php:2040
-#: includes/new_backup/class-wpvivid-backup2.php:932
-#: includes/new_backup/class-wpvivid-backup2.php:1339
-msgid "Too many resumption attempts."
-msgstr "Demasiados intentos de reanudación."
-
-#: admin/partials/wpvivid-remote-storage-page-display.php:267
-#: admin/partials/wpvivid-schedule-page-display.php:295
-#: includes/class-wpvivid-interface-mainwp.php:143
-#: includes/class-wpvivid.php:643 includes/class-wpvivid.php:5986
-#: includes/new_backup/class-wpvivid-backup2.php:115
-msgid "There is no default remote storage configured. Please set it up first."
-msgstr "No hay un almacenamiento remoto configurado por defecto. Por favor, configúralo antes. "
-
-#: includes/class-wpvivid-interface-mainwp.php:126
-#: includes/class-wpvivid-interface-mainwp.php:133
-#: includes/class-wpvivid.php:623 includes/class-wpvivid.php:632
-#: includes/new_backup/class-wpvivid-backup2.php:96
-#: includes/new_backup/class-wpvivid-backup2.php:104
-msgid "Choose at least one storage location for backups."
-msgstr "Elige al menos una localización de almacenamiento para las copias de seguridad."
-
-#: includes/class-wpvivid-interface-mainwp.php:119
-#: includes/class-wpvivid.php:609 includes/class-wpvivid.php:617
-#: includes/new_backup/class-wpvivid-backup2.php:88
-msgid "A backup type is required."
-msgstr "Es necesario un tipo de copia de seguridad."
-
-#: includes/class-wpvivid-schedule.php:284
-#: includes/class-wpvivid-schedule.php:298
-msgid "Creating scheduled tasks failed. Please try again later."
-msgstr "Se ha producido un error al crear las tareas programadas. Por favor inténtalo de nuevo más tarde."
 
 #: admin/partials/wpvivid-schedule-page-display.php:67
 #: includes/class-wpvivid-schedule.php:91
@@ -1215,184 +1369,228 @@ msgstr "Diario"
 msgid "12 Hours"
 msgstr "12 horas"
 
-#: includes/class-wpvivid-export-import.php:1619
-msgid "With this option checked, Pages/posts already existing will be overwritten with the updated ones in an import."
-msgstr "Con esta opción marcada, las páginas/entradas ya existentes serán sobreescritas con las actualizadas en una importación."
+#: includes/class-wpvivid.php:3234
+msgid "Unable to delete the locked backup. Please unlock it first and try again."
+msgstr "No se pudo eliminar la copia de seguridad bloqueada. Por favor, desbloquéala primero e inténtalo de nuevo. "
 
-#: includes/class-wpvivid-export-import.php:1615
+#: includes/class-wpvivid.php:3224
+msgid "Retrieving the backup(s) information failed while deleting the selected backup(s). Please try again later."
+msgstr "Se produjo un error al recuperar la información de las copias de seguridad al eliminar las copias seleccionadas. Por favor inténtalo de nuevo más tarde. "
+
+#: includes/class-wpvivid.php:1821 includes/class-wpvivid.php:1843
+#: includes/class-wpvivid.php:1869 includes/class-wpvivid.php:1994
+#: includes/class-wpvivid.php:2120
+#: includes/new_backup/class-wpvivid-backup2.php:926
+#: includes/new_backup/class-wpvivid-backup2.php:1333
+msgid "Too many resumption attempts."
+msgstr "Demasiados intentos de reanudación."
+
+#: admin/partials/wpvivid-remote-storage-page-display.php:267
+#: admin/partials/wpvivid-schedule-page-display.php:295
+#: includes/class-wpvivid-interface-mainwp.php:142
+#: includes/class-wpvivid.php:677 includes/class-wpvivid.php:6119
+#: includes/new_backup/class-wpvivid-backup2.php:115
+msgid "There is no default remote storage configured. Please set it up first."
+msgstr "No hay un almacenamiento remoto configurado por defecto. Por favor, configúralo antes. "
+
+#: includes/class-wpvivid-interface-mainwp.php:125
+#: includes/class-wpvivid-interface-mainwp.php:132
+#: includes/class-wpvivid.php:657 includes/class-wpvivid.php:666
+#: includes/new_backup/class-wpvivid-backup2.php:96
+#: includes/new_backup/class-wpvivid-backup2.php:104
+msgid "Choose at least one storage location for backups."
+msgstr "Elige al menos una localización de almacenamiento para las copias de seguridad."
+
+#: includes/class-wpvivid-interface-mainwp.php:118
+#: includes/class-wpvivid.php:643 includes/class-wpvivid.php:651
+#: includes/new_backup/class-wpvivid-backup2.php:88
+msgid "A backup type is required."
+msgstr "Es necesario un tipo de copia de seguridad."
+
+#: includes/class-wpvivid-schedule.php:286
+#: includes/class-wpvivid-schedule.php:300
+msgid "Creating scheduled tasks failed. Please try again later."
+msgstr "Se ha producido un error al crear las tareas programadas. Por favor inténtalo de nuevo más tarde."
+
+#: includes/class-wpvivid.php:6061
+msgid "The local storage path is required."
+msgstr "Es necesaria la ruta de almacenamiento local."
+
+#: includes/class-wpvivid.php:5485
+msgid "Choose one storage from the list to be the default storage."
+msgstr "Elige un almacenamiento de la lista para que sea el almacenamiento por defecto. "
+
+#: includes/class-wpvivid.php:4798
+msgid "Getting backup directory failed. Please try again later."
+msgstr "Se ha producido un error al obtener el directorio de la copia de seguridad. Por favor inténtalo de nuevo más tarde. "
+
+#: includes/class-wpvivid.php:3442
+msgid "Failed to get the remote storage information. Please try again later."
+msgstr "Se ha producido un error al obtener la información del almacenamiento remoto. Por favor inténtalo de nuevo más tarde. "
+
+#: includes/class-wpvivid-export-import.php:2336
 msgid "Overwrite existing pages"
 msgstr "Sobrescribir las páginas existentes"
 
-#: includes/class-wpvivid-export-import.php:1611
+#: includes/class-wpvivid-export-import.php:2332
 msgid "Import Setting"
 msgstr "Ajustes de importación"
 
-#: includes/class-wpvivid-export-import.php:1609
+#: includes/class-wpvivid-export-import.php:2330
 msgid "- Select -"
 msgstr "- Seleccionar -"
 
-#: includes/class-wpvivid-export-import.php:1608
+#: includes/class-wpvivid-export-import.php:2329
 msgid "Select an existing author:"
 msgstr "Seleccionar un autor existente:"
 
-#: includes/class-wpvivid-export-import.php:1606
+#: includes/class-wpvivid-export-import.php:2327
 msgid "Assign author"
 msgstr "Asignar autor"
 
-#: includes/class-wpvivid-export-import.php:1603
+#: includes/class-wpvivid-export-import.php:2324
 msgid "The importing file info"
 msgstr "Información del archivo de importación"
 
-#: includes/class-wpvivid-export-import.php:1599
+#: includes/class-wpvivid-export-import.php:2320
 msgid "Scan Uploaded Exports"
 msgstr "Explorar las exportaciones subidas"
 
-#: includes/class-wpvivid-export-import.php:1595
+#: includes/class-wpvivid-export-import.php:2316
 msgid "Upload and Import"
 msgstr "Subir e importar"
 
-#: includes/class-wpvivid-export-import.php:1594
-msgid "Choose an export from your computer to import: "
-msgstr "Escoge una exportación de tu ordenador para importar: "
-
-#: includes/class-wpvivid-export-import.php:1589
-#: includes/class-wpvivid-export-import.php:1842
-#: includes/class-wpvivid-export-import.php:2140
+#: includes/class-wpvivid-export-import.php:2310
+#: includes/class-wpvivid-export-import.php:2563
+#: includes/class-wpvivid-export-import.php:2861
 msgid "Delete Exported Files In Folder"
 msgstr "Eliminar archivos exportados en la carpeta"
 
-#: includes/class-wpvivid-export-import.php:1579
+#: includes/class-wpvivid-export-import.php:2300
 msgid "To properly display the imported content, please make sure that the importing and exporting sites have the same environment, for example, same theme or pages built with the same page builder."
 msgstr "Para mostrar correctamente el contenido importado, asegúrate de que los sitios de importación y exportación tengan el mismo entorno, por ejemplo, el mismo tema o páginas construidas con el mismo creador de páginas."
 
-#: includes/class-wpvivid-export-import.php:1573
-msgid "Import posts or pages with images in bulk."
-msgstr "Importar entradas o páginas con imágenes en bloque. "
-
-#: includes/class-wpvivid-export-import.php:1547
+#: includes/class-wpvivid-export-import.php:2262
 msgid "File not found. Please retry again."
 msgstr "No se ha encontrado el archivo. Por favor, inténtalo de nuevo."
 
-#: includes/class-wpvivid-export-import.php:1539
+#: includes/class-wpvivid-export-import.php:2253
 msgid "File size not match. please retry again."
 msgstr "El tamaño del archivo non coincide. Por favor, inténtalo de nuevo."
 
-#: includes/class-wpvivid-export-import.php:1419
-msgid "Task time out."
-msgstr "Se ha agotado el tiempo de espera de la tarea."
-
-#: includes/class-wpvivid-export-import.php:1385
+#: includes/class-wpvivid-export-import.php:2014
 msgid "Export error:"
 msgstr "Error al exportar:"
 
-#: includes/class-wpvivid-export-import.php:1360
+#: includes/class-wpvivid-export-import.php:1984
 msgid "The export task is not responding."
 msgstr "La tarea de exportación no responde."
 
-#: includes/class-wpvivid-export-import.php:1348
-msgid "Ready to export. Progress: 0%, running time: 0second."
-msgstr "Preparado para exportar. Progreso: 0%, tiempo de ejecución: 0 segundos. "
-
-#: includes/class-wpvivid-export-import.php:1188
+#: includes/class-wpvivid-export-import.php:1776
+#: includes/class-wpvivid-export-import.php:1787
 msgid "Error occurred while parsing the request data. Please try to run export task again."
 msgstr "Ha ocurrido un error al analizar los datos de la solicitud. Por favor, intenta ejecutar la tarea de exportación de nuevo."
 
-#: includes/class-wpvivid-export-import.php:1150
-msgid "Empty post id"
+#: includes/class-wpvivid-export-import.php:1700
+msgid "Empty post id."
 msgstr "Id de publicación vacío"
 
-#: includes/class-wpvivid-export-import.php:817
+#: includes/class-wpvivid-export-import.php:980
 msgid "Export and Download"
 msgstr "Exportar y descargar"
 
-#: includes/class-wpvivid-export-import.php:808
+#: includes/class-wpvivid-export-import.php:960
 msgid "Sample:"
 msgstr "Ejemplo:"
 
-#: includes/class-wpvivid-export-import.php:804
+#: includes/class-wpvivid-export-import.php:952
 msgid "Only letters (except for wpvivid) and numbers are allowed."
 msgstr "Solo se permiten letras (excepto para wpvivid) y números."
 
-#: includes/class-wpvivid-export-import.php:800
-msgid "Comment the export: "
-msgstr "Comentario de exportación: "
-
-#: includes/class-wpvivid-export-import.php:795
+#: includes/class-wpvivid-export-import.php:928
 msgid "Comment the export (optional)"
 msgstr "Comentario de exportación (opcional)"
 
-#: includes/class-wpvivid-export-import.php:709
-#: includes/class-wpvivid-export-import.php:730
+#: includes/class-wpvivid-export-import.php:812
+#: includes/class-wpvivid-export-import.php:841
 msgid "&mdash; Select &mdash;"
 msgstr "&mdash; Seleccionar &mdash;"
 
-#: includes/class-wpvivid-export-import.php:686
+#: includes/class-wpvivid-export-import.php:782
 msgid "All Authors"
 msgstr "Todos los autores"
 
-#: includes/class-wpvivid-export-import.php:656
+#: includes/class-wpvivid-export-import.php:740
 msgid "All Categories"
 msgstr "Todas las categorías"
 
-#: includes/class-wpvivid-export-import.php:637
+#: includes/class-wpvivid-export-import.php:720
 msgid "Filter Posts/Pages"
 msgstr "Filtrar entradas/páginas"
 
-#: includes/class-wpvivid-export-import.php:629
+#: includes/class-wpvivid-export-import.php:709
 msgid "Choose what to export"
 msgstr "Elige qué exportar"
 
-#: includes/class-wpvivid-export-import.php:158
-#: includes/class-wpvivid-export-import.php:181
+#: includes/class-wpvivid-export-import.php:178
+#: includes/class-wpvivid-export-import.php:201
 msgid "Next Step"
 msgstr "Siguiente paso"
 
-#: includes/class-wpvivid-export-import.php:153
-msgid "More post types coming soon..."
-msgstr "Más tipos de contenido en breve..."
-
-#: includes/class-wpvivid-export-import.php:150
+#: includes/class-wpvivid-export-import.php:170
 msgid "Page"
 msgstr "Página"
 
-#: includes/class-wpvivid-export-import.php:147
+#: includes/class-wpvivid-export-import.php:167
 msgid "Post"
 msgstr "Entrada"
 
-#: includes/class-wpvivid-export-import.php:141
+#: includes/class-wpvivid-export-import.php:161
 msgid "Choose post type"
 msgstr "Elige el tipo de contenido"
 
-#: includes/class-wpvivid-export-import.php:125
+#: includes/class-wpvivid-export-import.php:145
 msgid "Try to select fewer items when you are facing a shortage of server resources (typically presented as a timeout error)."
 msgstr "Intenta seleccionar menos elementos cuando tengas pocos recursos en el servidor (normalmente se presenta como un error de tiempo de espera)."
 
-#: includes/class-wpvivid-export-import.php:125
-#: includes/class-wpvivid-export-import.php:1578
+#: includes/class-wpvivid-export-import.php:145
+#: includes/class-wpvivid-export-import.php:2299
 msgid "Note:"
 msgstr "Nota:"
 
-#: includes/class-wpvivid-export-import.php:124
+#: includes/class-wpvivid-export-import.php:144
 msgid "This will contain all of your posts, pages, comments, terms and images (original images, featured images and thumbnails)."
 msgstr "Esto contendrá todas tus entradas, páginas, comentarios, términos e imágenes (imágenes originales, imágenes destacadas y miniaturas)."
 
-#: includes/class-wpvivid-export-import.php:121
-#: includes/class-wpvivid-export-import.php:1575
+#: includes/class-wpvivid-export-import.php:141
+#: includes/class-wpvivid-export-import.php:2296
 msgid "Learn more"
 msgstr "Saber más"
 
-#: includes/class-wpvivid-export-import.php:119
+#: includes/class-wpvivid-export-import.php:139
 msgid "Export posts or pages with images in bulk."
 msgstr "Exportar entradas o páginas con imágenes en bloque."
 
-#: includes/class-wpvivid-export-import.php:65
-#: includes/class-wpvivid-export-import.php:78
+#: includes/class-wpvivid-export-import.php:85
+#: includes/class-wpvivid-export-import.php:98
 msgid "Export & Import"
 msgstr "Exportar e importar"
 
 #: includes/class-wpvivid-exporter.php:249
 msgid "Last Modified"
 msgstr "Última modificación"
+
+#: includes/class-wpvivid-export-import.php:2294
+msgid "Import posts or pages with images in bulk."
+msgstr "Importar entradas o páginas con imágenes en bloque. "
+
+#: includes/class-wpvivid-export-import.php:2340
+msgid "With this option checked, Pages/posts already existing will be overwritten with the updated ones in an import."
+msgstr "Con esta opción marcada, las páginas/entradas ya existentes serán sobreescritas con las actualizadas en una importación."
+
+#: includes/class-wpvivid-export-import.php:173
+msgid "More post types coming soon..."
+msgstr "Más tipos de contenido en breve..."
 
 #: includes/class-wpvivid-exporter.php:246
 msgid "Scheduled"
@@ -1423,121 +1621,39 @@ msgctxt "column name"
 msgid "Title"
 msgstr "Título"
 
-#: includes/class-wpvivid-migrate.php:1619
+#: includes/class-wpvivid-migrate.php:1770
 msgid "Note: The files you want to upload must be a backup created by WPvivid backup plugin. Make sure that uploading every part of a backup to the directory if the backup is split into many parts"
 msgstr "Nota: Los archivos que quieres cargar deben ser una copia de seguridad creada por el plugin de copia de seguridad de WPvivid. Asegúrate de cargar todas las partes de una copia de seguridad en el directorio si la copia está dividida en muchas partes"
 
-#: includes/class-wpvivid-migrate.php:1606
+#: includes/class-wpvivid-migrate.php:1757
 msgid "Upload"
 msgstr "Subir"
 
-#: includes/class-wpvivid-migrate.php:1546
-msgid "Transfer succeeded. Please scan the backup list on the destination site to display the backup, then restore the backup."
-msgstr "La transferencia se realizó correctamente. Explora la lista de copias de seguridad en el sitio de destino para mostrarla, luego restaura la copia de seguridad."
+#: includes/customclass/class-wpvivid-sftpclass.php:104
+#: includes/customclass/class-wpvivid-sftpclass.php:219
+msgid "Port"
+msgstr "Puerto"
 
-#: includes/class-wpvivid-migrate.php:1455
-#: includes/class-wpvivid-migrate.php:1479
-msgid "Choose what to migrate"
-msgstr "Elige qué migrar"
+#: includes/class-wpvivid-interface-mainwp.php:270
+#: includes/class-wpvivid-interface-mainwp.php:308
+#: includes/class-wpvivid-interface-mainwp.php:361
+#: includes/class-wpvivid-public-interface.php:174
+#: includes/class-wpvivid-public-interface.php:204
+#: includes/class-wpvivid-public-interface.php:233
+#: includes/class-wpvivid.php:802 includes/class-wpvivid.php:877
+#: includes/class-wpvivid.php:938 includes/class-wpvivid.php:6678
+#: includes/staging/class-wpvivid-staging-log-page.php:876
+msgid "Unable to open the log file."
+msgstr "No fue posible abrir el archivo de registro."
 
-#: includes/class-wpvivid-migrate.php:446
-#: includes/class-wpvivid-migrate.php:1434
-msgid "3. Once done, the backup appears in backups list. Then, restore the backup."
-msgstr "3. Una vez hecho, la copia de seguridad aparece en la lista de copias. A continuación, restaura la copia de seguridad."
+#: includes/class-wpvivid-interface-mainwp.php:181
+#: includes/class-wpvivid-migrate.php:908 includes/class-wpvivid.php:732
+msgid "Error occurred while parsing the request data. Please try to run backup again."
+msgstr "Ha ocurrido un error al analizar los datos de la solicitud. Por favor, intenta ejecutar la copia de seguridad de nuevo."
 
-#: includes/class-wpvivid-migrate.php:444
-#: includes/class-wpvivid-migrate.php:1432
-msgid "2.1 Upload the backup to the upload section of WPvivid backup plugin in destination site."
-msgstr "2.1 Sube la copia de seguridad en la sección de carga del plugin de copia de seguridad de WPvivid en el sitio de destino."
-
-#: includes/class-wpvivid-migrate.php:443
-#: includes/class-wpvivid-migrate.php:1431
-msgid "2. Upload the backup to destination site. There are two ways available to use:"
-msgstr "2. Sube la copia de seguridad en el sitio de destino. Hay dos formas de usarla: "
-
-#: includes/class-wpvivid-migrate.php:442
-#: includes/class-wpvivid-migrate.php:1430
-msgid "1. Download a backup in backups list to your computer."
-msgstr "1. Descarga una copia de seguridad de la lista de copias de seguridad a tu ordenador."
-
-#: includes/class-wpvivid-migrate.php:441
-#: includes/class-wpvivid-migrate.php:1429
-msgid "How to migrate Wordpress site manually to a new domain(site) with WPvivid backup plugin?"
-msgstr "¿Cómo migrar el sitio de WordPress manualmente a un nuevo dominio (sitio) con WPvivid backup plugin?"
-
-#: includes/class-wpvivid-migrate.php:1422
-msgid "2. Please migrate website with the manual way when using <strong>Local by Flywheel</strong> environment."
-msgstr "2. Por favor, migra el sitio web manualmente cuando uses el entorno <strong>Local by Flywheel</strong>. "
-
-#: includes/class-wpvivid-migrate.php:1421
-msgid "1. In order to successfully complete the migration, you'd better deactivate <a href=\"https://wpvivid.com/best-redirect-plugins.html\" target=\"_blank\" style=\"text-decoration: none;\">301 redirect plugin</a>, <a href=\"https://wpvivid.com/8-best-wordpress-firewall-plugins.html\" target=\"_blank\" style=\"text-decoration: none;\">firewall and security plugin</a>, and <a href=\"https://wpvivid.com/best-free-wordpress-caching-plugins.html\" target=\"_blank\" style=\"text-decoration: none;\">caching plugin</a> (if they exist) before transferring website."
-msgstr "1. Para completar correctamente la migración, es mejor que desactives los plugins de <a href=\"https://wpvivid.com/best-redirect-plugins.html\" target=\"_blank\" style=\"text-decoration: none; \">redirección 301</a>, el <a href=\"https://wpvivid.com/8-best-wordpress-firewall-plugins.html\" target=\"_blank\" style=\"text-decoration: none;\">cortafuego y plugin de seguridad</a> y <a href=\"https://wpvivid.com/best-free-wordpress-caching-plugins.html\" target=\"_blank\" style=\"text-decoration: none; \">de caché</a> (si los hay) antes de transferir el sitio web."
-
-#: includes/class-wpvivid-migrate.php:429
-#: includes/class-wpvivid-migrate.php:1420
-#: includes/upload-cleaner/class-wpvivid-uploads-cleaner.php:772
-#: includes/upload-cleaner/class-wpvivid-uploads-cleaner.php:810
-#: includes/upload-cleaner/class-wpvivid-uploads-cleaner.php:1100
-msgid "Note: "
-msgstr "Nota: "
-
-#: includes/class-wpvivid-migrate.php:416
-#: includes/class-wpvivid-migrate.php:1323
-msgid "Choose the content you want to transfer"
-msgstr "Elige el contenido que quieres transferir"
-
-#: includes/class-wpvivid-migrate.php:392
-#: includes/class-wpvivid-migrate.php:1313
-msgid "The feature can help you transfer a Wordpress site to a new domain(site). It would be a convenient way to migrate your WP site from dev environment to live server or from old server to the new."
-msgstr "Esta característica puede ayudarte a transferir un sitio de WordPress a un nuevo dominio (sitio). Sería una forma conveniente de migrar tu sitio WP desde un entorno de desarrollo al servidor en producción o desde un servidor antiguo al nuevo."
-
-#: admin/class-wpvivid-admin.php:282
-msgid "3. Go back to this page and paste the key in key box below. Lastly, click Save button."
-msgstr "3. Vuelve a esta página y pega la clave en la caja de claves de abajo. Por último, haz clic en el botón de guardar."
-
-#: admin/class-wpvivid-admin.php:281
-msgid "2. Generate a key by clicking Generate button and copy it."
-msgstr "2. Genera una clave haciendo clic en el botón generar y cópiala."
-
-#: admin/class-wpvivid-admin.php:280
-msgid "1. Visit Key tab page of WPvivid backup plugin of destination site."
-msgstr "1. Visita la página de la pestaña de la clave de WPvivid backup plugin del sitio de destino."
-
-#: includes/class-wpvivid-migrate.php:1040
-#: includes/class-wpvivid-migrate.php:1178
-msgid "How to get a site key?"
-msgstr "¿Cómo obtener una clave del sitio?"
-
-#: includes/class-wpvivid-migrate.php:1040
-#: includes/class-wpvivid-migrate.php:1178
-msgid "Please paste the key below."
-msgstr "Por favor, pega la clave a continuación."
-
-#: includes/class-wpvivid-export-import.php:1157
-#: includes/class-wpvivid-export-import.php:1198
-#: includes/class-wpvivid-interface-mainwp.php:157
-#: includes/class-wpvivid-migrate.php:773 includes/class-wpvivid.php:707
-#: includes/class-wpvivid.php:1050 includes/class-wpvivid.php:1355
-#: includes/new_backup/class-wpvivid-backup2.php:130
-#: includes/new_backup/class-wpvivid-backup2.php:1678
-msgid "A task is already running. Please wait until the running task is complete, and try again."
-msgstr "Ya se está ejecutando una tarea. Por favor, espera hasta que se complete la tarea en ejecución e inténtalo de nuevo. "
-
-#: includes/class-wpvivid-migrate.php:474
-msgid "Generate"
-msgstr "Generar"
-
-#: includes/class-wpvivid-migrate.php:472
-msgid "Tips: For security reason, please choose an appropriate expiration time for the key."
-msgstr "Consejos: Por motivos de seguridad, escoge un tiempo de caducidad adecuado para la clave."
-
-#: includes/class-wpvivid-migrate.php:465
-msgid "The key will expire in "
-msgstr "La clave caducará en "
-
-#: includes/class-wpvivid-migrate.php:463
-msgid "In order to allow another site to send a backup to this site, please generate a key below. Once the key is generated, this site is ready to receive a backup from another site. Then, please copy and paste the key in sending site and save it."
-msgstr "Para permitir que otro sitio envíe una copia de seguridad a este sitio, genera una clave a continuación. Una vez generada la clave, este sitio estará preparado para recibir una copia de otro sitio. A continuación, copia y pega la clave en el sitio de envío y guárdala."
+#: includes/customclass/class-wpvivid-sftpclass.php:148
+msgid "Click the button to connect to SFTP server and add it to the storage list below."
+msgstr "Haz clic en el botón para conectarte al servidor SFTP y añádelo a la lista de almacenamiento que aparece a continuación."
 
 #: includes/class-wpvivid-migrate.php:59
 msgid "Key"
@@ -1547,20 +1663,39 @@ msgstr "Clave"
 msgid "Auto-Migration"
 msgstr "Migración automática"
 
-#: includes/class-wpvivid-mail-report.php:1110 includes/class-wpvivid.php:6133
-msgid "Unable to send email. Please check the configuration of email server."
-msgstr "No se ha podido enviar el correo electrónico. Por favor, comprueba la configuración del servidor de correo electrónico. "
+#: includes/class-wpvivid-migrate.php:474
+msgid "Generate"
+msgstr "Generar"
+
+#: includes/class-wpvivid-migrate.php:1606
+#: includes/class-wpvivid-migrate.php:1630
+msgid "Choose what to migrate"
+msgstr "Elige qué migrar"
+
+#: includes/customclass/class-wpvivid-sftpclass.php:97
+#: includes/customclass/class-wpvivid-sftpclass.php:212
+msgid "Enter the user password."
+msgstr "Introduce la contraseña de usuario."
+
+#: includes/customclass/class-wpvivid-sftpclass.php:121
+#: includes/customclass/class-wpvivid-sftpclass.php:236
+msgid "Enter an absolute path and a custom subdirectory (optional) for holding the backups of current website. For example, /var/customfolder/"
+msgstr "Introduce una ruta absoluta y un subdirectorio personalizado (opcional) para mantener las copias de seguridad del sitio web actual. Por ejemplo, /var/customfolder/"
 
 #. translators: %s: directory path
-#: includes/staging/class-wpvivid-staging.php:2507
+#: includes/staging/class-wpvivid-staging.php:1462
 msgid "Unable to create directory %s. Is its parent directory writable by the server?"
 msgstr "No se ha podido crear el directorio %s. ¿El servidor tiene permisos de escritura para el directorio superior?"
 
+#: includes/class-wpvivid-mail-report.php:1110 includes/class-wpvivid.php:6266
+msgid "Unable to send email. Please check the configuration of email server."
+msgstr "No se ha podido enviar el correo electrónico. Por favor, comprueba la configuración del servidor de correo electrónico. "
+
 #: includes/class-wpvivid-function-realize.php:161
-#: includes/class-wpvivid-function-realize.php:173
-#: includes/class-wpvivid-function-realize.php:190
-#: includes/class-wpvivid.php:758 includes/class-wpvivid.php:824
-#: includes/class-wpvivid.php:885 includes/class-wpvivid.php:6526
+#: includes/class-wpvivid-function-realize.php:182
+#: includes/class-wpvivid-function-realize.php:199
+#: includes/class-wpvivid.php:792 includes/class-wpvivid.php:868
+#: includes/class-wpvivid.php:929 includes/class-wpvivid.php:6669
 #: includes/staging/class-wpvivid-staging-log-page.php:857
 #: includes/staging/class-wpvivid-staging-log-page.php:867
 #: includes/staging/class-wpvivid-staging-log-page.php:1068
@@ -1569,65 +1704,98 @@ msgid "The log not found."
 msgstr "No se ha encontrado el registro."
 
 #: includes/class-wpvivid-function-realize.php:156
-#: includes/class-wpvivid-function-realize.php:184
-#: includes/class-wpvivid.php:750 includes/class-wpvivid.php:876
+#: includes/class-wpvivid-function-realize.php:193
+#: includes/class-wpvivid.php:784 includes/class-wpvivid.php:920
 msgid "Retrieving the backup information failed while showing log. Please try again later."
 msgstr "Se ha producido un error al recuperar la información de la copia de seguridad mientras se mostraba el registro. Por favor, inténtalo de nuevo más tarde."
 
-#: includes/class-wpvivid-interface-mainwp.php:333
+#: includes/class-wpvivid-interface-mainwp.php:299
 #: includes/class-wpvivid-public-interface.php:195
-#: includes/class-wpvivid.php:785 includes/class-wpvivid.php:815
-#: includes/class-wpvivid.php:910 includes/class-wpvivid.php:6551
+#: includes/class-wpvivid.php:819 includes/class-wpvivid.php:849
+#: includes/class-wpvivid.php:954 includes/class-wpvivid.php:6694
 #: includes/staging/class-wpvivid-staging-log-page.php:892
 #: includes/staging/class-wpvivid-staging-log-page.php:1145
 msgid "Reading the log failed. Please try again."
 msgstr "Se ha producido un error en la lectura del registro. Por favor, inténtalo de nuevo."
 
-#: includes/class-wpvivid-interface-mainwp.php:271
-#: includes/class-wpvivid-interface-mainwp.php:342
-#: includes/class-wpvivid-interface-mainwp.php:395
-#: includes/class-wpvivid-public-interface.php:174
-#: includes/class-wpvivid-public-interface.php:204
-#: includes/class-wpvivid-public-interface.php:233
-#: includes/class-wpvivid.php:768 includes/class-wpvivid.php:833
-#: includes/class-wpvivid.php:894 includes/class-wpvivid.php:6535
-#: includes/staging/class-wpvivid-staging-log-page.php:876
-msgid "Unable to open the log file."
-msgstr "No fue posible abrir el archivo de registro."
+#: includes/class-wpvivid-migrate.php:472
+msgid "Tips: For security reason, please choose an appropriate expiration time for the key."
+msgstr "Consejos: Por motivos de seguridad, escoge un tiempo de caducidad adecuado para la clave."
 
-#: includes/class-wpvivid-interface-mainwp.php:182
-#: includes/class-wpvivid-migrate.php:824 includes/class-wpvivid.php:698
-msgid "Error occurred while parsing the request data. Please try to run backup again."
-msgstr "Ha ocurrido un error al analizar los datos de la solicitud. Por favor, intenta ejecutar la copia de seguridad de nuevo."
+#: includes/class-wpvivid-migrate.php:463
+msgid "In order to allow another site to send a backup to this site, please generate a key below. Once the key is generated, this site is ready to receive a backup from another site. Then, please copy and paste the key in sending site and save it."
+msgstr "Para permitir que otro sitio envíe una copia de seguridad a este sitio, genera una clave a continuación. Una vez generada la clave, este sitio estará preparado para recibir una copia de otro sitio. A continuación, copia y pega la clave en el sitio de envío y guárdala."
 
-#: includes/customclass/class-wpvivid-sftpclass.php:148
-msgid "Click the button to connect to SFTP server and add it to the storage list below."
-msgstr "Haz clic en el botón para conectarte al servidor SFTP y añádelo a la lista de almacenamiento que aparece a continuación."
+#: includes/class-wpvivid-migrate.php:446
+#: includes/class-wpvivid-migrate.php:1585
+msgid "3. Once done, the backup appears in backups list. Then, restore the backup."
+msgstr "3. Una vez hecho, la copia de seguridad aparece en la lista de copias. A continuación, restaura la copia de seguridad."
 
-#: includes/customclass/class-wpvivid-sftpclass.php:121
-#: includes/customclass/class-wpvivid-sftpclass.php:236
-msgid "Enter an absolute path and a custom subdirectory (optional) for holding the backups of current website. For example, /var/customfolder/"
-msgstr "Introduce una ruta absoluta y un subdirectorio personalizado (opcional) para mantener las copias de seguridad del sitio web actual. Por ejemplo, /var/customfolder/"
+#: includes/class-wpvivid-migrate.php:444
+#: includes/class-wpvivid-migrate.php:1583
+msgid "2.1 Upload the backup to the upload section of WPvivid backup plugin in destination site."
+msgstr "2.1 Sube la copia de seguridad en la sección de carga del plugin de copia de seguridad de WPvivid en el sitio de destino."
 
-#: includes/customclass/class-wpvivid-sftpclass.php:116
-#: includes/customclass/class-wpvivid-sftpclass.php:231
-msgid "Absolute path must exist(e.g. /var)"
-msgstr "Debe existir una ruta absoluta (por ejemplo, /var)"
+#: includes/class-wpvivid-migrate.php:443
+#: includes/class-wpvivid-migrate.php:1582
+msgid "2. Upload the backup to destination site. There are two ways available to use:"
+msgstr "2. Sube la copia de seguridad en el sitio de destino. Hay dos formas de usarla: "
 
-#: includes/customclass/class-wpvivid-sftpclass.php:109
-#: includes/customclass/class-wpvivid-sftpclass.php:224
-msgid "Enter the server port."
-msgstr "Introduce el puerto del servidor."
+#: includes/class-wpvivid-migrate.php:442
+#: includes/class-wpvivid-migrate.php:1581
+msgid "1. Download a backup in backups list to your computer."
+msgstr "1. Descarga una copia de seguridad de la lista de copias de seguridad a tu ordenador."
 
-#: includes/customclass/class-wpvivid-sftpclass.php:104
-#: includes/customclass/class-wpvivid-sftpclass.php:219
-msgid "Port"
-msgstr "Puerto"
+#: includes/class-wpvivid-migrate.php:441
+#: includes/class-wpvivid-migrate.php:1580
+msgid "How to migrate Wordpress site manually to a new domain(site) with WPvivid backup plugin?"
+msgstr "¿Cómo migrar el sitio de WordPress manualmente a un nuevo dominio (sitio) con WPvivid backup plugin?"
 
-#: includes/customclass/class-wpvivid-sftpclass.php:97
-#: includes/customclass/class-wpvivid-sftpclass.php:212
-msgid "Enter the user password."
-msgstr "Introduce la contraseña de usuario."
+#: includes/class-wpvivid-migrate.php:1573
+msgid "2. Please migrate website with the manual way when using <strong>Local by Flywheel</strong> environment."
+msgstr "2. Por favor, migra el sitio web manualmente cuando uses el entorno <strong>Local by Flywheel</strong>. "
+
+#: includes/class-wpvivid-migrate.php:416
+#: includes/class-wpvivid-migrate.php:1474
+msgid "Choose the content you want to transfer"
+msgstr "Elige el contenido que quieres transferir"
+
+#: includes/class-wpvivid-migrate.php:392
+#: includes/class-wpvivid-migrate.php:1464
+msgid "The feature can help you transfer a Wordpress site to a new domain(site). It would be a convenient way to migrate your WP site from dev environment to live server or from old server to the new."
+msgstr "Esta característica puede ayudarte a transferir un sitio de WordPress a un nuevo dominio (sitio). Sería una forma conveniente de migrar tu sitio WP desde un entorno de desarrollo al servidor en producción o desde un servidor antiguo al nuevo."
+
+#: admin/class-wpvivid-admin.php:285
+msgid "3. Go back to this page and paste the key in key box below. Lastly, click Save button."
+msgstr "3. Vuelve a esta página y pega la clave en la caja de claves de abajo. Por último, haz clic en el botón de guardar."
+
+#: admin/class-wpvivid-admin.php:284
+msgid "2. Generate a key by clicking Generate button and copy it."
+msgstr "2. Genera una clave haciendo clic en el botón generar y cópiala."
+
+#: admin/class-wpvivid-admin.php:283
+msgid "1. Visit Key tab page of WPvivid backup plugin of destination site."
+msgstr "1. Visita la página de la pestaña de la clave de WPvivid backup plugin del sitio de destino."
+
+#: includes/class-wpvivid-migrate.php:1191
+#: includes/class-wpvivid-migrate.php:1329
+msgid "How to get a site key?"
+msgstr "¿Cómo obtener una clave del sitio?"
+
+#: includes/class-wpvivid-migrate.php:1191
+#: includes/class-wpvivid-migrate.php:1329
+msgid "Please paste the key below."
+msgstr "Por favor, pega la clave a continuación."
+
+#: includes/class-wpvivid-export-import.php:1746
+#: includes/class-wpvivid-export-import.php:1796
+#: includes/class-wpvivid-interface-mainwp.php:156
+#: includes/class-wpvivid-migrate.php:855 includes/class-wpvivid.php:741
+#: includes/class-wpvivid.php:1089 includes/class-wpvivid.php:1435
+#: includes/new_backup/class-wpvivid-backup2.php:130
+#: includes/new_backup/class-wpvivid-backup2.php:1707
+msgid "A task is already running. Please wait until the running task is complete, and try again."
+msgstr "Ya se está ejecutando una tarea. Por favor, espera hasta que se complete la tarea en ejecución e inténtalo de nuevo. "
 
 #: includes/customclass/class-wpvivid-sftpclass.php:92
 #: includes/customclass/class-wpvivid-sftpclass.php:207
@@ -1713,18 +1881,23 @@ msgstr "Nombre del espacio de Amazon S3 (por ejemplo, prueba)"
 
 #: includes/customclass/class-wpvivid-amazons3-plus.php:99
 #: includes/customclass/class-wpvivid-amazons3-plus.php:237
-msgid "How to get an Amazon S3 secret key."
-msgstr "Como obtener una clave secreta de Amazon S3."
+msgid "Enter your Amazon S3 secret key."
+msgstr "Introduce tu clave secreta de Amazon S3."
 
 #: includes/customclass/class-wpvivid-amazons3-plus.php:99
 #: includes/customclass/class-wpvivid-amazons3-plus.php:237
-msgid "Enter your Amazon S3 secret key."
-msgstr "Introduce tu clave secreta de Amazon S3."
+msgid "How to get an Amazon S3 secret key."
+msgstr "Como obtener una clave secreta de Amazon S3."
 
 #: includes/customclass/class-wpvivid-amazons3-plus.php:94
 #: includes/customclass/class-wpvivid-amazons3-plus.php:232
 msgid "Amazon S3 secret key"
 msgstr "Clave secreta de Amazon S3"
+
+#: includes/customclass/class-wpvivid-amazons3-plus.php:82
+#: includes/customclass/class-wpvivid-amazons3-plus.php:220
+msgid "Amazon S3 access key"
+msgstr "Clave de acceso de Amazon S3"
 
 #: includes/customclass/class-wpvivid-amazons3-plus.php:87
 #: includes/customclass/class-wpvivid-amazons3-plus.php:225
@@ -1736,24 +1909,34 @@ msgstr "Como obtener una clave de acceso de Amazon S3."
 msgid "Enter your Amazon S3 access key."
 msgstr "Introduce tu clave de acceso de Amazon S3."
 
-#: includes/customclass/class-wpvivid-amazons3-plus.php:82
-#: includes/customclass/class-wpvivid-amazons3-plus.php:220
-msgid "Amazon S3 access key"
-msgstr "Clave de acceso de Amazon S3"
-
 #: includes/customclass/class-wpvivid-amazons3-plus.php:70
 #: includes/customclass/class-wpvivid-amazons3-plus.php:208
 msgid "Enter a unique alias: e.g. Amazon S3-001"
 msgstr "Introduce un alias único: p. ej. Amazon S3-001 "
 
+#: includes/customclass/class-wpvivid-amazons3-plus.php:44
+msgid "Amazon S3"
+msgstr "Amazon S3"
+
+#: includes/customclass/class-wpvivid-one-drive.php:200
+msgid "Microsoft OneDrive"
+msgstr "Microsoft OneDrive"
+
+#: includes/customclass/class-wpvivid-google-drive.php:217
+msgid "Google Drive"
+msgstr "Google Drive"
+
+#: includes/customclass/class-wpvivid-amazons3-plus.php:118
+#: includes/customclass/class-wpvivid-amazons3-plus.php:256
+#: includes/customclass/class-wpvivid-s3compat.php:478
+#: includes/customclass/class-wpvivid-s3compat.php:593
+msgid "Custom Path"
+msgstr "Ruta personalizada"
+
 #: includes/customclass/class-wpvivid-amazons3-plus.php:62
 #: includes/customclass/class-wpvivid-amazons3-plus.php:200
 msgid "Enter Your Amazon S3 Account"
 msgstr "Introduce a tu cuenta de Amazon S3"
-
-#: includes/customclass/class-wpvivid-amazons3-plus.php:44
-msgid "Amazon S3"
-msgstr "Amazon S3"
 
 #: includes/customclass/class-wpvivid-one-drive.php:406
 msgid "Authenticate with Microsoft OneDrive"
@@ -1769,81 +1952,511 @@ msgstr "Introduce un alias único: p. ej. OneDrive-001"
 msgid "Enter Your Microsoft OneDrive Information"
 msgstr "Introduce tu información de Microsoft OneDrive"
 
-#: includes/customclass/class-wpvivid-one-drive.php:200
-msgid "Microsoft OneDrive"
-msgstr "Microsoft OneDrive"
+#: includes/customclass/class-wpvivid-ftpclass.php:105
+#: includes/customclass/class-wpvivid-ftpclass.php:220
+msgid "Enter the FTP server password."
+msgstr "Introduce la contraseña del FTP."
+
+#: includes/customclass/class-wpvivid-ftpclass.php:100
+#: includes/customclass/class-wpvivid-ftpclass.php:215
+msgid "FTP password"
+msgstr "Contraseña del FTP"
 
 #: includes/customclass/class-wpvivid-one-drive.php:136
 #: includes/customclass/class-wpvivid-one-drive.php:187
 msgid "You have authenticated the Microsoft OneDrive account as your remote storage."
 msgstr "Has registrado la cuenta de Microsoft OneDrive como almacenamiento remoto."
 
-#: includes/customclass/class-wpvivid-google-drive.php:422
+#: includes/customclass/class-wpvivid-google-drive.php:481
 msgid "Authenticate with Google Drive"
 msgstr "Identifícate con Google Drive"
 
-#: includes/customclass/class-wpvivid-google-drive.php:243
-#: includes/customclass/class-wpvivid-google-drive.php:460
+#: includes/customclass/class-wpvivid-google-drive.php:244
+#: includes/customclass/class-wpvivid-google-drive.php:519
 msgid "Enter a unique alias: e.g. Google Drive-001"
 msgstr "Introduce un alias único: p. ej. Google Drive-001"
 
-#: includes/customclass/class-wpvivid-google-drive.php:236
-#: includes/customclass/class-wpvivid-google-drive.php:453
+#: includes/customclass/class-wpvivid-google-drive.php:237
+#: includes/customclass/class-wpvivid-google-drive.php:512
 msgid "Enter Your Google Drive Information"
 msgstr "Introduce tu información de Google Drive"
 
-#: includes/customclass/class-wpvivid-google-drive.php:216
-msgid "Google Drive"
-msgstr "Google Drive"
-
-#: includes/customclass/class-wpvivid-google-drive.php:148
-#: includes/customclass/class-wpvivid-google-drive.php:203
+#: includes/customclass/class-wpvivid-google-drive.php:149
+#: includes/customclass/class-wpvivid-google-drive.php:204
 msgid "You have authenticated the Google Drive account as your remote storage."
 msgstr "Has registrado la cuenta de Google Drive como almacenamiento remoto."
 
-#: includes/customclass/class-wpvivid-google-drive.php:113
+#: includes/customclass/class-wpvivid-google-drive.php:114
 msgid "Authentication failed, the format of the client_secrets.json file is incorrect. Please delete and re-install the plugin to recreate the file."
 msgstr "Error en la identificación. El formato del archivo client_secrets.json no es correcto. Elimínalo y reinstala el plugin para volver a crear el archivo."
-
-#: includes/customclass/class-wpvivid-google-drive.php:109
-msgid "Authentication failed, the client_secrets.json file is missing. Please make sure the client_secrets.json file is in wpvivid-backuprestore\\includes\\customclass directory."
-msgstr "Error en la identificación. Falta el archivo client_secrets.json. Asegúrate de que el archivo client_secrets.json está en el directorio wpvivid-backuprestore\\includes\\customclass."
 
 #: includes/customclass/class-wpvivid-s3compat.php:522
 msgid "Click the button to connect to DigitalOcean Spaces storage and add it to the storage list below."
 msgstr "Haz clic en el botón para conectarte al almacenamiento de DigitalOcean Spaces y añádelo a la lista de almacenamientos que aparece a continuación."
 
-#: includes/customclass/class-wpvivid-s3compat.php:495
-#: includes/customclass/class-wpvivid-s3compat.php:610
-msgid "Enter the DigitalOcean Endpoint for the storage"
-msgstr "Introduce la variable de DigitalOcean para el almacenamiento"
+#: includes/customclass/class-wpvivid-s3compat.php:466
+#: includes/customclass/class-wpvivid-s3compat.php:581
+msgid "Space Name(e.g. test)"
+msgstr "Nombre del espacio (p. ej. prueba)"
+
+#: includes/customclass/class-wpvivid-s3compat.php:413
+msgid "DigitalOcean Spaces"
+msgstr "DigitalOcean Spaces"
+
+#: includes/customclass/class-wpvivid-ftpclass.php:88
+#: includes/customclass/class-wpvivid-ftpclass.php:203
+msgid "FTP login"
+msgstr "Acceso FTP"
+
+#: includes/customclass/class-wpvivid-ftpclass.php:69
+#: includes/customclass/class-wpvivid-ftpclass.php:196
+msgid "Enter the FTP server."
+msgstr "Escribe el servidor FTP."
+
+#: includes/customclass/class-wpvivid-ftpclass.php:36
+msgid "FTP"
+msgstr "FTP"
+
+#: includes/customclass/class-wpvivid-ftpclass.php:45
+#: includes/customclass/class-wpvivid-ftpclass.php:172
+msgid "Enter Your FTP Account"
+msgstr "Escribe tu cuenta FTP"
+
+#: includes/customclass/class-wpvivid-dropbox.php:692
+msgid "Authenticate with Dropbox"
+msgstr "Identifícate con Dropbox"
+
+#: admin/partials/wpvivid-backup-restore-page-display.php:265
+#: includes/class-wpvivid-exporter.php:546
+#: includes/class-wpvivid-importer.php:318
+#: includes/snapshot/class-wpvivid-snapshots-list.php:279
+#: includes/staging/class-wpvivid-staging-log-page.php:248
+#: includes/staging/class-wpvivid-staging-sites-list.php:599
+#: includes/staging/class-wpvivid-staging-sites-list.php:970
+#: includes/upload-cleaner/class-wpvivid-upload-cleaner-setting.php:240
+#: includes/upload-cleaner/class-wpvivid-upload-cleaner-setting.php:572
+#: includes/upload-cleaner/class-wpvivid-uploads-cleaner.php:304
+#: includes/upload-cleaner/class-wpvivid-uploads-cleaner.php:714
+msgid "Last page"
+msgstr "Última página"
+
+#: includes/class-wpvivid-importer.php:1791
+msgid "Invalid file type"
+msgstr "Tipo de archivo no válido"
+
+#: admin/partials/wpvivid-backup-restore-page-display.php:230
+#: includes/class-wpvivid-exporter.php:511
+#: includes/class-wpvivid-importer.php:283
+#: includes/snapshot/class-wpvivid-snapshots-list.php:244
+#: includes/staging/class-wpvivid-staging-log-page.php:213
+#: includes/staging/class-wpvivid-staging-sites-list.php:564
+#: includes/staging/class-wpvivid-staging-sites-list.php:935
+#: includes/upload-cleaner/class-wpvivid-upload-cleaner-setting.php:205
+#: includes/upload-cleaner/class-wpvivid-upload-cleaner-setting.php:537
+#: includes/upload-cleaner/class-wpvivid-uploads-cleaner.php:269
+#: includes/upload-cleaner/class-wpvivid-uploads-cleaner.php:679
+msgid "Previous page"
+msgstr "Página anterior"
+
+#: admin/partials/wpvivid-backup-restore-page-display.php:219
+#: includes/class-wpvivid-exporter.php:500
+#: includes/class-wpvivid-importer.php:272
+#: includes/snapshot/class-wpvivid-snapshots-list.php:233
+#: includes/staging/class-wpvivid-staging-log-page.php:202
+#: includes/staging/class-wpvivid-staging-sites-list.php:553
+#: includes/staging/class-wpvivid-staging-sites-list.php:924
+#: includes/upload-cleaner/class-wpvivid-upload-cleaner-setting.php:194
+#: includes/upload-cleaner/class-wpvivid-upload-cleaner-setting.php:526
+#: includes/upload-cleaner/class-wpvivid-uploads-cleaner.php:258
+#: includes/upload-cleaner/class-wpvivid-uploads-cleaner.php:668
+msgid "First page"
+msgstr "Primera página"
+
+#: admin/partials/wpvivid-backup-restore-page-display.php:188
+#: includes/class-wpvivid-exporter.php:464
+#: includes/class-wpvivid-importer.php:236
+#: includes/snapshot/class-wpvivid-snapshots-list.php:202
+#: includes/staging/class-wpvivid-staging-log-page.php:171
+#: includes/staging/class-wpvivid-staging-sites-list.php:522
+#: includes/staging/class-wpvivid-staging-sites-list.php:893
+#: includes/upload-cleaner/class-wpvivid-upload-cleaner-setting.php:163
+#: includes/upload-cleaner/class-wpvivid-upload-cleaner-setting.php:495
+#: includes/upload-cleaner/class-wpvivid-uploads-cleaner.php:227
+#: includes/upload-cleaner/class-wpvivid-uploads-cleaner.php:637
+msgid "%s item"
+msgid_plural "%s items"
+msgstr[0] "%s elemento"
+msgstr[1] "%s elementos"
+
+#: includes/class-wpvivid-importer.php:133 includes/class-wpvivid.php:7074
+msgid "Type: "
+msgstr "Tipo: "
+
+#: includes/class-wpvivid-importer.php:52
+msgid "Post Types"
+msgstr "Tipos de contenido"
+
+#: includes/class-wpvivid-backup-uploader.php:833
+msgctxt "Uploader: Drop files here - or - Select Files"
+msgid "or"
+msgstr "o"
+
+#: includes/class-wpvivid-backup-uploader.php:832
+msgid "Drop files here"
+msgstr "Arrastra los archivos aquí"
+
+#: includes/class-wpvivid-importer.php:53
+msgid "Count"
+msgstr "Cantidad"
+
+#: includes/class-wpvivid-importer.php:54
+msgid "Media Files Size"
+msgstr "Tamaño de los archivos de medios"
+
+#: admin/class-wpvivid-admin.php:273
+msgid "Warning:"
+msgstr "Advertencia:"
 
 #: includes/customclass/class-wpvivid-s3compat.php:490
 #: includes/customclass/class-wpvivid-s3compat.php:605
 msgid "region.digitaloceanspaces.com"
 msgstr "region.digitaloceanspaces.com"
 
+#: admin/class-wpvivid-admin.php:1215
+msgid "Debug"
+msgstr "Depuración"
+
+#: admin/class-wpvivid-admin.php:1203
+msgid "Remote Storage"
+msgstr "Almacenamiento remoto"
+
+#: admin/class-wpvivid-admin.php:1197
+msgid "Schedule"
+msgstr "Programación"
+
+#: admin/class-wpvivid-admin.php:621
+#: admin/partials/wpvivid-backup-restore-page-display.php:1661
+#: admin/partials/wpvivid-backup-restore-page-display.php:1675
+#: admin/partials/wpvivid-backup-restore-page-display.php:1686
+msgid "Restore completed successfully."
+msgstr "Restauración completada correctamente."
+
+#: admin/class-wpvivid-admin.php:274
+msgid "Error:"
+msgstr "Error:"
+
+#: admin/class-wpvivid-admin.php:1493
+msgid "Method 2."
+msgstr "Método 2."
+
+#: admin/class-wpvivid-admin.php:1465
+msgid "I am using:"
+msgstr "Estoy usando:"
+
+#: admin/class-wpvivid-admin.php:1460
+msgid "Your email:"
+msgstr "Tu correo electrónico:"
+
+#: admin/class-wpvivid-admin.php:1459
+msgid "WPvivid support email:"
+msgstr "Correo electrónico de soporte de WPvivid:"
+
+#: admin/class-wpvivid-admin.php:1291 admin/class-wpvivid-admin.php:1378
+#: admin/partials/wpvivid-remote-storage-page-display.php:80
+#: admin/partials/wpvivid-remote-storage-page-display.php:437
+#: includes/customclass/class-wpvivid-amazons3-plus.php:297
+#: includes/customclass/class-wpvivid-dropbox.php:741
+#: includes/customclass/class-wpvivid-ftpclass.php:254
+#: includes/customclass/class-wpvivid-google-drive.php:555
+#: includes/customclass/class-wpvivid-one-drive.php:455
+#: includes/customclass/class-wpvivid-s3compat.php:618
+#: includes/customclass/class-wpvivid-sftpclass.php:244
+#: includes/upload-cleaner/class-wpvivid-upload-cleaner-setting.php:763
+msgid "Save Changes"
+msgstr "Guardar cambios"
+
+#: admin/class-wpvivid-admin.php:1249
+msgid "Premium"
+msgstr "Premium"
+
+#: admin/class-wpvivid-admin.php:1239
+msgid "MainWP"
+msgstr "MainWP"
+
+#: admin/class-wpvivid-admin.php:1423
+msgid "Logs"
+msgstr "Registros"
+
+#: admin/class-wpvivid-admin.php:1228
+#: admin/partials/wpvivid-backup-restore-page-display.php:433
+#: admin/partials/wpvivid-backup-restore-page-display.php:2334
+#: includes/class-wpvivid.php:6969 includes/class-wpvivid.php:7075
+msgid "Log"
+msgstr "Registro"
+
+#: admin/class-wpvivid-admin.php:1456
+msgid "Method 1."
+msgstr "Método 1."
+
+#: admin/class-wpvivid-admin.php:1617 includes/class-wpvivid-importer.php:55
+#: includes/staging/class-wpvivid-staging-log-page.php:331
+msgid "Action"
+msgstr "Acción"
+
+#: admin/class-wpvivid-admin.php:1616
+#: includes/staging/class-wpvivid-staging-log-page.php:330
+msgid "Log File Name"
+msgstr "Nombre del archivo de registro"
+
+#: admin/class-wpvivid-admin.php:1615
+#: includes/staging/class-wpvivid-staging-log-page.php:26
+#: includes/staging/class-wpvivid-staging-log-page.php:329
+msgid "Log Type"
+msgstr "Tipo de registro"
+
+#: admin/class-wpvivid-admin.php:1614 includes/class-wpvivid-exporter.php:111
+#: includes/staging/class-wpvivid-staging-log-page.php:25
+#: includes/staging/class-wpvivid-staging-log-page.php:328
+msgid "Date"
+msgstr "Fecha"
+
+#: admin/class-wpvivid-admin.php:1797
+msgid "Ultimate"
+msgstr "Ultimate"
+
+#: admin/class-wpvivid-admin.php:1795
+msgid "Freelancer"
+msgstr "Freelancer"
+
+#: admin/partials/wpvivid-schedule-page-display.php:7
+msgid "Schedule Settings"
+msgstr "Ajustes de programación"
+
+#: admin/partials/wpvivid-schedule-page-display.php:32
+msgid "Advanced Schedule"
+msgstr "Programación avanzada"
+
+#: admin/partials/wpvivid-settings-page-display.php:155
+msgid "Backup Folder"
+msgstr "Carpeta de la copia de seguridad"
+
+#: admin/partials/wpvivid-backup-restore-page-display.php:362
+#: admin/partials/wpvivid-schedule-page-display.php:89
+#: admin/partials/wpvivid-schedule-page-display.php:126
+#: includes/class-wpvivid-schedule.php:113
+msgid "Custom"
+msgstr "Personalizado"
+
+#: admin/partials/wpvivid-backup-restore-page-display.php:357
+#: admin/partials/wpvivid-schedule-page-display.php:120
+#: includes/class-wpvivid-migrate.php:1601
+#: includes/class-wpvivid-migrate.php:1625
+msgid "Only Database"
+msgstr "Solo la base de datos"
+
+#: admin/partials/wpvivid-backup-restore-page-display.php:2322
+#: admin/partials/wpvivid-settings-page-display.php:330
+#: includes/class-wpvivid-migrate.php:1678 includes/class-wpvivid.php:4678
+#: includes/new_backup/class-wpvivid-backup2.php:1033
+#: includes/new_backup/class-wpvivid-backup2.php:1127
+msgid "Total Size:"
+msgstr "Tamaño total:"
+
+#: admin/partials/wpvivid-settings-page-display.php:334
+msgid "Calculate Sizes"
+msgstr "Calcular tamaño"
+
+#: admin/partials/wpvivid-settings-page-display.php:266
+msgid "Test Email"
+msgstr "Correo electrónico de prueba"
+
+#: admin/partials/wpvivid-settings-page-display.php:186
+msgid "Remove"
+msgstr "Eliminar"
+
+#: admin/partials/wpvivid-settings-page-display.php:469
+#: includes/class-wpvivid-export-import.php:2342
+#: includes/class-wpvivid-importer.php:161
+msgid "Import"
+msgstr "Importar"
+
+#: admin/partials/wpvivid-settings-page-display.php:464
+msgid "Export"
+msgstr "Exportar"
+
+#: admin/partials/wpvivid-remote-storage-page-display.php:36
+#: admin/partials/wpvivid-remote-storage-page-display.php:429
+#: includes/snapshot/class-wpvivid-snapshots-list.php:42
+msgid "Actions"
+msgstr "Acciones"
+
+#: admin/partials/wpvivid-remote-storage-page-display.php:6
+#: admin/partials/wpvivid-remote-storage-page-display.php:410
+msgid "Storages"
+msgstr "Almacenamientos"
+
+#: admin/partials/wpvivid-settings-page-display.php:835
+msgid "General Settings"
+msgstr "Ajustes generales"
+
+#: admin/partials/wpvivid-settings-page-display.php:841
+msgid "Advanced Settings"
+msgstr "Ajustes avanzados"
+
+#: admin/partials/wpvivid-settings-page-display.php:768
+msgid "Chunk Size"
+msgstr "Tamaño de los trozos"
+
+#: admin/partials/wpvivid-backup-restore-page-display.php:255
+#: includes/class-wpvivid-exporter.php:536
+#: includes/class-wpvivid-importer.php:308
+#: includes/snapshot/class-wpvivid-snapshots-list.php:269
+#: includes/staging/class-wpvivid-staging-log-page.php:238
+#: includes/staging/class-wpvivid-staging-sites-list.php:589
+#: includes/staging/class-wpvivid-staging-sites-list.php:960
+#: includes/upload-cleaner/class-wpvivid-upload-cleaner-setting.php:230
+#: includes/upload-cleaner/class-wpvivid-upload-cleaner-setting.php:562
+#: includes/upload-cleaner/class-wpvivid-uploads-cleaner.php:294
+#: includes/upload-cleaner/class-wpvivid-uploads-cleaner.php:704
+msgid "Next page"
+msgstr "Siguiente página"
+
+#: admin/partials/wpvivid-backup-restore-page-display.php:237
+#: admin/partials/wpvivid-backup-restore-page-display.php:241
+#: includes/class-wpvivid-exporter.php:518
+#: includes/class-wpvivid-exporter.php:522
+#: includes/class-wpvivid-importer.php:290
+#: includes/class-wpvivid-importer.php:294
+#: includes/snapshot/class-wpvivid-snapshots-list.php:251
+#: includes/snapshot/class-wpvivid-snapshots-list.php:255
+#: includes/staging/class-wpvivid-staging-log-page.php:220
+#: includes/staging/class-wpvivid-staging-log-page.php:224
+#: includes/staging/class-wpvivid-staging-sites-list.php:571
+#: includes/staging/class-wpvivid-staging-sites-list.php:575
+#: includes/staging/class-wpvivid-staging-sites-list.php:942
+#: includes/staging/class-wpvivid-staging-sites-list.php:946
+#: includes/upload-cleaner/class-wpvivid-upload-cleaner-setting.php:212
+#: includes/upload-cleaner/class-wpvivid-upload-cleaner-setting.php:216
+#: includes/upload-cleaner/class-wpvivid-upload-cleaner-setting.php:544
+#: includes/upload-cleaner/class-wpvivid-upload-cleaner-setting.php:548
+#: includes/upload-cleaner/class-wpvivid-uploads-cleaner.php:276
+#: includes/upload-cleaner/class-wpvivid-uploads-cleaner.php:280
+#: includes/upload-cleaner/class-wpvivid-uploads-cleaner.php:686
+#: includes/upload-cleaner/class-wpvivid-uploads-cleaner.php:690
+msgid "Current Page"
+msgstr "Página actual"
+
+#: admin/partials/wpvivid-backup-restore-page-display.php:247
+#: includes/class-wpvivid-exporter.php:528
+#: includes/class-wpvivid-importer.php:300
+#: includes/snapshot/class-wpvivid-snapshots-list.php:261
+#: includes/staging/class-wpvivid-staging-log-page.php:230
+#: includes/staging/class-wpvivid-staging-sites-list.php:581
+#: includes/staging/class-wpvivid-staging-sites-list.php:952
+#: includes/upload-cleaner/class-wpvivid-upload-cleaner-setting.php:222
+#: includes/upload-cleaner/class-wpvivid-upload-cleaner-setting.php:554
+#: includes/upload-cleaner/class-wpvivid-uploads-cleaner.php:286
+#: includes/upload-cleaner/class-wpvivid-uploads-cleaner.php:696
+msgctxt "paging"
+msgid "%1$s of %2$s"
+msgstr "%1$s de %2$s"
+
+#: admin/partials/wpvivid-backup-restore-page-display.php:2333
+#: includes/class-wpvivid-migrate.php:405
+#: includes/class-wpvivid-migrate.php:1689
+msgid "Cancel"
+msgstr "Cancelar"
+
+#: admin/partials/wpvivid-backup-restore-page-display.php:2324
+#: includes/class-wpvivid-migrate.php:1680 includes/class-wpvivid.php:4680
+#: includes/new_backup/class-wpvivid-backup2.php:1035
+#: includes/new_backup/class-wpvivid-backup2.php:1129
+msgid "Speed:"
+msgstr "Velocidad:"
+
+#: admin/partials/wpvivid-backup-restore-page-display.php:2323
+#: includes/class-wpvivid-migrate.php:1679 includes/class-wpvivid.php:4679
+#: includes/new_backup/class-wpvivid-backup2.php:1034
+#: includes/new_backup/class-wpvivid-backup2.php:1128
+msgid "Uploaded:"
+msgstr "Subido:"
+
+#: admin/partials/wpvivid-backup-restore-page-display.php:2479
+msgid "Send Backup to Remote Storage:"
+msgstr "Enviar la copia de seguridad al almacenamiento remoto:"
+
+#: admin/partials/wpvivid-backup-restore-page-display.php:2447
+msgid "rename directory"
+msgstr "renombrar carpeta"
+
+#: admin/partials/wpvivid-backup-restore-page-display.php:495
+#: includes/class-wpvivid-migrate.php:1215
+#: includes/class-wpvivid-migrate.php:1353
+msgid "Delete"
+msgstr "Eliminar"
+
+#: admin/partials/wpvivid-backup-restore-page-display.php:492
+msgid "Storage"
+msgstr "Almacenamiento"
+
+#: admin/partials/wpvivid-backup-restore-page-display.php:491
+msgid "Backup"
+msgstr "Copia de seguridad"
+
+#: includes/class-wpvivid-backup-uploader.php:834
+msgid "Select Files"
+msgstr "Seleccionar archivos"
+
+#: admin/class-wpvivid-admin.php:235
+msgid "Migrate WordPress"
+msgstr "Migrar WordPress"
+
+#: admin/class-wpvivid-admin.php:1496
+#: admin/partials/wpvivid-backup-restore-page-display.php:45
+#: admin/partials/wpvivid-backup-restore-page-display.php:455
+#: admin/partials/wpvivid-backup-restore-page-display.php:493
+#: includes/class-wpvivid.php:2918 includes/class-wpvivid.php:6980
+#: includes/class-wpvivid.php:7116
+#: includes/staging/class-wpvivid-staging-log-page.php:29
+msgid "Download"
+msgstr "Descargar"
+
+#: includes/customclass/class-wpvivid-amazons3-plus.php:173
+#: includes/customclass/class-wpvivid-ftpclass.php:153
+#: includes/customclass/class-wpvivid-s3compat.php:517
+#: includes/customclass/class-wpvivid-sftpclass.php:143
+msgid "Test and Add"
+msgstr "Probar y añadir"
+
+#: includes/class-wpvivid-importer.php:51
+msgid "File Name"
+msgstr "Nombre del archivo"
+
+#: admin/partials/wpvivid-backup-restore-page-display.php:2523
+msgid "Backup Now"
+msgstr "Hacer una copia de seguridad ahora"
+
+#: admin/partials/wpvivid-backup-restore-page-display.php:444
+#: admin/partials/wpvivid-backup-restore-page-display.php:494
+#: admin/partials/wpvivid-backup-restore-page-display.php:1187
+#: includes/class-wpvivid.php:6988 includes/class-wpvivid.php:7124
+msgid "Restore"
+msgstr "Restaurar"
+
+#: includes/customclass/class-wpvivid-s3compat.php:495
+#: includes/customclass/class-wpvivid-s3compat.php:610
+msgid "Enter the DigitalOcean Endpoint for the storage"
+msgstr "Introduce la variable de DigitalOcean para el almacenamiento"
+
 #: includes/customclass/class-wpvivid-s3compat.php:483
 #: includes/customclass/class-wpvivid-s3compat.php:598
 msgid "Customize the directory where you want to store backups within the Space."
 msgstr "Personaliza el directorio donde quieres almacenar las copias de seguridad dentro del espacio."
 
-#: includes/customclass/class-wpvivid-amazons3-plus.php:118
-#: includes/customclass/class-wpvivid-amazons3-plus.php:256
-#: includes/customclass/class-wpvivid-s3compat.php:478
-#: includes/customclass/class-wpvivid-s3compat.php:593
-msgid "Custom Path"
-msgstr "Ruta personalizada"
-
 #: includes/customclass/class-wpvivid-s3compat.php:471
 #: includes/customclass/class-wpvivid-s3compat.php:586
 msgid "Enter an existed Space to create a custom backup storage directory."
 msgstr "Introduce un espacio existente para crear un directorio de almacenamiento de copias de seguridad personalizado."
-
-#: includes/customclass/class-wpvivid-s3compat.php:466
-#: includes/customclass/class-wpvivid-s3compat.php:581
-msgid "Space Name(e.g. test)"
-msgstr "Nombre del espacio (p. ej. prueba)"
 
 #: includes/customclass/class-wpvivid-s3compat.php:459
 #: includes/customclass/class-wpvivid-s3compat.php:574
@@ -1875,20 +2488,9 @@ msgstr "Introduce un alias único: por ejemplo, DOS-001"
 msgid "Enter Your DigitalOcean Spaces Account"
 msgstr "Introduce tu cuenta de DigitalOcean Spaces"
 
-#: includes/customclass/class-wpvivid-s3compat.php:413
-msgid "DigitalOcean Spaces"
-msgstr "DigitalOcean Spaces"
-
 #: includes/customclass/class-wpvivid-ftpclass.php:158
 msgid "Click the button to connect to FTP server and add it to the storage list below."
 msgstr "Haz clic en el botón para conectarte al servidor FTP y añadirlo a la lista de almacenamiento que aparece a continuación."
-
-#: includes/customclass/class-wpvivid-amazons3-plus.php:173
-#: includes/customclass/class-wpvivid-ftpclass.php:153
-#: includes/customclass/class-wpvivid-s3compat.php:517
-#: includes/customclass/class-wpvivid-sftpclass.php:143
-msgid "Test and Add"
-msgstr "Probar y añadir"
 
 #: includes/customclass/class-wpvivid-ftpclass.php:145
 #: includes/customclass/class-wpvivid-ftpclass.php:246
@@ -1910,34 +2512,14 @@ msgstr "Introduce una ruta absoluta y un subdirectorio personalizado (opcional) 
 msgid "Absolute path must exist(e.g. /home/username)"
 msgstr "La ruta absoluta debe existir (p. ej. /home/nombredeusuario)"
 
-#: includes/customclass/class-wpvivid-ftpclass.php:105
-#: includes/customclass/class-wpvivid-ftpclass.php:220
-msgid "Enter the FTP server password."
-msgstr "Introduce la contraseña del FTP."
-
-#: includes/customclass/class-wpvivid-ftpclass.php:100
-#: includes/customclass/class-wpvivid-ftpclass.php:215
-msgid "FTP password"
-msgstr "Contraseña del FTP"
-
 #: includes/customclass/class-wpvivid-ftpclass.php:93
 #: includes/customclass/class-wpvivid-ftpclass.php:208
 msgid "Enter your FTP server user name."
 msgstr "Introduce el nombre de usuario de tu servidor FTP."
 
-#: includes/customclass/class-wpvivid-ftpclass.php:88
-#: includes/customclass/class-wpvivid-ftpclass.php:203
-msgid "FTP login"
-msgstr "Acceso FTP"
-
 #: includes/customclass/class-wpvivid-ftpclass.php:81
 msgid "Pro feature: Change the FTP default port number"
 msgstr "Característica Pro: Cambiar el número de puerto por defecto del FTP"
-
-#: includes/customclass/class-wpvivid-ftpclass.php:69
-#: includes/customclass/class-wpvivid-ftpclass.php:196
-msgid "Enter the FTP server."
-msgstr "Escribe el servidor FTP."
 
 #: includes/customclass/class-wpvivid-ftpclass.php:64
 #: includes/customclass/class-wpvivid-ftpclass.php:191
@@ -1949,33 +2531,20 @@ msgstr "Servidor FTP (puerto 21 del servidor)"
 msgid "Enter an unique alias: e.g. FTP-001"
 msgstr "Introduce un alias único: p. ej. FTP-001"
 
-#: includes/customclass/class-wpvivid-ftpclass.php:45
-#: includes/customclass/class-wpvivid-ftpclass.php:172
-msgid "Enter Your FTP Account"
-msgstr "Escribe tu cuenta FTP"
-
-#: includes/customclass/class-wpvivid-ftpclass.php:36
-msgid "FTP"
-msgstr "FTP"
-
 #: includes/customclass/class-wpvivid-amazons3-plus.php:302
 #: includes/customclass/class-wpvivid-dropbox.php:746
 #: includes/customclass/class-wpvivid-ftpclass.php:259
-#: includes/customclass/class-wpvivid-google-drive.php:477
+#: includes/customclass/class-wpvivid-google-drive.php:560
 #: includes/customclass/class-wpvivid-one-drive.php:460
 #: includes/customclass/class-wpvivid-s3compat.php:623
 #: includes/customclass/class-wpvivid-sftpclass.php:249
 msgid "Click the button to save the changes."
 msgstr "Haz clic en el botón para guardar los cambios."
 
-#: includes/customclass/class-wpvivid-dropbox.php:692
-msgid "Authenticate with Dropbox"
-msgstr "Identifícate con Dropbox"
-
 #: includes/customclass/class-wpvivid-amazons3-plus.php:137
 #: includes/customclass/class-wpvivid-dropbox.php:559
 #: includes/customclass/class-wpvivid-ftpclass.php:131
-#: includes/customclass/class-wpvivid-google-drive.php:286
+#: includes/customclass/class-wpvivid-google-drive.php:311
 #: includes/customclass/class-wpvivid-one-drive.php:270
 #: includes/customclass/class-wpvivid-s3compat.php:509
 #: includes/customclass/class-wpvivid-sftpclass.php:135
@@ -1985,7 +2554,7 @@ msgstr "Una vez marcado, todas las copias de seguridad de este sitio enviadas a 
 #: includes/customclass/class-wpvivid-amazons3-plus.php:131
 #: includes/customclass/class-wpvivid-dropbox.php:553
 #: includes/customclass/class-wpvivid-ftpclass.php:125
-#: includes/customclass/class-wpvivid-google-drive.php:280
+#: includes/customclass/class-wpvivid-google-drive.php:305
 #: includes/customclass/class-wpvivid-one-drive.php:264
 #: includes/customclass/class-wpvivid-s3compat.php:503
 #: includes/customclass/class-wpvivid-sftpclass.php:129
@@ -1993,13 +2562,13 @@ msgid "Set as the default remote storage."
 msgstr "Establecer como almacenamiento remoto por defecto."
 
 #: includes/customclass/class-wpvivid-dropbox.php:545
-#: includes/customclass/class-wpvivid-google-drive.php:272
+#: includes/customclass/class-wpvivid-google-drive.php:273
 #: includes/customclass/class-wpvivid-one-drive.php:256
 msgid "Pro feature: Create a directory for storing the backups of the site"
 msgstr "Característica Pro: Crear un directorio para almacenar las copias de seguridad del sitio"
 
 #: includes/customclass/class-wpvivid-dropbox.php:533
-#: includes/customclass/class-wpvivid-google-drive.php:260
+#: includes/customclass/class-wpvivid-google-drive.php:261
 #: includes/customclass/class-wpvivid-one-drive.php:244
 msgid "All backups will be uploaded to this directory."
 msgstr "Todas las copias de seguridad se subirán a este directorio."
@@ -2010,8 +2579,8 @@ msgstr "Todas las copias de seguridad se subirán a este directorio."
 #: includes/customclass/class-wpvivid-dropbox.php:734
 #: includes/customclass/class-wpvivid-ftpclass.php:57
 #: includes/customclass/class-wpvivid-ftpclass.php:184
-#: includes/customclass/class-wpvivid-google-drive.php:248
-#: includes/customclass/class-wpvivid-google-drive.php:465
+#: includes/customclass/class-wpvivid-google-drive.php:249
+#: includes/customclass/class-wpvivid-google-drive.php:524
 #: includes/customclass/class-wpvivid-one-drive.php:232
 #: includes/customclass/class-wpvivid-one-drive.php:448
 #: includes/customclass/class-wpvivid-s3compat.php:435
@@ -2039,215 +2608,46 @@ msgstr "Dropbox"
 msgid "You have authenticated the Dropbox account as your remote storage."
 msgstr "Has identificado la cuenta de Dropbox como tu almacenamiento remoto."
 
-#: includes/class-wpvivid-backup.php:1164
-#: includes/class-wpvivid-backup.php:1181
+#: includes/class-wpvivid-backup.php:1171
+#: includes/class-wpvivid-backup.php:1188
 #: includes/class-wpvivid-function-realize.php:56
-#: includes/new_backup/class-wpvivid-backup-task_2.php:2791
-#: includes/new_backup/class-wpvivid-backup-task_2.php:2811
+#: includes/new_backup/class-wpvivid-backup-task_2.php:2829
+#: includes/new_backup/class-wpvivid-backup-task_2.php:2849
 msgid "The backup will be canceled after backing up the current chunk ends."
 msgstr "La copia de seguridad se cancelará cuando termine la copia de seguridad del trozo actual."
 
-#: includes/class-wpvivid-backup.php:1145
-#: includes/class-wpvivid-backup.php:1158
-#: includes/class-wpvivid-export-import.php:1352
-#: includes/new_backup/class-wpvivid-backup-task_2.php:2772
-#: includes/new_backup/class-wpvivid-backup-task_2.php:2785
-msgid "running time: "
-msgstr "tiempo de ejecución: "
-
-#: includes/class-wpvivid-backup.php:1145
-#: includes/class-wpvivid-backup.php:1158
-#: includes/class-wpvivid-export-import.php:1352
-#: includes/new_backup/class-wpvivid-backup-task_2.php:2772
-#: includes/new_backup/class-wpvivid-backup-task_2.php:2785
-msgid "Progress: "
-msgstr "Progreso: "
-
-#: includes/class-wpvivid-backup.php:1110
-#: includes/new_backup/class-wpvivid-backup-task_2.php:2736
+#: includes/class-wpvivid-backup.php:1117
+#: includes/new_backup/class-wpvivid-backup-task_2.php:2774
 msgid "Ready to backup. Progress: 0%, running time: 0second."
 msgstr "Preparado para hacer una copia de seguridad. Progreso: 0%, tiempo de ejecución: 0 segundos."
 
-#: includes/class-wpvivid-importer.php:1907
-#: includes/class-wpvivid-importer.php:1912
-#: includes/class-wpvivid-importer.php:2137
-#: includes/class-wpvivid-importer.php:2333
+#: includes/class-wpvivid-importer.php:1993
+#: includes/class-wpvivid-importer.php:1998
+#: includes/class-wpvivid-importer.php:2223
+#: includes/class-wpvivid-importer.php:2419
 msgid "This does not appear to be a WXR file, missing/invalid WXR version number"
 msgstr "Esto no parece ser un archivo WXR, número de versión de WXR perdido o no válido"
 
-#: includes/class-wpvivid-importer.php:1851
+#: includes/class-wpvivid-importer.php:1937
 msgid "Details are shown above. The importer will now try again with a different parser..."
 msgstr "Los detalles se muestran a continuación. El importador lo intentará de nuevo con un analizador diferente…"
 
-#: includes/class-wpvivid-importer.php:1850
-#: includes/class-wpvivid-importer.php:1895
-#: includes/class-wpvivid-importer.php:1903
+#: includes/class-wpvivid-importer.php:1936
+#: includes/class-wpvivid-importer.php:1981
+#: includes/class-wpvivid-importer.php:1989
 msgid "There was an error when reading this WXR file"
 msgstr "Ha habido un error al leer el archivo WXR"
 
-#: includes/class-wpvivid-importer.php:1710
-msgid "Invalid file type"
-msgstr "Tipo de archivo no válido"
-
-#: includes/class-wpvivid-importer.php:1697
+#: includes/class-wpvivid-importer.php:1778
 msgid "Fetching attachments is not enabled"
 msgstr "No está activada la obtención de archivos adjuntos"
 
-#: includes/class-wpvivid-importer.php:1649
-#: includes/class-wpvivid-importer.php:1750
+#: includes/class-wpvivid-importer.php:1730
+#: includes/class-wpvivid-importer.php:1831
 msgid "Sorry, this file type is not permitted for security reasons."
 msgstr "Lo sentimos, este tipo de archivo no está permitido por razones de seguridad."
 
-#: admin/partials/wpvivid-backup-restore-page-display.php:265
-#: includes/class-wpvivid-exporter.php:546
-#: includes/class-wpvivid-importer.php:316
-#: includes/snapshot/class-wpvivid-snapshots-list.php:261
-#: includes/staging/class-wpvivid-staging-log-page.php:248
-#: includes/staging/class-wpvivid-staging-sites-list.php:599
-#: includes/staging/class-wpvivid-staging-sites-list.php:970
-#: includes/upload-cleaner/class-wpvivid-upload-cleaner-setting.php:240
-#: includes/upload-cleaner/class-wpvivid-upload-cleaner-setting.php:572
-#: includes/upload-cleaner/class-wpvivid-uploads-cleaner.php:304
-#: includes/upload-cleaner/class-wpvivid-uploads-cleaner.php:714
-msgid "Last page"
-msgstr "Última página"
-
-#: admin/partials/wpvivid-backup-restore-page-display.php:255
-#: includes/class-wpvivid-exporter.php:536
-#: includes/class-wpvivid-importer.php:306
-#: includes/snapshot/class-wpvivid-snapshots-list.php:251
-#: includes/staging/class-wpvivid-staging-log-page.php:238
-#: includes/staging/class-wpvivid-staging-sites-list.php:589
-#: includes/staging/class-wpvivid-staging-sites-list.php:960
-#: includes/upload-cleaner/class-wpvivid-upload-cleaner-setting.php:230
-#: includes/upload-cleaner/class-wpvivid-upload-cleaner-setting.php:562
-#: includes/upload-cleaner/class-wpvivid-uploads-cleaner.php:294
-#: includes/upload-cleaner/class-wpvivid-uploads-cleaner.php:704
-msgid "Next page"
-msgstr "Siguiente página"
-
-#: admin/partials/wpvivid-backup-restore-page-display.php:247
-#: includes/class-wpvivid-exporter.php:528
-#: includes/class-wpvivid-importer.php:298
-#: includes/snapshot/class-wpvivid-snapshots-list.php:243
-#: includes/staging/class-wpvivid-staging-log-page.php:230
-#: includes/staging/class-wpvivid-staging-sites-list.php:581
-#: includes/staging/class-wpvivid-staging-sites-list.php:952
-#: includes/upload-cleaner/class-wpvivid-upload-cleaner-setting.php:222
-#: includes/upload-cleaner/class-wpvivid-upload-cleaner-setting.php:554
-#: includes/upload-cleaner/class-wpvivid-uploads-cleaner.php:286
-#: includes/upload-cleaner/class-wpvivid-uploads-cleaner.php:696
-msgctxt "paging"
-msgid "%1$s of %2$s"
-msgstr "%1$s de %2$s"
-
-#: admin/partials/wpvivid-backup-restore-page-display.php:237
-#: admin/partials/wpvivid-backup-restore-page-display.php:241
-#: includes/class-wpvivid-exporter.php:518
-#: includes/class-wpvivid-exporter.php:522
-#: includes/class-wpvivid-importer.php:288
-#: includes/class-wpvivid-importer.php:292
-#: includes/snapshot/class-wpvivid-snapshots-list.php:233
-#: includes/snapshot/class-wpvivid-snapshots-list.php:237
-#: includes/staging/class-wpvivid-staging-log-page.php:220
-#: includes/staging/class-wpvivid-staging-log-page.php:224
-#: includes/staging/class-wpvivid-staging-sites-list.php:571
-#: includes/staging/class-wpvivid-staging-sites-list.php:575
-#: includes/staging/class-wpvivid-staging-sites-list.php:942
-#: includes/staging/class-wpvivid-staging-sites-list.php:946
-#: includes/upload-cleaner/class-wpvivid-upload-cleaner-setting.php:212
-#: includes/upload-cleaner/class-wpvivid-upload-cleaner-setting.php:216
-#: includes/upload-cleaner/class-wpvivid-upload-cleaner-setting.php:544
-#: includes/upload-cleaner/class-wpvivid-upload-cleaner-setting.php:548
-#: includes/upload-cleaner/class-wpvivid-uploads-cleaner.php:276
-#: includes/upload-cleaner/class-wpvivid-uploads-cleaner.php:280
-#: includes/upload-cleaner/class-wpvivid-uploads-cleaner.php:686
-#: includes/upload-cleaner/class-wpvivid-uploads-cleaner.php:690
-msgid "Current Page"
-msgstr "Página actual"
-
-#: admin/partials/wpvivid-backup-restore-page-display.php:230
-#: includes/class-wpvivid-exporter.php:511
-#: includes/class-wpvivid-importer.php:281
-#: includes/snapshot/class-wpvivid-snapshots-list.php:226
-#: includes/staging/class-wpvivid-staging-log-page.php:213
-#: includes/staging/class-wpvivid-staging-sites-list.php:564
-#: includes/staging/class-wpvivid-staging-sites-list.php:935
-#: includes/upload-cleaner/class-wpvivid-upload-cleaner-setting.php:205
-#: includes/upload-cleaner/class-wpvivid-upload-cleaner-setting.php:537
-#: includes/upload-cleaner/class-wpvivid-uploads-cleaner.php:269
-#: includes/upload-cleaner/class-wpvivid-uploads-cleaner.php:679
-msgid "Previous page"
-msgstr "Página anterior"
-
-#: admin/partials/wpvivid-backup-restore-page-display.php:219
-#: includes/class-wpvivid-exporter.php:500
-#: includes/class-wpvivid-importer.php:270
-#: includes/snapshot/class-wpvivid-snapshots-list.php:215
-#: includes/staging/class-wpvivid-staging-log-page.php:202
-#: includes/staging/class-wpvivid-staging-sites-list.php:553
-#: includes/staging/class-wpvivid-staging-sites-list.php:924
-#: includes/upload-cleaner/class-wpvivid-upload-cleaner-setting.php:194
-#: includes/upload-cleaner/class-wpvivid-upload-cleaner-setting.php:526
-#: includes/upload-cleaner/class-wpvivid-uploads-cleaner.php:258
-#: includes/upload-cleaner/class-wpvivid-uploads-cleaner.php:668
-msgid "First page"
-msgstr "Primera página"
-
-#: admin/partials/wpvivid-backup-restore-page-display.php:188
-#: includes/class-wpvivid-exporter.php:464
-#: includes/class-wpvivid-importer.php:234
-#: includes/snapshot/class-wpvivid-snapshots-list.php:184
-#: includes/staging/class-wpvivid-staging-log-page.php:171
-#: includes/staging/class-wpvivid-staging-sites-list.php:522
-#: includes/staging/class-wpvivid-staging-sites-list.php:893
-#: includes/upload-cleaner/class-wpvivid-upload-cleaner-setting.php:163
-#: includes/upload-cleaner/class-wpvivid-upload-cleaner-setting.php:495
-#: includes/upload-cleaner/class-wpvivid-uploads-cleaner.php:227
-#: includes/upload-cleaner/class-wpvivid-uploads-cleaner.php:637
-msgid "%s item"
-msgid_plural "%s items"
-msgstr[0] "%s elemento"
-msgstr[1] "%s elementos"
-
-#: includes/class-wpvivid-importer.php:131 includes/class-wpvivid.php:6931
-msgid "Type: "
-msgstr "Tipo: "
-
-#: includes/class-wpvivid-importer.php:52
-msgid "Media Files Size"
-msgstr "Tamaño de los archivos de medios"
-
-#: includes/class-wpvivid-importer.php:51
-msgid "Count"
-msgstr "Cantidad"
-
-#: includes/class-wpvivid-importer.php:50
-msgid "Post Types"
-msgstr "Tipos de contenido"
-
-#: includes/class-wpvivid-importer.php:49
-msgid "File Name"
-msgstr "Nombre del archivo"
-
-#: includes/class-wpvivid-backup-uploader.php:761
-msgid "Select Files"
-msgstr "Seleccionar archivos"
-
-#: includes/class-wpvivid-backup-uploader.php:760
-msgctxt "Uploader: Drop files here - or - Select Files"
-msgid "or"
-msgstr "o"
-
-#: includes/class-wpvivid-backup-uploader.php:759
-msgid "Drop files here"
-msgstr "Arrastra los archivos aquí"
-
-#: includes/class-wpvivid-backup-uploader.php:701
-msgid "Scan uploaded backup or received backup"
-msgstr "Explorar la copia de seguridad subida o recibida"
-
-#: includes/class-wpvivid-backup-uploader.php:698
+#: includes/class-wpvivid-backup-uploader.php:771
 msgid "Tips: Click the button below to scan all uploaded or received backups in directory"
 msgstr "Consejos: Haz clic en el botón de abajo para explorar todas las copias de seguridad subidas o recibidas en el directorio"
 
@@ -2255,80 +2655,41 @@ msgstr "Consejos: Haz clic en el botón de abajo para explorar todas las copias 
 msgid "Warning: There is no default remote storage available for the scheduled backups, please set up it first."
 msgstr "Advertencia: No hay un almacenamiento remoto por defecto disponible para las copias de seguridad programadas, por favor, configúralo primero."
 
-#: admin/partials/wpvivid-backup-restore-page-display.php:2894
+#: admin/partials/wpvivid-backup-restore-page-display.php:2932
 msgid "Next Backup: "
 msgstr "Siguiente copia de seguridad: "
 
-#: admin/partials/wpvivid-backup-restore-page-display.php:2892
+#: admin/partials/wpvivid-backup-restore-page-display.php:2930
 msgid "Server Time: "
 msgstr "Hora del servidor: "
 
-#: admin/partials/wpvivid-backup-restore-page-display.php:2890
+#: admin/partials/wpvivid-backup-restore-page-display.php:2928
 msgid "Schedule Status: "
 msgstr "Estado de la programación: "
 
-#: admin/partials/wpvivid-backup-restore-page-display.php:2888
+#: admin/partials/wpvivid-backup-restore-page-display.php:2926
 msgid "Backup Schedule"
 msgstr "Programación de copias de seguridad"
 
-#: admin/partials/wpvivid-backup-restore-page-display.php:2871
+#: admin/partials/wpvivid-backup-restore-page-display.php:2909
 msgid "The settings are only for manual backup, which won't affect schedule settings."
 msgstr "Los ajustes son solo para las copia de seguridad manuales, que no afectará los ajustes de la programación."
 
-#: admin/partials/wpvivid-backup-restore-page-display.php:2490
+#: admin/partials/wpvivid-backup-restore-page-display.php:2528
 msgid "This backup can only be deleted manually"
 msgstr "Esta copia de seguridad solo puede eliminarse manualmente"
 
-#: admin/partials/wpvivid-backup-restore-page-display.php:2485
-msgid "Backup Now"
-msgstr "Hacer una copia de seguridad ahora"
-
-#: admin/partials/wpvivid-backup-restore-page-display.php:2441
-msgid "Send Backup to Remote Storage:"
-msgstr "Enviar la copia de seguridad al almacenamiento remoto:"
-
-#: admin/partials/wpvivid-backup-restore-page-display.php:2437
+#: admin/partials/wpvivid-backup-restore-page-display.php:2475
 msgid "Save Backups to Local"
 msgstr "Guardar copias de seguridad en local"
 
-#: admin/partials/wpvivid-backup-restore-page-display.php:2409
-msgid "rename directory"
-msgstr "renombrar carpeta"
-
-#: admin/partials/wpvivid-backup-restore-page-display.php:2407
+#: admin/partials/wpvivid-backup-restore-page-display.php:2445
 msgid "Local Storage Directory:"
 msgstr "Directorio de almacenamiento local:"
 
-#: admin/partials/wpvivid-backup-restore-page-display.php:2402
+#: admin/partials/wpvivid-backup-restore-page-display.php:2440
 msgid "Back Up Manually"
 msgstr "Hacer una copia de seguridad manualmente"
-
-#: admin/partials/wpvivid-backup-restore-page-display.php:2311
-#: includes/class-wpvivid-migrate.php:405
-#: includes/class-wpvivid-migrate.php:1538
-msgid "Cancel"
-msgstr "Cancelar"
-
-#: admin/partials/wpvivid-backup-restore-page-display.php:2305
-#: includes/class-wpvivid-migrate.php:1532 includes/class-wpvivid.php:4574
-#: includes/new_backup/class-wpvivid-backup2.php:1044
-#: includes/new_backup/class-wpvivid-backup2.php:1138
-msgid "Network Connection:"
-msgstr "Conexión de red:"
-
-#: admin/partials/wpvivid-backup-restore-page-display.php:2302
-#: includes/class-wpvivid-migrate.php:1529 includes/class-wpvivid.php:4571
-#: includes/new_backup/class-wpvivid-backup2.php:1041
-#: includes/new_backup/class-wpvivid-backup2.php:1135
-msgid "Speed:"
-msgstr "Velocidad:"
-
-#: admin/partials/wpvivid-backup-restore-page-display.php:2301
-#: includes/class-wpvivid-migrate.php:1528 includes/class-wpvivid.php:4570
-#: includes/new_backup/class-wpvivid-backup2.php:1040
-#: includes/new_backup/class-wpvivid-backup2.php:1134
-msgid "Uploaded:"
-msgstr "Subido:"
 
 #: admin/partials/wpvivid-backup-restore-page-display.php:1190
 msgid "The backup is stored on the remote storage, click on the button to download it to localhost."
@@ -2350,26 +2711,26 @@ msgstr "Por favor, no cierres la página ni cambies a otras páginas cuando se e
 msgid "Restore backup from:"
 msgstr "Restaurar copia de seguridad desde:"
 
-#: admin/class-wpvivid-admin.php:279
+#: admin/class-wpvivid-admin.php:282
 msgid "Step Three: Click 'Restore' button"
 msgstr "Paso 3: Haz clic en el botón «Restaurar»"
 
-#: admin/class-wpvivid-admin.php:278
+#: admin/class-wpvivid-admin.php:281
 msgid "Step Two: Choose an option to complete restore, if any"
 msgstr "Paso 2: Elige una opción para completar la restauración, si la hay"
 
-#: admin/class-wpvivid-admin.php:277
+#: admin/class-wpvivid-admin.php:280
 msgid "Step One: In the backup list, click the 'Restore' button on the backup you want to restore. This will bring up the restore tab"
 msgstr "Paso 1: En la lista de copias de seguridad, haz clic en el botón «Restaurar» en la copia de seguridad que deseas restaurar. Esto hará que aparezca la pestaña de restauración"
 
 #: admin/partials/wpvivid-backup-restore-page-display.php:1080
-#: admin/partials/wpvivid-backup-restore-page-display.php:2694
+#: admin/partials/wpvivid-backup-restore-page-display.php:2732
 msgid "This request might delete the backup being downloaded, are you sure you want to continue?"
 msgstr "Esta solicitud podría eliminar la copia de seguridad que se está descargando, ¿estás seguro de que quieres continuar?"
 
 #: admin/partials/wpvivid-backup-restore-page-display.php:1075
-#: includes/class-wpvivid-export-import.php:395
-#: includes/snapshot/class-wpvivid-snapshot.php:1048
+#: includes/class-wpvivid-export-import.php:416
+#: includes/snapshot/class-wpvivid-snapshot.php:1062
 msgid "Please select at least one item."
 msgstr "Por favor, selecciona al menos un elemento."
 
@@ -2384,27 +2745,6 @@ msgstr "Esta copia de seguridad está bloqueada, ¿estás seguro de querer elimi
 #: admin/partials/wpvivid-backup-restore-page-display.php:506
 msgid "Delete the selected backups"
 msgstr "Eliminar las copias de seguridad seleccionadas"
-
-#: admin/partials/wpvivid-backup-restore-page-display.php:495
-#: includes/class-wpvivid-migrate.php:1064
-#: includes/class-wpvivid-migrate.php:1202
-msgid "Delete"
-msgstr "Eliminar"
-
-#: admin/partials/wpvivid-backup-restore-page-display.php:492
-msgid "Storage"
-msgstr "Almacenamiento"
-
-#: admin/partials/wpvivid-backup-restore-page-display.php:491
-msgid "Backup"
-msgstr "Copia de seguridad"
-
-#: admin/partials/wpvivid-backup-restore-page-display.php:444
-#: admin/partials/wpvivid-backup-restore-page-display.php:494
-#: admin/partials/wpvivid-backup-restore-page-display.php:1187
-#: includes/class-wpvivid.php:6845 includes/class-wpvivid.php:6981
-msgid "Restore"
-msgstr "Restaurar"
 
 #: admin/partials/wpvivid-backup-restore-page-display.php:426
 msgid "Backups"
@@ -2430,52 +2770,29 @@ msgstr "->Si las copias de seguridad se guardan en un almacenamiento remoto, nue
 msgid "About backup download"
 msgstr "Acerca de la descarga de copias de seguridad"
 
-#: admin/partials/wpvivid-remote-storage-page-display.php:36
-#: admin/partials/wpvivid-remote-storage-page-display.php:421
-#: includes/snapshot/class-wpvivid-snapshots-list.php:42
-msgid "Actions"
-msgstr "Acciones"
-
 #: admin/partials/wpvivid-remote-storage-page-display.php:35
-#: admin/partials/wpvivid-remote-storage-page-display.php:420
+#: admin/partials/wpvivid-remote-storage-page-display.php:428
 msgid "Remote Storage Alias"
 msgstr "Alias de almacenamiento remoto"
 
 #: admin/partials/wpvivid-remote-storage-page-display.php:34
-#: admin/partials/wpvivid-remote-storage-page-display.php:419
+#: admin/partials/wpvivid-remote-storage-page-display.php:427
 msgid "Storage Provider"
 msgstr "Proveedor de almacenamiento"
 
 #: admin/partials/wpvivid-remote-storage-page-display.php:26
-#: admin/partials/wpvivid-remote-storage-page-display.php:411
+#: admin/partials/wpvivid-remote-storage-page-display.php:419
 msgid "Please choose one storage to save your backups (remote storage)"
 msgstr "Elige un almacenamiento para guardar tus copias de seguridad (almacenamiento remoto)"
 
 #: admin/partials/wpvivid-remote-storage-page-display.php:14
-#: admin/partials/wpvivid-remote-storage-page-display.php:404
+#: admin/partials/wpvivid-remote-storage-page-display.php:412
 msgid "Storage Edit"
 msgstr "Editar almacenamiento"
-
-#: admin/partials/wpvivid-remote-storage-page-display.php:6
-#: admin/partials/wpvivid-remote-storage-page-display.php:402
-msgid "Storages"
-msgstr "Almacenamientos"
-
-#: admin/partials/wpvivid-settings-page-display.php:841
-msgid "Advanced Settings"
-msgstr "Ajustes avanzados"
-
-#: admin/partials/wpvivid-settings-page-display.php:835
-msgid "General Settings"
-msgstr "Ajustes generales"
 
 #: admin/partials/wpvivid-settings-page-display.php:771
 msgid "e.g. if you choose a chunk size of 2MB, a 8MB file will use 4 chunks. Decreasing this value will break the ISP's transmission limit, for example:512KB"
 msgstr "p. ej. si eliges un tamaño de trozo de 2 MB, un archivo de 8 MB utilizará 4 trozos. Si se reduce este valor, se romperá el límite de transmisión del ISP, por ejemplo: 512 KB"
-
-#: admin/partials/wpvivid-settings-page-display.php:768
-msgid "Chunk Size"
-msgstr "Tamaño de los trozos"
 
 #: admin/partials/wpvivid-settings-page-display.php:811
 msgid "Adjust this value to apply for a temporary PHP memory limit for WPvivid backup plugin in restore process. We set this value to 256M by default. Increase the value if you encounter a memory exhausted error. Note: some web hosting providers may not support this."
@@ -2517,10 +2834,6 @@ msgstr "Al usar esta opción, se ignorarán archivos que superen un determinado 
 msgid "Exclude the files which are larger than"
 msgstr "Excluir los archivos que sean más grandes que"
 
-#: admin/partials/wpvivid-settings-page-display.php:741
-msgid "Some web hosting providers limit large zip files (e.g. 200MB), and therefore splitting your backup into many parts is an ideal way to avoid hitting the limitation if you are running a big website.  Please try to adjust the value if you are encountering backup errors. When you set a value of 0MB, backups will be split every 4GB."
-msgstr "Algunos proveedores de alojamiento web limitan los archivos zip grandes (por ejemplo, 200 MB), por lo que dividir tu copia de seguridad en muchas partes es una forma ideal de evitar llegar a la limitación si tienes un sitio web grande.  Por favor, intenta ajustar el valor si te encuentras con errores en la copia de seguridad. Si estableces un valor de 0MB, las copias de seguridad se dividirán cada 4GB."
-
 #: admin/partials/wpvivid-settings-page-display.php:738
 msgid "Compress Files Every"
 msgstr "Comprimir archivos cada"
@@ -2541,35 +2854,9 @@ msgstr "Método de acceso a la base de datos."
 msgid "Importing the json file can help you set WPvivid's configuration on another wordpress site quickly."
 msgstr "Importar el archivo JSON puede ayudarte a establecer la configuración de WPvivid en otro sitio WordPress rápidamente."
 
-#: admin/partials/wpvivid-settings-page-display.php:469
-#: includes/class-wpvivid-export-import.php:1621
-#: includes/class-wpvivid-importer.php:159
-msgid "Import"
-msgstr "Importar"
-
 #: admin/partials/wpvivid-settings-page-display.php:465
 msgid "Click 'Export' button to save WPvivid settings on your local computer."
 msgstr "Haz clic en el botón «Exportar» para guardar los ajustes de WPvivid en tu ordenador local."
-
-#: admin/partials/wpvivid-settings-page-display.php:464
-msgid "Export"
-msgstr "Exportar"
-
-#: admin/partials/wpvivid-settings-page-display.php:358
-msgid "Empty"
-msgstr "Vaciar"
-
-#: admin/partials/wpvivid-settings-page-display.php:334
-msgid "Calculate Sizes"
-msgstr "Calcular tamaño"
-
-#: admin/partials/wpvivid-backup-restore-page-display.php:2300
-#: admin/partials/wpvivid-settings-page-display.php:330
-#: includes/class-wpvivid-migrate.php:1527 includes/class-wpvivid.php:4569
-#: includes/new_backup/class-wpvivid-backup2.php:1039
-#: includes/new_backup/class-wpvivid-backup2.php:1133
-msgid "Total Size:"
-msgstr "Tamaño total:"
 
 #: admin/partials/wpvivid-settings-page-display.php:326
 msgid "Web-server disk space in use by WPvivid"
@@ -2587,10 +2874,6 @@ msgstr "Enviar un aviso por correo electrónico solo cuando falle una copia de s
 msgid "Always send an email notification when a backup is complete"
 msgstr "Enviar siempre un aviso por correo electrónico cuando se complete una copia de seguridad"
 
-#: admin/partials/wpvivid-settings-page-display.php:266
-msgid "Test Email"
-msgstr "Correo electrónico de prueba"
-
 #: admin/partials/wpvivid-settings-page-display.php:252
 msgid "Enable email report"
 msgstr "Activar los informes por correo electrónico"
@@ -2598,10 +2881,6 @@ msgstr "Activar los informes por correo electrónico"
 #: admin/partials/wpvivid-settings-page-display.php:187
 msgid "The action is irreversible! It will remove all backups are out-of-date (including local web server and remote storage) if they exist."
 msgstr "¡La acción es irreversible! Se eliminarán todas las copias de seguridad obsoletas (incluyendo el servidor web local y el almacenamiento remoto) si existen."
-
-#: admin/partials/wpvivid-settings-page-display.php:186
-msgid "Remove"
-msgstr "Eliminar"
 
 #: admin/partials/wpvivid-settings-page-display.php:174
 msgid "Remote Storage Directory:"
@@ -2627,17 +2906,9 @@ msgstr "Directorio de almacenamiento local:"
 msgid "Name your folder, this folder must be writable for creating backup files."
 msgstr "Nombra tu carpeta, esta carpeta debe tener permisos de escritura para crear archivos de copia de seguridad."
 
-#: admin/partials/wpvivid-settings-page-display.php:155
-msgid "Backup Folder"
-msgstr "Carpeta de la copia de seguridad"
-
 #: admin/partials/wpvivid-settings-page-display.php:138
 msgid "Keep storing the backups in localhost after uploading to remote storage"
 msgstr "Mantener almacenadas las copias de seguridad en localhost después de subirlas al almacenamiento remoto"
-
-#: admin/partials/wpvivid-settings-page-display.php:132
-msgid "Merge all the backup files into single package when a backup completes. This will save great disk spaces, though takes longer time. We recommended you check the option especially on sites with insufficient server resources."
-msgstr "Combinar todos los archivos de copia de seguridad en un solo paquete cuando se completa una copia de seguridad. Esto ahorrará mucho espacio en el disco, aunque lleva más tiempo. Le recomendamos que active esta opción especialmente en sitios con recursos insuficientes del servidor."
 
 #: admin/partials/wpvivid-settings-page-display.php:126
 msgid "Show WPvivid backup plugin on top admin bar"
@@ -2655,31 +2926,17 @@ msgstr "Característica Pro: Conservar más copias de seguridad"
 msgid "backups retained"
 msgstr "copias de seguridad conservadas"
 
-#: admin/partials/wpvivid-backup-restore-page-display.php:362
-#: admin/partials/wpvivid-schedule-page-display.php:89
-#: admin/partials/wpvivid-schedule-page-display.php:126
-#: includes/class-wpvivid-schedule.php:113
-msgid "Custom"
-msgstr "Personalizado"
-
-#: admin/partials/wpvivid-backup-restore-page-display.php:357
-#: admin/partials/wpvivid-schedule-page-display.php:120
-#: includes/class-wpvivid-migrate.php:1450
-#: includes/class-wpvivid-migrate.php:1474
-msgid "Only Database"
-msgstr "Solo la base de datos"
-
 #: admin/partials/wpvivid-backup-restore-page-display.php:353
 #: admin/partials/wpvivid-schedule-page-display.php:115
-#: includes/class-wpvivid-migrate.php:1446
-#: includes/class-wpvivid-migrate.php:1470
+#: includes/class-wpvivid-migrate.php:1597
+#: includes/class-wpvivid-migrate.php:1621
 msgid "WordPress Files (Exclude Database)"
 msgstr "Archivos de WordPress (excluir la base de datos)"
 
 #: admin/partials/wpvivid-backup-restore-page-display.php:349
 #: admin/partials/wpvivid-schedule-page-display.php:110
-#: includes/class-wpvivid-migrate.php:1442
-#: includes/class-wpvivid-migrate.php:1466
+#: includes/class-wpvivid-migrate.php:1593
+#: includes/class-wpvivid-migrate.php:1617
 msgid "Database + Files (WordPress Files)"
 msgstr "Base de datos + archivos (archivos de WordPress)"
 
@@ -2695,18 +2952,14 @@ msgstr "+ Añadir otra programación"
 msgid "Highlighted icon illuminates that you have choosed a remote storage to store backups"
 msgstr "El icono resaltado indica que has elegido un almacenamiento remoto para guardar las copias de seguridad"
 
-#: admin/partials/wpvivid-schedule-page-display.php:32
-msgid "Advanced Schedule"
-msgstr "Programación avanzada"
-
 #: admin/partials/wpvivid-backup-restore-page-display.php:365
 #: admin/partials/wpvivid-schedule-page-display.php:24
 #: admin/partials/wpvivid-schedule-page-display.php:36
 #: admin/partials/wpvivid-schedule-page-display.php:93
 #: admin/partials/wpvivid-schedule-page-display.php:130
 #: admin/partials/wpvivid-schedule-page-display.php:213
-#: includes/class-wpvivid-migrate.php:1458
-#: includes/class-wpvivid-migrate.php:1482
+#: includes/class-wpvivid-migrate.php:1609
+#: includes/class-wpvivid-migrate.php:1633
 #: includes/class-wpvivid-schedule.php:117
 msgid "Pro feature: learn more"
 msgstr "Característica Pro: Saber más"
@@ -2719,297 +2972,231 @@ msgstr "Activar copias de seguridad incrementales"
 msgid "Enable backup schedule"
 msgstr "Activar la programación de las copias de seguridad"
 
-#: admin/partials/wpvivid-schedule-page-display.php:7
-msgid "Schedule Settings"
-msgstr "Ajustes de programación"
-
-#: includes/snapshot/class-wpvivid-snapshot.php:1560
-#: includes/snapshot/class-wpvivid-snapshot.php:1600
-msgid "Support"
-msgstr "Soporte"
-
-#: admin/class-wpvivid-admin.php:1678
-msgid "Ultimate"
-msgstr "Ultimate"
-
-#: admin/class-wpvivid-admin.php:1676
-msgid "Freelancer"
-msgstr "Freelancer"
-
-#: admin/class-wpvivid-admin.php:1650
+#: admin/class-wpvivid-admin.php:1769
 msgid "5. Set up remote storage for child sites in bulk (for WPvivid Backup Pro only)"
 msgstr "5. Configura el almacenamiento remoto de los sitios hijos por lotes (solo para WPvivid Backup Pro)"
 
-#: admin/class-wpvivid-admin.php:1645
+#: admin/class-wpvivid-admin.php:1764
 msgid "4. Install, claim and update WPvivid Backup Pro for child sites in bulk"
 msgstr "4. Instala, reclama y actualiza WPvivid Backup Pro para sitios hijos por lotes"
 
-#: admin/class-wpvivid-admin.php:1640
+#: admin/class-wpvivid-admin.php:1759
 msgid "3. Set WPvivid Backup Free and Pro settings for all child sites"
 msgstr "3. Establece la configuración de WPvivid Backup gratis y Pro para todos los sitios hijos"
 
-#: admin/class-wpvivid-admin.php:1636
+#: admin/class-wpvivid-admin.php:1755
 msgid "2. Set backup schedules for all child sites"
 msgstr "2. Establece horarios de copias de seguridad para todos los sitios hijos"
 
-#: admin/class-wpvivid-admin.php:1633
+#: admin/class-wpvivid-admin.php:1752
 msgid "1. Create and download backups for a specific child site"
 msgstr "1. Crea y descarga copias de seguridad para un sitio hijo específico"
 
-#: admin/class-wpvivid-admin.php:1630
+#: admin/class-wpvivid-admin.php:1749
 msgid "Download WPvivid Backup for MainWP"
 msgstr "Descargar WPvivid Backup para MainWP"
 
-#: admin/class-wpvivid-admin.php:1627
+#: admin/class-wpvivid-admin.php:1746
 msgid "If you are a MainWP user, you can set up and control WPvivid Backup Free and Pro for every child site directly from your MainWP dashboard, using our WPvivid Backup for MainWP extension."
 msgstr "Si eres un usuario de MainWP, puedes configurar y controlar WPvivid Backup gratis y Pro para cada sitio hijo directamente desde tu escritorio de MainWP, usando nuestra extensión WPvivid Backup para MainWP."
 
-#: admin/class-wpvivid-admin.php:1519
-#: includes/staging/class-wpvivid-staging-log-page.php:352
-msgid " Next page > "
-msgstr " Página siguiente > "
-
-#: admin/class-wpvivid-admin.php:1508
-#: includes/staging/class-wpvivid-staging-log-page.php:341
-msgid " < Pre page "
-msgstr " < Página anterior "
-
-#: admin/class-wpvivid-admin.php:1498 includes/class-wpvivid-importer.php:53
-#: includes/staging/class-wpvivid-staging-log-page.php:331
-msgid "Action"
-msgstr "Acción"
-
-#: admin/class-wpvivid-admin.php:1497
-#: includes/staging/class-wpvivid-staging-log-page.php:330
-msgid "Log File Name"
-msgstr "Nombre del archivo de registro"
-
-#: admin/class-wpvivid-admin.php:1496
-#: includes/staging/class-wpvivid-staging-log-page.php:26
-#: includes/staging/class-wpvivid-staging-log-page.php:329
-msgid "Log Type"
-msgstr "Tipo de registro"
-
-#: admin/class-wpvivid-admin.php:1495 includes/class-wpvivid-exporter.php:111
-#: includes/staging/class-wpvivid-staging-log-page.php:25
-#: includes/staging/class-wpvivid-staging-log-page.php:328
-msgid "Date"
-msgstr "Fecha"
-
-#: admin/class-wpvivid-admin.php:1382
+#: admin/class-wpvivid-admin.php:1501
 msgid "Website Info Value"
 msgstr "Valor de información del sitio web"
 
-#: admin/class-wpvivid-admin.php:1381
+#: admin/class-wpvivid-admin.php:1500
 msgid "Website Info Key"
 msgstr "Clave de información del sitio web"
 
-#: admin/class-wpvivid-admin.php:1377
-#: admin/partials/wpvivid-backup-restore-page-display.php:45
-#: admin/partials/wpvivid-backup-restore-page-display.php:455
-#: admin/partials/wpvivid-backup-restore-page-display.php:493
-#: includes/class-wpvivid.php:2821 includes/class-wpvivid.php:6837
-#: includes/class-wpvivid.php:6973
-#: includes/staging/class-wpvivid-staging-log-page.php:29
-msgid "Download"
-msgstr "Descargar"
-
-#: admin/class-wpvivid-admin.php:1374
+#: admin/class-wpvivid-admin.php:1493
 msgid "If you didn’t configure SMTP on your site, click the button below to download the relevant information (website info and error logs) to your PC when you are encountering some errors. Sending the files to us will help us diagnose what happened."
 msgstr "Si no has configurado SMTP en tu sitio, haz clic en el botón de abajo para descargar la información pertinente (información del sitio y registros de errores) en tu PC cuando te encuentres con algunos errores. El envío de los archivos nos ayudará a diagnosticar lo ocurrido."
 
-#: admin/class-wpvivid-admin.php:1374
-msgid "Method 2."
-msgstr "Método 2."
-
-#: admin/class-wpvivid-admin.php:1370
+#: admin/class-wpvivid-admin.php:1489
 msgid "Send Debug Information to Us"
 msgstr "Enviar información de depuración"
 
-#: admin/class-wpvivid-admin.php:1367
+#: admin/class-wpvivid-admin.php:1486
 msgid "Please describe your problem here."
 msgstr "Describe aquí tu problema."
 
-#: admin/class-wpvivid-admin.php:1358
+#: admin/class-wpvivid-admin.php:1477
 msgid "My web hosting provider is:"
 msgstr "Mi proveedor de alojamiento web es:"
 
-#: admin/class-wpvivid-admin.php:1346
-msgid "I am using:"
-msgstr "Estoy usando:"
-
-#: admin/class-wpvivid-admin.php:1341
-msgid "Your email:"
-msgstr "Tu correo electrónico:"
-
-#: admin/class-wpvivid-admin.php:1340
-msgid "WPvivid support email:"
-msgstr "Correo electrónico de soporte de WPvivid:"
-
-#: admin/class-wpvivid-admin.php:1337
+#: admin/class-wpvivid-admin.php:1456
 msgid "If you have configured SMTP on your site, enter your email address and click the button below to send us the relevant information (website info and errors logs) when you are encountering errors. This will help us figure out what happened. Once the issue is resolved, we will inform you by your email address."
 msgstr "Si has configurado SMTP en tu sitio, introduce tu dirección de correo electrónico y haz clic en el botón de abajo para enviarnos la información pertinente (información del sitio y registros de errores) cuando te encuentre con errores. Esto nos ayudará a averiguar qué ha ocurrido. Una vez resuelto el problema, te informaremos a través de tu dirección de correo electrónico."
 
-#: admin/class-wpvivid-admin.php:1337
-msgid "Method 1."
-msgstr "Método 1."
-
-#: admin/class-wpvivid-admin.php:1335
+#: admin/class-wpvivid-admin.php:1454
 msgid "There are two ways available to send us the debug information. The first one is recommended."
 msgstr "Hay dos formas disponibles para enviarnos la información de depuración. La primera es la recomendada."
 
-#: admin/class-wpvivid-admin.php:1172 admin/class-wpvivid-admin.php:1259
-#: admin/partials/wpvivid-remote-storage-page-display.php:80
-#: admin/partials/wpvivid-remote-storage-page-display.php:429
-#: includes/customclass/class-wpvivid-amazons3-plus.php:297
-#: includes/customclass/class-wpvivid-dropbox.php:741
-#: includes/customclass/class-wpvivid-ftpclass.php:254
-#: includes/customclass/class-wpvivid-google-drive.php:472
-#: includes/customclass/class-wpvivid-one-drive.php:455
-#: includes/customclass/class-wpvivid-s3compat.php:618
-#: includes/customclass/class-wpvivid-sftpclass.php:244
-#: includes/upload-cleaner/class-wpvivid-upload-cleaner-setting.php:763
-msgid "Save Changes"
-msgstr "Guardar cambios"
-
-#: admin/class-wpvivid-admin.php:1130
-msgid "Premium"
-msgstr "Premium"
-
-#: admin/class-wpvivid-admin.php:1120
-msgid "MainWP"
-msgstr "MainWP"
-
-#: admin/class-wpvivid-admin.php:1109
-#: admin/partials/wpvivid-backup-restore-page-display.php:433
-#: admin/partials/wpvivid-backup-restore-page-display.php:2312
-#: includes/class-wpvivid.php:6826 includes/class-wpvivid.php:6932
-msgid "Log"
-msgstr "Registro"
-
-#: admin/class-wpvivid-admin.php:1304
-msgid "Logs"
-msgstr "Registros"
-
-#: admin/class-wpvivid-admin.php:1096
-msgid "Debug"
-msgstr "Depuración"
-
-#: admin/class-wpvivid-admin.php:1084
-msgid "Remote Storage"
-msgstr "Almacenamiento remoto"
-
-#: admin/class-wpvivid-admin.php:1078
-msgid "Schedule"
-msgstr "Programación"
-
-#: admin/class-wpvivid-admin.php:889
+#: admin/class-wpvivid-admin.php:926
 msgid "Class PclZip is not detected. Please update or reinstall your WordPress."
 msgstr "No se detecta la clase PclZip. Por favor, actualiza o reinstala tu WordPress."
 
-#: admin/class-wpvivid-admin.php:752
+#: admin/class-wpvivid-admin.php:789
 msgid "As Amazon S3 and DigitalOcean Space have upgraded their connection methods, please delete the previous connections and re-add your Amazon S3/DigitalOcean Space accounts to make sure the connections work."
 msgstr "Dado que Amazon S3 y DigitalOcean Space han actualizado sus métodos de conexión, elimina las conexiones anteriores y vuelve a añadir tus cuentas de Amazon S3 o DigitalOcean Space para asegurarte de que las conexiones funcionan."
 
-#: admin/class-wpvivid-admin.php:608
-#: admin/partials/wpvivid-backup-restore-page-display.php:1642
-#: admin/partials/wpvivid-backup-restore-page-display.php:1655
-#: admin/partials/wpvivid-backup-restore-page-display.php:1666
-msgid "Restore completed successfully."
-msgstr "Restauración completada correctamente."
-
-#: admin/class-wpvivid-admin.php:602
+#: admin/class-wpvivid-admin.php:615
 msgid "Cheers! WPvivid Backup plugin has restored successfully your website. If you found WPvivid Backup plugin helpful, a 5-star rating would be highly appreciated, which motivates us to keep providing new features."
 msgstr "¡Salud! El plugin WPvivid Backup ha restaurado tu sitio correctamente. Si el plugin WPvivid Backup te ha resultado útil, una valoración de 5 estrellas será muy apreciada, lo que nos motiva a seguir proporcionando nuevas características."
 
-#: admin/class-wpvivid-admin.php:586
+#: admin/class-wpvivid-admin.php:599
 msgid "Migration is complete and htaccess file is replaced. In order to successfully complete the migration, you'd better reinstall 301 redirect plugin, firewall and security plugin, and caching plugin if they exist."
 msgstr "La migración se ha completado y el archivo htaccess ha sido reemplazado. Para completar la migración correctamente, es mejor reinstalar los plugins de redirección 301, de seguridad y de caché, si existen."
 
-#: admin/class-wpvivid-admin.php:276
+#: admin/class-wpvivid-admin.php:279
 msgid "Calculating the size of files, folder and database timed out. If you continue to receive this error, please go to the plugin settings, uncheck 'Calculate the size of files, folder and database before backing up', save changes, then try again."
 msgstr "El tiempo máximo para calcular el tamaño de los archivos, la carpeta y la base de datos se ha agotado. Si sigues recibiendo este error, ve a los ajustes del plugin, desactiva la opción «Calcular el tamaño de los archivos, la carpeta y la base de datos antes de realizar la copia de seguridad», guarda los cambios y vuelve a intentarlo."
 
-#: admin/class-wpvivid-admin.php:275
+#: admin/class-wpvivid-admin.php:276
 msgid "Warning: The alias already exists in storage list."
 msgstr "Advertencia: El alias ya existe en la lista de almacenamiento."
 
-#: admin/class-wpvivid-admin.php:274
+#: admin/class-wpvivid-admin.php:275
 #: includes/customclass/class-wpvivid-ftpclass.php:302
 #: includes/customclass/class-wpvivid-ftpclass.php:310
 msgid "Warning: An alias for remote storage is required."
 msgstr "Advertencia: Se requiere un alias para el almacenamiento remoto."
 
-#: admin/class-wpvivid-admin.php:273
-msgid "Error:"
-msgstr "Error:"
+#: includes/class-wpvivid.php:4553 includes/class-wpvivid.php:4562
+#: includes/class-wpvivid.php:4585 includes/class-wpvivid.php:4596
+msgid "Last Backup: "
+msgstr "Última copia de seguridad: "
 
-#: admin/class-wpvivid-admin.php:272
-msgid "Warning:"
-msgstr "Advertencia:"
+#: includes/class-wpvivid.php:2002 includes/class-wpvivid.php:2128
+#: includes/new_backup/class-wpvivid-backup2.php:935
+#: includes/new_backup/class-wpvivid-backup2.php:1341
+msgid "Task timed out."
+msgstr "Se ha agotado el tiempo de espera de la tarea."
+
+#: includes/class-wpvivid-export-import.php:2315
+msgid "Choose an export from your computer to import: "
+msgstr "Escoge una exportación de tu ordenador para importar: "
+
+#: includes/class-wpvivid-export-import.php:2049
+msgid "Task time out."
+msgstr "Se ha agotado el tiempo de espera de la tarea."
+
+#: includes/class-wpvivid-export-import.php:1972
+msgid "Ready to export. Progress: 0%, running time: 0second."
+msgstr "Preparado para exportar. Progreso: 0%, tiempo de ejecución: 0 segundos. "
+
+#: includes/class-wpvivid-export-import.php:937
+msgid "Comment the export: "
+msgstr "Comentario de exportación: "
+
+#: includes/class-wpvivid-migrate.php:429
+#: includes/class-wpvivid-migrate.php:1571
+#: includes/upload-cleaner/class-wpvivid-uploads-cleaner.php:772
+#: includes/upload-cleaner/class-wpvivid-uploads-cleaner.php:810
+#: includes/upload-cleaner/class-wpvivid-uploads-cleaner.php:1100
+msgid "Note: "
+msgstr "Nota: "
+
+#: includes/class-wpvivid-migrate.php:465
+msgid "The key will expire in "
+msgstr "La clave caducará en "
+
+#: includes/customclass/class-wpvivid-sftpclass.php:116
+#: includes/customclass/class-wpvivid-sftpclass.php:231
+msgid "Absolute path must exist(e.g. /var)"
+msgstr "Debe existir una ruta absoluta (por ejemplo, /var)"
+
+#: includes/customclass/class-wpvivid-sftpclass.php:109
+#: includes/customclass/class-wpvivid-sftpclass.php:224
+msgid "Enter the server port."
+msgstr "Introduce el puerto del servidor."
+
+#: includes/customclass/class-wpvivid-google-drive.php:110
+msgid "Authentication failed, the client_secrets.json file is missing. Please make sure the client_secrets.json file is in wpvivid-backuprestore\\includes\\customclass directory."
+msgstr "Error en la identificación. Falta el archivo client_secrets.json. Asegúrate de que el archivo client_secrets.json está en el directorio wpvivid-backuprestore\\includes\\customclass."
+
+#: includes/class-wpvivid-backup.php:1152
+#: includes/class-wpvivid-backup.php:1165
+#: includes/class-wpvivid-export-import.php:1976
+#: includes/new_backup/class-wpvivid-backup-task_2.php:2810
+#: includes/new_backup/class-wpvivid-backup-task_2.php:2823
+msgid "running time: "
+msgstr "tiempo de ejecución: "
+
+#: includes/class-wpvivid-backup.php:1152
+#: includes/class-wpvivid-backup.php:1165
+#: includes/class-wpvivid-export-import.php:1976
+#: includes/new_backup/class-wpvivid-backup-task_2.php:2810
+#: includes/new_backup/class-wpvivid-backup-task_2.php:2823
+msgid "Progress: "
+msgstr "Progreso: "
+
+#: includes/class-wpvivid-backup-uploader.php:774
+msgid "Scan uploaded backup or received backup"
+msgstr "Explorar la copia de seguridad subida o recibida"
+
+#: admin/partials/wpvivid-backup-restore-page-display.php:2327
+#: includes/class-wpvivid-migrate.php:1683 includes/class-wpvivid.php:4683
+#: includes/new_backup/class-wpvivid-backup2.php:1038
+#: includes/new_backup/class-wpvivid-backup2.php:1132
+msgid "Network Connection:"
+msgstr "Conexión de red:"
+
+#: admin/class-wpvivid-admin.php:1638
+#: includes/staging/class-wpvivid-staging-log-page.php:352
+msgid " Next page > "
+msgstr " Página siguiente > "
+
+#: admin/class-wpvivid-admin.php:1627
+#: includes/staging/class-wpvivid-staging-log-page.php:341
+msgid " < Pre page "
+msgstr " < Página anterior "
+
+#: includes/class-wpvivid.php:4540 includes/class-wpvivid.php:4550
+#: includes/class-wpvivid.php:4562 includes/class-wpvivid.php:4596
+msgid "The last backup message not found."
+msgstr "No se ha encontrado el mensaje de la última copia de seguridad."
+
+#: includes/class-wpvivid.php:3350
+#: includes/customclass/class-wpvivid-dropbox.php:893
+#: includes/customclass/class-wpvivid-google-drive.php:1562
+#: includes/customclass/class-wpvivid-one-drive.php:1651
+msgid "You have successfully added a remote storage."
+msgstr "Has añadido un almacenamiento remoto correctamente."
+
+#: admin/partials/wpvivid-settings-page-display.php:358
+msgid "Empty"
+msgstr "Vaciar"
 
 #: admin/class-wpvivid-admin.php:234
-msgid "Migrate WordPress"
-msgstr "Migrar WordPress"
-
-#: admin/class-wpvivid-admin.php:233
 msgid "Restore Your Site from a Backup"
 msgstr "Restaurar tu sitio desde una copia de seguridad"
 
-#: admin/class-wpvivid-admin.php:232
-msgid "Create a Manual Backup"
-msgstr "Crear una copia de seguridad manual"
+#: includes/class-wpvivid.php:4360
+msgid "restore failed error unknown"
+msgstr "error de restauración desconocido"
 
-#: admin/class-wpvivid-admin.php:231
-msgid "WPvivid Backup Settings"
-msgstr "Ajustes de WPvivid Backup"
+#: includes/class-wpvivid.php:3408
+msgid "Failed to delete the remote storage, can not retrieve the storage infomation. Please try again."
+msgstr "Se ha producido un error al eliminar el almacenamiento remoto, no se puede recuperar la información del almacenamiento. Por favor, inténtalo de nuevo."
 
-#: admin/class-wpvivid-admin.php:227
-#: includes/staging/class-wpvivid-staging.php:95
-msgid "How-to"
-msgstr "Guía práctica"
+#: includes/class-wpvivid-migrate.php:1697
+msgid "Transfer succeeded. Please scan the backup list on the destination site to display the backup, then restore the backup."
+msgstr "La transferencia se realizó correctamente. Explora la lista de copias de seguridad en el sitio de destino para mostrarla, luego restaura la copia de seguridad."
 
-#: admin/class-wpvivid-admin.php:204
-#: includes/snapshot/class-wpvivid-snapshot.php:1545
-#: includes/staging/class-wpvivid-staging.php:83
-msgid "Troubleshooting"
-msgstr "Diagnosticar"
+#: includes/class-wpvivid.php:4414
+msgid "The restore file not found. Please verify the file exists."
+msgstr "No se ha encontrado el archivo de restauración. Por favor, comprueba que exista el archivo."
 
-#: admin/class-wpvivid-admin.php:189
-#: includes/snapshot/class-wpvivid-snapshot.php:1538
-#: includes/staging/class-wpvivid-staging.php:76
-msgid "ChangeLog"
-msgstr "Registro de cambios"
+#: includes/class-wpvivid-migrate.php:1572
+msgid "1. In order to successfully complete the migration, you'd better deactivate <a href=\"https://wpvivid.com/best-redirect-plugins.html\" target=\"_blank\" style=\"text-decoration: none;\">301 redirect plugin</a>, <a href=\"https://wpvivid.com/8-best-wordpress-firewall-plugins.html\" target=\"_blank\" style=\"text-decoration: none;\">firewall and security plugin</a>, and <a href=\"https://wpvivid.com/best-free-wordpress-caching-plugins.html\" target=\"_blank\" style=\"text-decoration: none;\">caching plugin</a> (if they exist) before transferring website."
+msgstr "1. Para completar correctamente la migración, es mejor que desactives los plugins de <a href=\"https://wpvivid.com/best-redirect-plugins.html\" target=\"_blank\" style=\"text-decoration: none; \">redirección 301</a>, el <a href=\"https://wpvivid.com/8-best-wordpress-firewall-plugins.html\" target=\"_blank\" style=\"text-decoration: none;\">cortafuego y plugin de seguridad</a> y <a href=\"https://wpvivid.com/best-free-wordpress-caching-plugins.html\" target=\"_blank\" style=\"text-decoration: none; \">de caché</a> (si los hay) antes de transferir el sitio web."
 
-#: admin/class-wpvivid-admin.php:186
-#: includes/snapshot/class-wpvivid-snapshot.php:1535
-#: includes/staging/class-wpvivid-staging.php:73
-msgid "Current Version: "
-msgstr "Versión actual:"
+#: includes/snapshot/class-wpvivid-snapshot.php:1662
+#: includes/snapshot/class-wpvivid-snapshot.php:1702
+msgid "Support"
+msgstr "Soporte"
 
-#: admin/class-wpvivid-admin.php:169 admin/class-wpvivid-admin.php:518
-#: admin/class-wpvivid-admin.php:524 admin/class-wpvivid-admin.php:533
-#: admin/class-wpvivid-admin.php:539 admin/class-wpvivid-admin.php:1090
-msgid "Settings"
-msgstr "Ajustes"
-
-#: admin/class-wpvivid-admin.php:146 admin/class-wpvivid-admin.php:160
-#: admin/class-wpvivid-admin.php:1072
-msgid "Backup & Restore"
-msgstr "Copia de seguridad y restauración"
-
-#. Author URI of the plugin
-#: wpvivid-backuprestore.php
-msgid "https://wpvivid.com"
-msgstr "https://wpvivid.com"
-
-#. Description of the plugin
-#: wpvivid-backuprestore.php
-msgid "Clone or copy WP sites then move or migrate them to new host (new domain), schedule backups, transfer backups to leading remote storage. All in one."
-msgstr "Clona o copia sitios WP y luego muévelos o mígralos a un nuevo servidor (nuevo dominio), programa copias de seguridad, transfiere copias de seguridad a un almacenamiento remoto líder. Todo en uno."
-
-#. Plugin Name of the plugin
-#: wpvivid-backuprestore.php admin/partials/wpvivid-admin-display.php:47
-#: includes/class-wpvivid-export-import.php:94
-msgid "WPvivid Backup Plugin"
-msgstr "WPvivid Backup Plugin"
+#: admin/partials/wpvivid-settings-page-display.php:741
+msgid "Some web hosting providers limit large zip files (e.g. 200MB), and therefore splitting your backup into many parts is an ideal way to avoid hitting the limitation if you are running a big website.  Please try to adjust the value if you are encountering backup errors. When you set a value of 0MB, backups will be split every 4GB."
+msgstr "Algunos proveedores de alojamiento web limitan los archivos zip grandes (por ejemplo, 200 MB), por lo que dividir tu copia de seguridad en muchas partes es una forma ideal de evitar llegar a la limitación si tienes un sitio web grande.  Por favor, intenta ajustar el valor si te encuentras con errores en la copia de seguridad. Si estableces un valor de 0MB, las copias de seguridad se dividirán cada 4GB."
