@@ -1,0 +1,28 @@
+[24-Sep-2026 19:44:45 America/Bogota] PHP Fatal error:  Uncaught Error: Class "Google\Site_Kit_Dependencies\Google\Collection" not found in /home1/andrea41/public_html/wp-content/plugins/google-site-kit/third-party/google/apiclient-services-tagmanager.v2/src/TagManager/ListWorkspacesResponse.php:20
+Stack trace:
+#0 {main}
+  thrown in /home1/andrea41/public_html/wp-content/plugins/google-site-kit/third-party/google/apiclient-services-tagmanager.v2/src/TagManager/ListWorkspacesResponse.php on line 20
+[24-Sep-2026 19:44:45 America/Bogota] PHP Fatal error:  Uncaught Error: Class "Google\Site_Kit_Dependencies\Google\Collection" not found in /home1/andrea41/public_html/wp-content/plugins/google-site-kit/third-party/google/apiclient-services-tagmanager.v2/src/TagManager/ListTransformationsResponse.php:20
+Stack trace:
+#0 {main}
+  thrown in /home1/andrea41/public_html/wp-content/plugins/google-site-kit/third-party/google/apiclient-services-tagmanager.v2/src/TagManager/ListTransformationsResponse.php on line 20
+[24-Sep-2026 19:44:45 America/Bogota] PHP Fatal error:  Uncaught Error: Class "Google\Site_Kit_Dependencies\Google\Collection" not found in /home1/andrea41/public_html/wp-content/plugins/google-site-kit/third-party/google/apiclient-services-tagmanager.v2/src/TagManager/ListTriggersResponse.php:20
+Stack trace:
+#0 {main}
+  thrown in /home1/andrea41/public_html/wp-content/plugins/google-site-kit/third-party/google/apiclient-services-tagmanager.v2/src/TagManager/ListTriggersResponse.php on line 20
+[24-Sep-2026 19:44:45 America/Bogota] PHP Fatal error:  Uncaught Error: Class "Google\Site_Kit_Dependencies\Google\Collection" not found in /home1/andrea41/public_html/wp-content/plugins/google-site-kit/third-party/google/apiclient-services-tagmanager.v2/src/TagManager/ListZonesResponse.php:20
+Stack trace:
+#0 {main}
+  thrown in /home1/andrea41/public_html/wp-content/plugins/google-site-kit/third-party/google/apiclient-services-tagmanager.v2/src/TagManager/ListZonesResponse.php on line 20
+[24-Sep-2026 19:44:45 America/Bogota] PHP Fatal error:  Uncaught Error: Class "Google\Site_Kit_Dependencies\Google\Collection" not found in /home1/andrea41/public_html/wp-content/plugins/google-site-kit/third-party/google/apiclient-services-tagmanager.v2/src/TagManager/ListUserPermissionsResponse.php:20
+Stack trace:
+#0 {main}
+  thrown in /home1/andrea41/public_html/wp-content/plugins/google-site-kit/third-party/google/apiclient-services-tagmanager.v2/src/TagManager/ListUserPermissionsResponse.php on line 20
+[24-Sep-2026 19:44:45 America/Bogota] PHP Fatal error:  Uncaught Error: Class "Google\Site_Kit_Dependencies\Google\Collection" not found in /home1/andrea41/public_html/wp-content/plugins/google-site-kit/third-party/google/apiclient-services-tagmanager.v2/src/TagManager/ListTemplatesResponse.php:20
+Stack trace:
+#0 {main}
+  thrown in /home1/andrea41/public_html/wp-content/plugins/google-site-kit/third-party/google/apiclient-services-tagmanager.v2/src/TagManager/ListTemplatesResponse.php on line 20
+[24-Sep-2026 19:44:45 America/Bogota] PHP Fatal error:  Uncaught Error: Class "Google\Site_Kit_Dependencies\Google\Model" not found in /home1/andrea41/public_html/wp-content/plugins/google-site-kit/third-party/google/apiclient-services-tagmanager.v2/src/TagManager/MergeConflict.php:20
+Stack trace:
+#0 {main}
+  thrown in /home1/andrea41/public_html/wp-content/plugins/google-site-kit/third-party/google/apiclient-services-tagmanager.v2/src/TagManager/MergeConflict.php on line 20

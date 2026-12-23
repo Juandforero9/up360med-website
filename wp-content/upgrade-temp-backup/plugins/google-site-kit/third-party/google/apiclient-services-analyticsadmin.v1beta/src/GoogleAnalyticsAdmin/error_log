@@ -1,0 +1,40 @@
+[21-Dec-2026 18:19:32 America/Bogota] PHP Fatal error:  Uncaught Error: Class "Google\Site_Kit_Dependencies\Google\Collection" not found in /home1/andrea41/public_html/wp-content/plugins/google-site-kit/third-party/google/apiclient-services-analyticsadmin.v1beta/src/GoogleAnalyticsAdmin/GoogleAnalyticsAdminV1betaListMeasurementProtocolSecretsResponse.php:20
+Stack trace:
+#0 {main}
+  thrown in /home1/andrea41/public_html/wp-content/plugins/google-site-kit/third-party/google/apiclient-services-analyticsadmin.v1beta/src/GoogleAnalyticsAdmin/GoogleAnalyticsAdminV1betaListMeasurementProtocolSecretsResponse.php on line 20
+[21-Dec-2026 18:19:36 America/Bogota] PHP Fatal error:  Uncaught Error: Class "Google\Site_Kit_Dependencies\Google\Collection" not found in /home1/andrea41/public_html/wp-content/plugins/google-site-kit/third-party/google/apiclient-services-analyticsadmin.v1beta/src/GoogleAnalyticsAdmin/GoogleAnalyticsAdminV1betaListMeasurementProtocolSecretsResponse.php:20
+Stack trace:
+#0 {main}
+  thrown in /home1/andrea41/public_html/wp-content/plugins/google-site-kit/third-party/google/apiclient-services-analyticsadmin.v1beta/src/GoogleAnalyticsAdmin/GoogleAnalyticsAdminV1betaListMeasurementProtocolSecretsResponse.php on line 20
+[21-Dec-2026 18:32:22 America/Bogota] PHP Fatal error:  Uncaught Error: Class "Google\Site_Kit_Dependencies\Google\Model" not found in /home1/andrea41/public_html/wp-content/plugins/google-site-kit/third-party/google/apiclient-services-analyticsadmin.v1beta/src/GoogleAnalyticsAdmin/GoogleAnalyticsAdminV1betaMeasurementProtocolSecret.php:20
+Stack trace:
+#0 {main}
+  thrown in /home1/andrea41/public_html/wp-content/plugins/google-site-kit/third-party/google/apiclient-services-analyticsadmin.v1beta/src/GoogleAnalyticsAdmin/GoogleAnalyticsAdminV1betaMeasurementProtocolSecret.php on line 20
+[21-Dec-2026 18:32:22 America/Bogota] PHP Fatal error:  Uncaught Error: Class "Google\Site_Kit_Dependencies\Google\Collection" not found in /home1/andrea41/public_html/wp-content/plugins/google-site-kit/third-party/google/apiclient-services-analyticsadmin.v1beta/src/GoogleAnalyticsAdmin/GoogleAnalyticsAdminV1betaListMeasurementProtocolSecretsResponse.php:20
+Stack trace:
+#0 {main}
+  thrown in /home1/andrea41/public_html/wp-content/plugins/google-site-kit/third-party/google/apiclient-services-analyticsadmin.v1beta/src/GoogleAnalyticsAdmin/GoogleAnalyticsAdminV1betaListMeasurementProtocolSecretsResponse.php on line 20
+[21-Dec-2026 18:32:22 America/Bogota] PHP Fatal error:  Uncaught Error: Class "Google\Site_Kit_Dependencies\Google\Model" not found in /home1/andrea41/public_html/wp-content/plugins/google-site-kit/third-party/google/apiclient-services-analyticsadmin.v1beta/src/GoogleAnalyticsAdmin/GoogleAnalyticsAdminV1betaMeasurementProtocolSecret.php:20
+Stack trace:
+#0 {main}
+  thrown in /home1/andrea41/public_html/wp-content/plugins/google-site-kit/third-party/google/apiclient-services-analyticsadmin.v1beta/src/GoogleAnalyticsAdmin/GoogleAnalyticsAdminV1betaMeasurementProtocolSecret.php on line 20
+[21-Dec-2026 18:32:23 America/Bogota] PHP Fatal error:  Uncaught Error: Class "Google\Site_Kit_Dependencies\Google\Collection" not found in /home1/andrea41/public_html/wp-content/plugins/google-site-kit/third-party/google/apiclient-services-analyticsadmin.v1beta/src/GoogleAnalyticsAdmin/GoogleAnalyticsAdminV1betaListMeasurementProtocolSecretsResponse.php:20
+Stack trace:
+#0 {main}
+  thrown in /home1/andrea41/public_html/wp-content/plugins/google-site-kit/third-party/google/apiclient-services-analyticsadmin.v1beta/src/GoogleAnalyticsAdmin/GoogleAnalyticsAdminV1betaListMeasurementProtocolSecretsResponse.php on line 20
+[23-Dec-2026 01:29:01 America/Bogota] PHP Fatal error:  Uncaught Error: Class "Google\Site_Kit_Dependencies\Google\Model" not found in /home1/andrea41/public_html/wp-content/plugins/google-site-kit/third-party/google/apiclient-services-analyticsadmin.v1beta/src/GoogleAnalyticsAdmin/GoogleAnalyticsAdminV1betaMeasurementProtocolSecret.php:20
+Stack trace:
+#0 {main}
+  thrown in /home1/andrea41/public_html/wp-content/plugins/google-site-kit/third-party/google/apiclient-services-analyticsadmin.v1beta/src/GoogleAnalyticsAdmin/GoogleAnalyticsAdminV1betaMeasurementProtocolSecret.php on line 20
+[23-Dec-2026 01:29:02 America/Bogota] PHP Fatal error:  Uncaught Error: Class "Google\Site_Kit_Dependencies\Google\Model" not found in /home1/andrea41/public_html/wp-content/plugins/google-site-kit/third-party/google/apiclient-services-analyticsadmin.v1beta/src/GoogleAnalyticsAdmin/GoogleAnalyticsAdminV1betaMeasurementProtocolSecret.php:20
+Stack trace:
+#0 {main}
+  thrown in /home1/andrea41/public_html/wp-content/plugins/google-site-kit/third-party/google/apiclient-services-analyticsadmin.v1beta/src/GoogleAnalyticsAdmin/GoogleAnalyticsAdminV1betaMeasurementProtocolSecret.php on line 20
+[23-Dec-2026 01:29:05 America/Bogota] PHP Fatal error:  Uncaught Error: Class "Google\Site_Kit_Dependencies\Google\Collection" not found in /home1/andrea41/public_html/wp-content/plugins/google-site-kit/third-party/google/apiclient-services-analyticsadmin.v1beta/src/GoogleAnalyticsAdmin/GoogleAnalyticsAdminV1betaListMeasurementProtocolSecretsResponse.php:20
+Stack trace:
+#0 {main}
+  thrown in /home1/andrea41/public_html/wp-content/plugins/google-site-kit/third-party/google/apiclient-services-analyticsadmin.v1beta/src/GoogleAnalyticsAdmin/GoogleAnalyticsAdminV1betaListMeasurementProtocolSecretsResponse.php on line 20
+[23-Dec-2026 01:29:05 America/Bogota] PHP Fatal error:  Uncaught Error: Class "Google\Site_Kit_Dependencies\Google\Collection" not found in /home1/andrea41/public_html/wp-content/plugins/google-site-kit/third-party/google/apiclient-services-analyticsadmin.v1beta/src/GoogleAnalyticsAdmin/GoogleAnalyticsAdminV1betaListMeasurementProtocolSecretsResponse.php:20
+Stack trace:
+#0 {main}
+  thrown in /home1/andrea41/public_html/wp-content/plugins/google-site-kit/third-party/google/apiclient-services-analyticsadmin.v1beta/src/GoogleAnalyticsAdmin/GoogleAnalyticsAdminV1betaListMeasurementProtocolSecretsResponse.php on line 20

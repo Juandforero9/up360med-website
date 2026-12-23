@@ -1,0 +1,4 @@
+[24-Sep-2026 19:44:45 America/Bogota] PHP Fatal error:  Uncaught Error: Interface "Yoast\WP\SEO\Integrations\Integration_Interface" not found in /home1/andrea41/public_html/wp-content/plugins/wordpress-seo/src/integrations/watchers/indexable-attachment-watcher.php:18
+Stack trace:
+#0 {main}
+  thrown in /home1/andrea41/public_html/wp-content/plugins/wordpress-seo/src/integrations/watchers/indexable-attachment-watcher.php on line 18
