@@ -5,6 +5,7 @@
   "title": "HTML5 Video Player Parent",
   "icon": "format-video",
   "category": "media",
+  "textdomain": "html5-video-player",
   "keywords": [
     "HTML5 Video Player",
     "Media Player"

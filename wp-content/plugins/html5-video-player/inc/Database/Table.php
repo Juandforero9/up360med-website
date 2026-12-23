@@ -32,9 +32,12 @@ class Table
     public function create($name, $columns, $version = 1, $opts = [])
     {
         $name            = $this->sanitize_identifier($name);
-        $current_version = get_option("{$name}_database_version", 0);
+        $current_version = (int) get_option("{$name}_database_version", 0);
 
-        if ($version == $current_version) {
+        // Never re-run for an equal-or-newer stored schema. Using >= (not ==) stops this build from
+        // downgrading a table that the Pro build already upgraded to a wider schema (e.g. src TEXT ->
+        // varchar(256)), which would truncate long video URLs and titles.
+        if ($version <= $current_version) {
             return;
         }
 
@@ -81,24 +84,5 @@ class Table
         $wpdb->query("CREATE TABLE IF NOT EXISTS $full_table_name ( $columns ) $table_options;");
 
         update_option("{$name}_database_version", $version);
-    }
-
-    /**
-     * Drops the table and database option
-     *
-     * @param string $name
-     * @return void
-     */
-    public function drop($name)
-    {
-        global $wpdb;
-
-        $name = esc_sql($this->sanitize_identifier($name));
-
-        // Table names cannot be passed through $wpdb->prepare(); the identifier
-        // is sanitized above. DDL queries are uncacheable by nature.
-        // phpcs:ignore WordPress.DB.PreparedSQL.InterpolatedNotPrepared, WordPress.DB.DirectDatabaseQuery.DirectQuery, WordPress.DB.DirectDatabaseQuery.NoCaching, WordPress.DB.DirectDatabaseQuery.SchemaChange
-        $wpdb->query("DROP TABLE IF EXISTS $name;");
-        // delete_option("{$name}_database_version");
     }
 }

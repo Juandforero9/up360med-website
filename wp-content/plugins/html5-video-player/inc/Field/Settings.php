@@ -41,13 +41,13 @@ class Settings
     public function shortcode()
     {
         \CSF::createSection($this->prefix, [
-            'title' => __("Shortcode/Player", "html5-video-player"),
+            'title' => __("General", "html5-video-player"),
             'fields' => [
                 [
                     'id' => 'h5vp_gutenberg_enable',
                     'title' => __("Use the block editor for new players", "html5-video-player"),
                     'type' => 'switcher',
-                    'desc' => __("When enabled, Add New Player opens in the Gutenberg block editor instead of the classic screen. Which editor a player uses is recorded when it is created, so changing this only affects players you add from now on.", "html5-video-player"),
+                    'desc' => __('Add New Player opens in the block editor instead of the classic screen. It applies to players you add from now on, not to existing ones.', "html5-video-player"),
                     'default' => true
                 ],
                 [

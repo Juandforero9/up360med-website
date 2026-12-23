@@ -39,11 +39,22 @@ class AdminNotice
             return;
         }
 
+        // Only on the plugin's own screens, and only on sites that already have players (a fresh install never
+        // used the old shortcode).
+        $screen = function_exists('get_current_screen') ? get_current_screen() : null;
+        if (!$screen || 'videoplayer' !== $screen->post_type) {
+            return;
+        }
+        $counts = wp_count_posts('videoplayer');
+        if (!$counts || 0 === array_sum(array_map('intval', (array) $counts))) {
+            return;
+        }
+
         $message = sprintf(
             /* translators: 1: removed shortcode, 2: replacement shortcode. */
-            __('HTML5 Video Player: the %1$s shortcode has been removed. Please use %2$s instead.', 'html5-video-player'),
-            '<code>[video]</code>',
-            '<code>[html5_video]</code>'
+            __('HTML5 Video Player: the plugin\'s old %1$s shortcode has been removed (WordPress\'s own [video] shortcode is not affected). Please use %2$s instead.', 'html5-video-player'),
+            '<code>[video id=…]</code>',
+            '<code>[html5_video id=…]</code>'
         );
 
         printf(
@@ -72,31 +83,11 @@ class AdminNotice
     }
 
     /**
-     * Inline script that catches the core "X" dismiss click and reports it
-     * back so the notice does not return on the next page load.
+     * Enqueue the shared script that catches the core "X" dismiss click and
+     * reports it back so the notice does not return on the next page load.
      */
     private function print_dismiss_script()
     {
-        ?>
-        <script>
-            (function () {
-                // Scoped to this notice's own action — more than one H5VP
-                // notice can be on screen at once.
-                var notice = document.querySelector('[data-h5vp-notice="<?php echo esc_js(self::DISMISS_ACTION); ?>"]');
-                if (!notice) {
-                    return;
-                }
-                notice.addEventListener('click', function (event) {
-                    if (!event.target.closest('.notice-dismiss')) {
-                        return;
-                    }
-                    var data = new FormData();
-                    data.append('action', notice.getAttribute('data-h5vp-notice'));
-                    data.append('nonce', notice.getAttribute('data-h5vp-nonce'));
-                    fetch(window.ajaxurl, { method: 'POST', body: data, credentials: 'same-origin', keepalive: true });
-                });
-            })();
-        </script>
-        <?php
+        wp_enqueue_script('h5vp-notice-dismiss', H5VP_PLUGIN_DIR . 'admin/js/notice-dismiss.js', [], H5VP_VER, true);
     }
 }

@@ -141,7 +141,7 @@ class VideoPlayer
                         'fullscreen' => __('Fullscreen', 'html5-video-player')
                     ),
                     'default' => array('play-large', 'play', 'progress', 'current-time', 'mute', 'volume', 'captions', 'settings', 'pip', 'download', 'fullscreen'),
-                    'desc' => __('download,pip controls will not work for youtube and vimeo', 'html5-video-player')
+                    'desc' => __('download & pip controls will not work for youtube and vimeo', 'html5-video-player')
                 ),
                 array(
                     'id' => 'h5vp_repeat_playerio',
@@ -207,6 +207,28 @@ class VideoPlayer
                     'placeholder' => '16:9'
                 ),
                 array(
+                    'id' => 'h5vp_video_fit',
+                    'type' => 'select',
+                    'title' => __('Video Fit', 'html5-video-player') . h5vp_new_badge(),
+                    'options' => array(
+                        'contain' => __('Fit (show the whole video)', 'html5-video-player'),
+                        'cover' => __('Fill (crop to the frame)', 'html5-video-player'),
+                    ),
+                    'default' => 'contain',
+                    'desc' => __('Fill covers the whole frame and crops the edges instead of showing black bars. It needs a fixed Ratio above.', 'html5-video-player'),
+                ),
+                array(
+                    'id' => 'h5vp_default_volume',
+                    'type' => 'spinner',
+                    'title' => __('Default Volume', 'html5-video-player') . h5vp_new_badge(),
+                    'dependency' => array('h5vp_muted_playerio', '==', 'false'),
+                    'unit' => '%',
+                    'min' => 0,
+                    'max' => 100,
+                    'step' => 5,
+                    'desc' => __('The volume the video starts at (0-100). Leave empty for the default. If Muted is on, the video stays muted.', 'html5-video-player'),
+                ),
+                array(
                     'id' => 'h5vp_speed',
                     'type' => 'text',
                     'title' => 'Speed',
@@ -245,7 +267,7 @@ class VideoPlayer
                         'center' => __('Center', 'html5-video-player'),
                         'right' => __('Right', 'html5-video-player'),
                     ),
-                    'desc' => __("Position the player inside its container. Only visible once the player width is narrower than the container — a full width player has nowhere to move.", "html5-video-player"),
+                    'desc' => __('Where the player sits in its container (visible once the player width is narrower). Per shortcode: align=center, or align=none to opt out.', "html5-video-player"),
                     'default' => '',
                 ),
                 array(

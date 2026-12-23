@@ -5,8 +5,8 @@ jQuery(document).ready(function ($) {
 
   jQuery("body").delegate("#h5vp_shortcode_button", "click", function () {
 
-    mg_H = 300;
-    mg_W = 550;
+    var mg_H = 300;
+    var mg_W = 550;
     sliderList.find("option").remove();
     jQuery("<option/>").val(0).text("Loading...").appendTo(sliderList);
 
@@ -68,7 +68,7 @@ jQuery(document).ready(function ($) {
     jQuery.ajax({
       url: h5vp_tinymce_vars.ajax_url,
       data: {
-        action: "h5vp_pro_grab_slider_list_ajax",
+        action: "h5vp_tinymce_player_list",
         nonce: h5vp_tinymce_vars.nonce,
       },
       dataType: "JSON",

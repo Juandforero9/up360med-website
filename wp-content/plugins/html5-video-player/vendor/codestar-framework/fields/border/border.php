@@ -22,11 +22,11 @@ if ( ! class_exists( 'CSF_Field_border' ) ) {
         'bottom_icon'        => '<i class="fas fa-long-arrow-alt-down"></i>',
         'right_icon'         => '<i class="fas fa-long-arrow-alt-right"></i>',
         'all_icon'           => '<i class="fas fa-arrows-alt"></i>',
-        'top_placeholder'    => esc_html__( 'top', 'csf' ),
-        'right_placeholder'  => esc_html__( 'right', 'csf' ),
-        'bottom_placeholder' => esc_html__( 'bottom', 'csf' ),
-        'left_placeholder'   => esc_html__( 'left', 'csf' ),
-        'all_placeholder'    => esc_html__( 'all', 'csf' ),
+        'top_placeholder'    => esc_html__( 'top', 'html5-video-player' ),
+        'right_placeholder'  => esc_html__( 'right', 'html5-video-player' ),
+        'bottom_placeholder' => esc_html__( 'bottom', 'html5-video-player' ),
+        'left_placeholder'   => esc_html__( 'left', 'html5-video-player' ),
+        'all_placeholder'    => esc_html__( 'all', 'html5-video-player' ),
         'top'                => true,
         'left'               => true,
         'bottom'             => true,
@@ -48,15 +48,15 @@ if ( ! class_exists( 'CSF_Field_border' ) ) {
       );
 
       $border_props = array(
-        'solid'     => esc_html__( 'Solid', 'csf' ),
-        'dashed'    => esc_html__( 'Dashed', 'csf' ),
-        'dotted'    => esc_html__( 'Dotted', 'csf' ),
-        'double'    => esc_html__( 'Double', 'csf' ),
-        'inset'     => esc_html__( 'Inset', 'csf' ),
-        'outset'    => esc_html__( 'Outset', 'csf' ),
-        'groove'    => esc_html__( 'Groove', 'csf' ),
-        'ridge'     => esc_html__( 'ridge', 'csf' ),
-        'none'      => esc_html__( 'None', 'csf' )
+        'solid'     => esc_html__( 'Solid', 'html5-video-player' ),
+        'dashed'    => esc_html__( 'Dashed', 'html5-video-player' ),
+        'dotted'    => esc_html__( 'Dotted', 'html5-video-player' ),
+        'double'    => esc_html__( 'Double', 'html5-video-player' ),
+        'inset'     => esc_html__( 'Inset', 'html5-video-player' ),
+        'outset'    => esc_html__( 'Outset', 'html5-video-player' ),
+        'groove'    => esc_html__( 'Groove', 'html5-video-player' ),
+        'ridge'     => esc_html__( 'ridge', 'html5-video-player' ),
+        'none'      => esc_html__( 'None', 'html5-video-player' )
       );
 
       $default_value = ( ! empty( $this->field['default'] ) ) ? wp_parse_args( $this->field['default'], $default_value ) : $default_value;

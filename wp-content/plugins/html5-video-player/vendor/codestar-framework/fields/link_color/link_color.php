@@ -33,11 +33,11 @@ if ( ! class_exists( 'CSF_Field_link_color' ) ) {
       );
 
       $color_props = array(
-        'color'    => esc_html__( 'Normal', 'csf' ),
-        'hover'    => esc_html__( 'Hover', 'csf' ),
-        'active'   => esc_html__( 'Active', 'csf' ),
-        'visited'  => esc_html__( 'Visited', 'csf' ),
-        'focus'    => esc_html__( 'Focus', 'csf' )
+        'color'    => esc_html__( 'Normal', 'html5-video-player' ),
+        'hover'    => esc_html__( 'Hover', 'html5-video-player' ),
+        'active'   => esc_html__( 'Active', 'html5-video-player' ),
+        'visited'  => esc_html__( 'Visited', 'html5-video-player' ),
+        'focus'    => esc_html__( 'Focus', 'html5-video-player' )
       );
 
       $value = wp_parse_args( $this->value, $default_values );

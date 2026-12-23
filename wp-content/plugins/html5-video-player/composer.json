@@ -13,5 +13,8 @@
   ],
   "require": {
     "freemius/wordpress-sdk": "^2.11"
+  },
+  "config": {
+    "preferred-install": "dist"
   }
 }

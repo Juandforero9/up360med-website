@@ -12,7 +12,7 @@ class GlobalChanges
     {
         if (is_admin()) {
             add_filter('post_row_actions', [$this, 'removeRowAction'], 10, 2);
-            add_filter('gettext', [$this, 'changePublishText'], 10, 2);
+            add_filter('gettext', [$this, 'changePublishText'], 10, 3);
             add_filter('post_updated_messages', [$this, 'changeUpdateMessage']);
 
             add_filter('block_categories_all', [$this, 'wpdocs_add_new_block_category'], 10, 2);
@@ -31,12 +31,14 @@ class GlobalChanges
         return $row;
     }
 
-    public function changePublishText($translation, $text)
+    public function changePublishText($translation, $text, $domain = 'default')
     {
-        if ('videoplayer' == get_post_type()) {
-            if ($text == 'Publish') {
-                return 'Save';
-            }
+        // Cheap checks first: this filter runs for every translated string in wp-admin.
+        if ('Publish' !== $text || 'default' !== $domain) {
+            return $translation;
+        }
+        if ('videoplayer' === get_post_type()) {
+            return __('Save', 'html5-video-player');
         }
         return $translation;
     }
@@ -82,6 +84,11 @@ class GlobalChanges
 
     function h5vp_shortcode_button()
     {
+        if (h5vp_tinymce_is_player_screen()) {
+            return;
+        }
+        h5vp_tinymce_editor_assets();
+
         $img = H5VP_PLUGIN_DIR . 'img/icn.png';
         $context = sprintf(
             '<a class="thickbox button" id="h5vp_shortcode_button" title="%s"><img src="%s" alt="" width="20" height="20"> %s</a>',

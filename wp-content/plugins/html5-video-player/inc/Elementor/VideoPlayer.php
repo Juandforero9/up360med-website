@@ -10,9 +10,6 @@ use Elementor\Controls_Manager;
 if (!defined('ABSPATH'))
 	exit; // Exit if accessed directly
 
-if (class_exists(__NAMESPACE__ . '\VideoPlayer')) {
-	return;
-}
 
 /**
  * Elementor Hello World
@@ -98,7 +95,7 @@ class VideoPlayer extends Widget_Base
 	 */
 	public function get_script_depends()
 	{
-		return ['h5vp-view', 'wp-util'];
+		return ['h5vp-view'];
 	}
 
 	/**
@@ -314,6 +311,52 @@ class VideoPlayer extends Widget_Base
 				'return_value' => '1',
 				'default' => '1',
 				'separator' => 'before',
+			]
+		);
+
+		$this->add_control(
+			'default_volume',
+			[
+				'label' => __('Default Volume (%)', 'html5-video-player') . h5vp_new_badge(),
+				'description' => __('The volume the video starts at (0-100). Leave empty for the default. If Muted is on, the video stays muted.', 'html5-video-player'),
+				'type' => Controls_Manager::NUMBER,
+				'min' => 0,
+				'max' => 100,
+				'step' => 5,
+				'separator' => 'before',
+			]
+		);
+
+		$this->add_control(
+			'video_ratio',
+			[
+				'label' => __('Video Ratio', 'html5-video-player') . h5vp_new_badge(),
+				'description' => __('The shape of the player frame. Default keeps the shape the player always had. Pick a ratio to give Video Fit something to crop.', 'html5-video-player'),
+				'type' => Controls_Manager::SELECT,
+				'default' => '',
+				'options' => [
+					'' => __('Default', 'html5-video-player'),
+					'1:1' => __('Square (1:1)', 'html5-video-player'),
+					'4:3' => __('Standard (4:3)', 'html5-video-player'),
+					'16:9' => __('Widescreen (16:9)', 'html5-video-player'),
+					'21:9' => __('Panoramic (21:9)', 'html5-video-player'),
+					'3:4' => __('Portrait (3:4)', 'html5-video-player'),
+					'9:16' => __('Tall (9:16)', 'html5-video-player'),
+				],
+			]
+		);
+
+		$this->add_control(
+			'video_fit',
+			[
+				'label' => __('Video Fit', 'html5-video-player') . h5vp_new_badge(),
+				'description' => __('Fill covers the whole frame and crops the edges instead of showing black bars.', 'html5-video-player'),
+				'type' => Controls_Manager::SELECT,
+				'default' => 'contain',
+				'options' => [
+					'contain' => __('Fit (show the whole video)', 'html5-video-player'),
+					'cover' => __('Fill (crop to the frame)', 'html5-video-player'),
+				],
 			]
 		);
 
@@ -538,7 +581,7 @@ class VideoPlayer extends Widget_Base
 		$this->add_control(
 			'download',
 			[
-				'label' => __('Downlaod', 'html5-video-player'),
+				'label' => __('Download', 'html5-video-player'),
 				'type' => Controls_Manager::SWITCHER,
 				'return_value' => 'download',
 				'separator' => 'before',
@@ -560,6 +603,24 @@ class VideoPlayer extends Widget_Base
 	 *
 	 * @access protected
 	 */
+	/**
+	 * The widget only offers "Library or CDN Source", so a YouTube/Vimeo page link pasted there was played as a
+	 * file (the video block's default provider is "self-hosted"). Such a link now plays as YouTube/Vimeo; a file
+	 * address, Vimeo's direct .mp4 links included, keeps the "self-hosted" default as before.
+	 *
+	 * @param string $provider Saved "video_source".
+	 * @param string $source   Video address.
+	 * @return string
+	 */
+	private static function provider_for($provider, $source)
+	{
+		if (in_array($provider, ['youtube', 'vimeo'], true)) {
+			return $provider;
+		}
+		$detected = function_exists('h5vp_link_embed_provider') ? h5vp_link_embed_provider($source) : '';
+		return '' !== $detected ? $detected : 'self-hosted';
+	}
+
 	protected function render()
 	{
 		$s = $this->get_settings_for_display();
@@ -628,9 +689,24 @@ class VideoPlayer extends Widget_Base
 			'ratio' => '16/9',
 		];
 
+		// Opt-in options: widgets saved before these controls existed have neither key, and nothing is added.
+		$default_volume = self::i($s, 'default_volume', '', '');
+		if ('' !== $default_volume && is_numeric($default_volume)) {
+			$options['defaultVolume'] = (int) max(0, min(100, round((float) $default_volume)));
+		}
+		// Opt-in: widgets saved before this control existed have no value, so their shape is unchanged.
+		$video_ratio = self::i($s, 'video_ratio', '', '');
+		if (in_array($video_ratio, ['1:1', '4:3', '16:9', '21:9', '3:4', '9:16'], true)) {
+			$options['ratio'] = $video_ratio;
+		}
+		if ('cover' === self::i($s, 'video_fit', '', 'contain')) {
+			$options['fit'] = 'cover';
+		}
+
+		// Only a number with a known unit goes into the width (it ends up in inline CSS).
 		$width = '100%';
-		if (isset($s['width']['size'], $s['width']['unit']) && '' !== $s['width']['size']) {
-			$width = $s['width']['size'] . $s['width']['unit'];
+		if (isset($s['width']['size'], $s['width']['unit']) && is_numeric($s['width']['size']) && in_array($s['width']['unit'], ['px', '%', 'em', 'rem', 'vw'], true)) {
+			$width = (0 + $s['width']['size']) . $s['width']['unit'];
 		}
 
 		$subtitles = [];
@@ -647,6 +723,7 @@ class VideoPlayer extends Widget_Base
 		}
 
 		$options = [
+			'provider' => self::provider_for($provider, $video_source),
 			'options' => $options,
 			'uniqueId' => wp_unique_id('h5vp_elementor_'),
 			'source' => $video_source,
@@ -698,16 +775,38 @@ class VideoPlayer extends Widget_Base
 				return;
 			}
 
+			// The editor preview draws unsaved settings: nothing it looks up is stored.
+			add_filter('h5vp_store_lookups', '__return_false');
 			$preview_attributes = apply_filters('h5vp_block_attributes', h5vp_process_block_attributes($options));
+			remove_filter('h5vp_store_lookups', '__return_false');
 			?>
 			<div class="<?php echo esc_attr($preview_class) ?>"
 				data-video-id="<?php echo esc_attr($preview_attributes['video_id'] ?? ''); ?>"
 				data-attributes="<?php echo esc_attr(wp_json_encode($preview_attributes)) ?>"></div>
 			<?php
 		} else {
-			echo wp_kses_post(render_block($block));
+			echo wp_kses(render_block($block), self::allowed_html());
 		}
 
+	}
+
+	/**
+	 * What the player markup may contain: post HTML plus the click-to-load placeholder's play icon (svg),
+	 * its keyboard focus (tabindex) and the image hints, which wp_kses_post() would strip.
+	 *
+	 * @return array
+	 */
+	private static function allowed_html()
+	{
+		$allowed = wp_kses_allowed_html('post');
+		$svg = ['width' => true, 'height' => true, 'viewbox' => true, 'xmlns' => true, 'focusable' => true, 'fill' => true, 'stroke' => true, 'stroke-width' => true, 'stroke-linecap' => true, 'stroke-linejoin' => true, 'aria-hidden' => true, 'class' => true];
+		$allowed['svg'] = isset($allowed['svg']) ? array_merge($allowed['svg'], $svg) : $svg;
+		$allowed['path'] = ['d' => true, 'fill' => true, 'stroke' => true];
+		$allowed['div']['tabindex'] = true;
+		$allowed['img']['fetchpriority'] = true;
+		$allowed['img']['decoding'] = true;
+		$allowed['img']['loading'] = true;
+		return $allowed;
 	}
 
 	public static function i($array, $key1, $key2 = '', $default = false)

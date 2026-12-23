@@ -39,6 +39,43 @@ class Init
     }
 
     /**
+     * Activation: on a network-wide activation every site gets its table, not only the main site
+     * (front-end pages of the other sites would otherwise query a table that does not exist yet).
+     *
+     * @param bool $network_wide Whether the plugin is activated for the whole network.
+     */
+    public static function activate($network_wide = false)
+    {
+        if (is_multisite() && $network_wide) {
+            foreach (get_sites(['fields' => 'ids', 'number' => 0]) as $site_id) {
+                switch_to_blog($site_id);
+                self::install();
+                restore_current_blog();
+            }
+            return;
+        }
+        self::install();
+    }
+
+    /**
+     * A site added to a network where the plugin is active network-wide gets its table too.
+     *
+     * @param \WP_Site $site New site.
+     */
+    public static function install_new_site($site)
+    {
+        if (!function_exists('is_plugin_active_for_network')) {
+            require_once ABSPATH . 'wp-admin/includes/plugin.php';
+        }
+        if (!defined('H5VP_PLUGIN_FILE_BASENAME') || !is_plugin_active_for_network(H5VP_PLUGIN_FILE_BASENAME)) {
+            return;
+        }
+        switch_to_blog($site->blog_id);
+        self::install();
+        restore_current_blog();
+    }
+
+    /**
      * Run pending schema upgrades after a plugin update. Cheap no-op once the
      * stored DB version matches the current plugin version. Hooked to
      * admin_init so the front-end never pays for the check.
@@ -51,23 +88,9 @@ class Init
         self::install();
     }
 
-    public static function drop()
-    {
-        foreach (self::get_tables() as $class) {
-            $table = self::instantiate($class);
-            if (method_exists($table, 'uninstall')) {
-                $table->uninstall();
-            }
-        }
-        return true;
-    }
 
     private static function instantiate($class)
     {
         return new $class(new Table);
     }
 }
-
-
-
-

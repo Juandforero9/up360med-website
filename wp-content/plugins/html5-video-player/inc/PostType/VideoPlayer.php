@@ -10,7 +10,6 @@ use H5VP\Helper\Functions as Utils;
 class VideoPlayer
 {
     protected $post_type = 'videoplayer';
-    protected $taxonomy = 'html5_video_tag';
     private static $_instance = null;
 
     public function __construct()
@@ -72,7 +71,6 @@ class VideoPlayer
                 ),
                 'public' => false,
                 'show_ui' => true,
-                'menu_position' => 14,
                 'menu_icon' => H5VP_PLUGIN_DIR . 'admin/img/logo.svg',
                 'has_archive' => false,
                 'hierarchical' => false,
@@ -80,8 +78,11 @@ class VideoPlayer
                 'rewrite' => false,
                 'show_in_rest' => true,
                 'supports' => array('title', 'editor'),
-                'template' => [['html5-player/parent']],
-                'template_lock' => 'all',
+                // A new player starts with the player block. The post is not
+                // locked, so other blocks can be added too; only the player
+                // block itself cannot be removed by mistake. [html5_video id]
+                // renders only the player block.
+                'template' => [['html5-player/parent', ['lock' => ['remove' => true]]]],
             )
         );
     }
@@ -102,7 +103,7 @@ class VideoPlayer
     public function forceGutenberg($use, $post)
     {
         if ($this->post_type === $post->post_type) {
-            $isGutenberg = get_post_meta($post->ID, 'isGutenberg', true);
+            $isGutenberg = h5vp_is_block_player($post->ID);
             $gutenberg = get_option('h5vp_option', ['h5vp_gutenberg_enable' => true]);
             if (isset($gutenberg['h5vp_gutenberg_enable'])) {
                 $gutenberg = (bool) $gutenberg['h5vp_gutenberg_enable'];
@@ -112,7 +113,7 @@ class VideoPlayer
 
             if ($gutenberg) {
                 if ($post->post_status == 'auto-draft') {
-                    update_post_meta($post->ID, 'isGutenberg', true);
+                    h5vp_mark_block_player($post->ID);
                     return true;
                 }
                 if ($isGutenberg) {
@@ -167,15 +168,11 @@ class VideoPlayer
     public function postTypeColumns($columns)
     {
 
+        // The date column moves to the end; its translated label is kept.
+        $date = isset($columns['date']) ? $columns['date'] : __('Date', 'html5-video-player');
         unset($columns['date']);
-        $columns['shortcode'] = 'Shortcode';
-        $option = h5vp_get_option('h5vp_option');
-        if ($option('h5vp_import_export_enable', false)) {
-            $columns['export'] = 'Export/Import';
-        }
-        $columns['shortcode_deprecated'] = 'Shortcode Deprecated';
-        // $columns['total_viewes'] = 'Total Viewes ( Deprecated )';
-        $columns['date'] = 'Date';
+        $columns['shortcode'] = __('Shortcode', 'html5-video-player');
+        $columns['date'] = $date;
         return $columns;
     }
 
@@ -183,35 +180,14 @@ class VideoPlayer
     {
         $shortcode = [
             'shortcode' => '[html5_video id=' . esc_attr($post_id) . ']',
-            'shortcode_deprecated' => '[video id=' . esc_attr($post_id) . ']',
         ];
         switch ($column_name) {
             case 'shortcode':
                 echo '<div class="h5vp_front_shortcode"><button class="button button-primary h5vp_shortcode_copy_btn" data-clipboard-text="' . esc_attr($shortcode['shortcode']) . '">' . esc_attr($shortcode['shortcode']) . '</button> <svg class="h5vp_shortcode_copy_btn" data-clipboard-text="' . esc_attr($shortcode['shortcode']) . '" data-type="icon" width="22px" height="22px" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"> <path d="M8 4V16C8 17.1046 8.89543 18 10 18L18 18C19.1046 18 20 17.1046 20 16V7.24162C20 6.7034 19.7831 6.18789 19.3982 5.81161L16.0829 2.56999C15.7092 2.2046 15.2074 2 14.6847 2H10C8.89543 2 8 2.89543 8 4Z" stroke="#000000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/> <path d="M16 18V20C16 21.1046 15.1046 22 14 22H6C4.89543 22 4 21.1046 4 20V9C4 7.89543 4.89543 7 6 7H8" stroke="#000000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/> </svg><span class="htooltip">Copy To Clipboard</span> </div>';
                 break;
-            case 'shortcode_deprecated':
-                echo '<div class="h5vp_front_shortcode"><button class="button button-primary h5vp_shortcode_copy_btn" data-clipboard-text="' . esc_attr($shortcode['shortcode_deprecated']) . '">' . esc_attr($shortcode['shortcode_deprecated']) . '</button> <svg class="h5vp_shortcode_copy_btn" data-clipboard-text="' . esc_attr($shortcode['shortcode_deprecated']) . '" data-type="icon" width="22px" height="22px" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"> <path d="M8 4V16C8 17.1046 8.89543 18 10 18L18 18C19.1046 18 20 17.1046 20 16V7.24162C20 6.7034 19.7831 6.18789 19.3982 5.81161L16.0829 2.56999C15.7092 2.2046 15.2074 2 14.6847 2H10C8.89543 2 8 2.89543 8 4Z" stroke="#000000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/> <path d="M16 18V20C16 21.1046 15.1046 22 14 22H6C4.89543 22 4 21.1046 4 20V9C4 7.89543 4.89543 7 6 7H8" stroke="#000000" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/> </svg><span class="htooltip">Copy To Clipboard</span> </div>';
-                break;
-            case 'export':
-                echo '<button class="button button-primary h5vp_export_button" data-id=' . esc_attr($post_id) . '>Export</button> <button class="button button-primary h5vp_import_button" data-id=' . esc_attr($post_id) . '>Import</button>';
-                break;
             default:
                 false;
         }
-    }
-
-    public function allowedTypes($allowed_block_types, $post)
-    {
-        if ($post->post_type !== $this->post_type) {
-            return $allowed_block_types;
-        }
-
-        return [
-            'html5-player/parent',
-            'html5-player/video',
-            'html5-player/vimeo',
-            'html5-player/youtube'
-        ];
     }
 
     /**
@@ -235,7 +211,9 @@ class VideoPlayer
                 $source = get_post_meta($post_id, 'h5vp_video_link_youtube_vimeo', true);
             }
 
-            if (class_exists('\H5VP\Model\Video')) {
+            // Block-editor players keep their video in the post content, not in these meta fields:
+            // no empty row is added for them.
+            if (!empty($source) && class_exists('\H5VP\Model\Video')) {
                 $video = new \H5VP\Model\Video();
                 $video->create([
                     'src' => esc_url($source),

@@ -7,15 +7,6 @@ if (!defined('ABSPATH')) {
 }
 
 /**
- * The Pro build of this plugin ships its own H5VP\Elementor\H5VPSelectFile.
- * Both files are pulled in with require_once against different paths, so PHP
- * would hit a fatal "cannot redeclare" if the two ever loaded in one request.
- */
-if (class_exists(__NAMESPACE__ . '\H5VPSelectFile')) {
-	return;
-}
-
-/**
  * FileSelect control.
  *
  * A control for selecting any type of file (video sources, posters, .vtt

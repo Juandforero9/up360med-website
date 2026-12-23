@@ -14,6 +14,8 @@ class Shortcodes
   public function __construct()
   {
     add_shortcode('video_player', [$this, 'video_player'], 10, 2);
+    // Prefixed name of the same shortcode; [video_player] stays for the content that already uses it.
+    add_shortcode('h5vp_video_player', [$this, 'video_player'], 10, 2);
     add_shortcode('html5_video', [$this, 'html5_video'], 10, 2);
   }
 
@@ -28,7 +30,7 @@ class Shortcodes
       return '';
     }
 
-    $isGutenberg = get_post_meta($id, 'isGutenberg', true);
+    $isGutenberg = h5vp_is_block_player($id);
 
     if (post_password_required($post)) {
       return get_the_password_form($post);
@@ -37,7 +39,7 @@ class Shortcodes
       case 'publish':
         return $this->video_player_shortcode_content($post, $isGutenberg);
       case 'private':
-        if (current_user_can('read_private_posts')) {
+        if (current_user_can('read_post', $post->ID)) {
           return $this->video_player_shortcode_content($post, $isGutenberg);
         }
         return '';
@@ -56,9 +58,12 @@ class Shortcodes
   public function video_player_shortcode_content($post, $isGutenberg)
   {
     if ($isGutenberg) {
-      $blocks = parse_blocks($post->post_content);
-      if (isset($blocks[0])) {
-        return render_block($blocks[0]);
+      // The player post is no longer locked to one block, so render only
+      // this plugin's own player block (the first one), never other blocks.
+      foreach (parse_blocks($post->post_content) as $block) {
+        if (!empty($block['blockName']) && strpos($block['blockName'], 'html5-player/') === 0) {
+          return render_block($block);
+        }
       }
       return null;
     }
@@ -93,6 +98,10 @@ class Shortcodes
       'muted' => false,
       'width' => null,
       'preload' => null,
+      'default_volume' => null,
+      'ratio' => null,
+      'aspect_ratio' => null,
+      'fit' => null,
       'ios_native' => 'true',
       'playsinline' => null,
       'controls' => null,

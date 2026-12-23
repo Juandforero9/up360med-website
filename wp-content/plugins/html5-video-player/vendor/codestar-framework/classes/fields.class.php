@@ -272,7 +272,8 @@ if ( ! class_exists( 'CSF_Fields' ) ) {
 
       // Array search by "term"
       if ( ! empty( $term ) && ! empty( $options ) && ! empty( $array_search ) ) {
-        $options = preg_grep( '/'. $term .'/i', $options );
+        // bPlugins change: the search text is matched as plain text, not as a regular expression.
+        $options = preg_grep( '/'. preg_quote( $term, '/' ) .'/i', $options );
       }
 
       // Make multidimensional array for ajax search

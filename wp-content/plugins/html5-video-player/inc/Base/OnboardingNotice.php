@@ -82,29 +82,11 @@ class OnboardingNotice
     }
 
     /**
-     * Inline script that catches the core "X" dismiss click and reports it
-     * back so the notice does not return on the next page load.
+     * Enqueue the shared script that catches the core "X" dismiss click and
+     * reports it back so the notice does not return on the next page load.
      */
     private function print_dismiss_script()
     {
-        ?>
-        <script>
-            (function () {
-                var notice = document.querySelector('[data-h5vp-notice="<?php echo esc_js(self::DISMISS_ACTION); ?>"]');
-                if (!notice) {
-                    return;
-                }
-                notice.addEventListener('click', function (event) {
-                    if (!event.target.closest('.notice-dismiss')) {
-                        return;
-                    }
-                    var data = new FormData();
-                    data.append('action', notice.getAttribute('data-h5vp-notice'));
-                    data.append('nonce', notice.getAttribute('data-h5vp-nonce'));
-                    fetch(window.ajaxurl, { method: 'POST', body: data, credentials: 'same-origin', keepalive: true });
-                });
-            })();
-        </script>
-        <?php
+        wp_enqueue_script('h5vp-notice-dismiss', H5VP_PLUGIN_DIR . 'admin/js/notice-dismiss.js', [], H5VP_VER, true);
     }
 }

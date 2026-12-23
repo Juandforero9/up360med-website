@@ -2,14 +2,14 @@
 # This file is distributed under the GPL v2 or later.
 msgid ""
 msgstr ""
-"Project-Id-Version: HTML5 Video Player – embed fast, responsive videos with ease 2.13.0\n"
+"Project-Id-Version: HTML5 Video Player – embed fast, responsive videos with ease 2.15.1\n"
 "Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/html5-video-player\n"
 "Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
 "Language-Team: LANGUAGE <LL@li.org>\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"POT-Creation-Date: 2026-08-22T05:53:39+00:00\n"
+"POT-Creation-Date: 2026-12-20T10:53:56+00:00\n"
 "PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
 "X-Generator: WP-CLI 2.12.0\n"
 "X-Domain: html5-video-player\n"
@@ -39,6 +39,38 @@ msgstr ""
 msgid "http://bplugins.com"
 msgstr ""
 
+#: blocks.php:134
+msgid "This video can't be played right now."
+msgstr ""
+
+#: blocks.php:135
+msgid "This video can't be played."
+msgstr ""
+
+#: blocks.php:136
+msgid "The file was not found, is blocked, or is in a format this browser can't play."
+msgstr ""
+
+#: blocks.php:137
+msgid "The video link starts with http:// but this page is https://, so the browser blocked it. Use an https:// link."
+msgstr ""
+
+#: blocks.php:138
+msgid "This file format (for example .mov or HEVC) is not supported by most browsers. Convert it to MP4 (H.264)."
+msgstr ""
+
+#: blocks.php:139
+msgid "The connection was lost while the video was loading."
+msgstr ""
+
+#: blocks.php:140
+msgid "The video file is damaged or uses a codec this browser can't play."
+msgstr ""
+
+#: build/blocks/playlist/render.php:148
+msgid "Playlist Videos"
+msgstr ""
+
 #: inc/admin.php:86
 #: inc/admin.php:87
 msgid "Demo & Help"
@@ -51,27 +83,31 @@ msgid "Guided Setup"
 msgstr ""
 
 #. translators: 1: removed shortcode, 2: replacement shortcode.
-#: inc/Base/AdminNotice.php:44
+#: inc/Base/AdminNotice.php:55
 #, php-format
-msgid "HTML5 Video Player: the %1$s shortcode has been removed. Please use %2$s instead."
+msgid "HTML5 Video Player: the plugin's old %1$s shortcode has been removed (WordPress's own [video] shortcode is not affected). Please use %2$s instead."
 msgstr ""
 
-#: inc/Base/GlobalChanges.php:46
+#: inc/Base/GlobalChanges.php:41
+msgid "Save"
+msgstr ""
+
+#: inc/Base/GlobalChanges.php:48
 msgid "Updated "
 msgstr ""
 
-#: inc/Base/GlobalChanges.php:71
+#: inc/Base/GlobalChanges.php:73
 #: inc/Field/VideoPlayer.php:37
 #: build/blocks/audio/index.js:1
-#: build/blocks/blocks.js:2
+#: build/blocks/blocks.js:1
 msgid "Media"
 msgstr ""
 
-#: inc/Base/GlobalChanges.php:88
+#: inc/Base/GlobalChanges.php:95
 msgid "Insert Html5 Video Player"
 msgstr ""
 
-#: inc/Base/GlobalChanges.php:90
+#: inc/Base/GlobalChanges.php:97
 msgid "Html5 video player"
 msgstr ""
 
@@ -83,216 +119,381 @@ msgstr ""
 msgid "Start Guided Setup"
 msgstr ""
 
-#: inc/elementor-custom-control/b-select-file.php:108
+#: inc/elementor-custom-control/b-select-file.php:99
 msgid "No file selected"
 msgstr ""
 
-#: inc/elementor-custom-control/b-select-file.php:115
-#: inc/elementor-custom-control/b-select-file.php:116
+#: inc/elementor-custom-control/b-select-file.php:106
+#: inc/elementor-custom-control/b-select-file.php:107
 msgid "Choose File"
 msgstr ""
 
-#: inc/elementor-custom-control/b-select-file.php:116
+#: inc/elementor-custom-control/b-select-file.php:107
 msgid "Replace"
 msgstr ""
 
-#: inc/elementor-custom-control/b-select-file.php:119
-#: inc/elementor-custom-control/b-select-file.php:120
+#: inc/elementor-custom-control/b-select-file.php:110
+#: inc/elementor-custom-control/b-select-file.php:111
+#: build/blocks/playlist/index.js:1
 msgid "Remove"
 msgstr ""
 
-#: inc/Elementor/VideoPlayer.php:52
+#: inc/Elementor/VideoLibrary.php:27
+msgid "HTML5 Video Library"
+msgstr ""
+
+#: inc/Elementor/VideoLibrary.php:50
+#: build/blocks/video-library.js:1
+msgid "Video Library"
+msgstr ""
+
+#: inc/Elementor/VideoLibrary.php:55
+#: build/blocks/video-library.js:1
+msgid "— Choose a category —"
+msgstr ""
+
+#: inc/Elementor/VideoLibrary.php:66
+#: build/blocks/video-library.js:1
+msgid "Video category"
+msgstr ""
+
+#: inc/Elementor/VideoLibrary.php:67
+#: build/blocks/video-library.js:1
+msgid "Sort players into categories in Html5 Video Player > Video Categories."
+msgstr ""
+
+#: inc/Elementor/VideoLibrary.php:75
+#: build/blocks/video-library.js:1
+msgid "Grid"
+msgstr ""
+
+#: inc/Elementor/VideoLibrary.php:76
+#: build/blocks/video-library.js:1
+msgid "List"
+msgstr ""
+
+#: inc/Elementor/VideoLibrary.php:87
+#: inc/Services/QuickPlayerLayout.php:51
+#: build/blocks/video-library.js:1
+msgid "Layout"
+msgstr ""
+
+#: inc/Elementor/VideoLibrary.php:97
+#: build/blocks/video-library.js:1
+msgid "Columns"
+msgstr ""
+
+#: inc/Elementor/VideoLibrary.php:110
+msgid "How many videos"
+msgstr ""
+
+#: inc/Elementor/VideoLibrary.php:122
+#: build/blocks/video-library.js:1
+msgid "Order by"
+msgstr ""
+
+#: inc/Elementor/VideoLibrary.php:126
+#: inc/PostType/VideoPlayer.php:172
+#: build/blocks/video-library.js:1
+msgid "Date"
+msgstr ""
+
+#: inc/Elementor/VideoLibrary.php:127
+#: build/blocks/playlist/index.js:1
+#: build/blocks/video-library.js:1
+msgid "Title"
+msgstr ""
+
+#: inc/Elementor/VideoLibrary.php:128
+#: build/blocks/video-library.js:1
+msgid "Random"
+msgstr ""
+
+#: inc/Elementor/VideoLibrary.php:136
+#: build/blocks/video-library.js:1
+msgid "Order"
+msgstr ""
+
+#: inc/Elementor/VideoLibrary.php:140
+msgid "Newest first"
+msgstr ""
+
+#: inc/Elementor/VideoLibrary.php:141
+msgid "Oldest first"
+msgstr ""
+
+#: inc/Elementor/VideoLibrary.php:150
+#: build/blocks/video-library.js:1
+msgid "Show titles"
+msgstr ""
+
+#: inc/Elementor/VideoLibrary.php:152
+#: inc/Elementor/VideoPlayer.php:240
+#: inc/Elementor/VideoPlayer.php:253
+#: inc/Elementor/VideoPlayer.php:266
+#: inc/Elementor/VideoPlayer.php:280
+#: inc/Elementor/VideoPlayer.php:296
+#: inc/Elementor/VideoPlayer.php:309
+#: inc/Field/QuickPlayer.php:65
+msgid "Yes"
+msgstr ""
+
+#: inc/Elementor/VideoLibrary.php:153
+#: inc/Elementor/VideoPlayer.php:241
+#: inc/Elementor/VideoPlayer.php:254
+#: inc/Elementor/VideoPlayer.php:267
+#: inc/Elementor/VideoPlayer.php:281
+#: inc/Elementor/VideoPlayer.php:297
+#: inc/Elementor/VideoPlayer.php:310
+#: inc/Field/QuickPlayer.php:64
+msgid "No"
+msgstr ""
+
+#: inc/Elementor/VideoPlayer.php:49
 msgid "HTML5 Video Player"
 msgstr ""
 
-#: inc/Elementor/VideoPlayer.php:127
-#: inc/Elementor/VideoPlayer.php:499
-#: build/blocks/blocks.js:2
+#: inc/Elementor/VideoPlayer.php:124
+#: inc/Elementor/VideoPlayer.php:542
+#: build/blocks/blocks.js:1
 msgid "Settings"
 msgstr ""
 
-#: inc/Elementor/VideoPlayer.php:135
-#: build/blocks/blocks.js:2
+#: inc/Elementor/VideoPlayer.php:132
+#: build/blocks/blocks.js:1
 #: build/blocks/playlist/index.js:1
 msgid "Video Source"
 msgstr ""
 
-#: inc/Elementor/VideoPlayer.php:139
+#: inc/Elementor/VideoPlayer.php:136
 msgid "Library or CDN Source"
 msgstr ""
 
-#: inc/Elementor/VideoPlayer.php:143
+#: inc/Elementor/VideoPlayer.php:140
 msgid "Select video source"
 msgstr ""
 
-#: inc/Elementor/VideoPlayer.php:150
+#: inc/Elementor/VideoPlayer.php:147
 msgid "Select Video"
 msgstr ""
 
-#: inc/Elementor/VideoPlayer.php:153
-#: build/blocks/blocks.js:2
+#: inc/Elementor/VideoPlayer.php:150
+#: build/blocks/blocks.js:1
 msgid "Paste Video or HLS (.m3u8) URL"
 msgstr ""
 
-#: inc/Elementor/VideoPlayer.php:154
+#: inc/Elementor/VideoPlayer.php:151
 msgid "Select a video file or paste an MP4, WebM, or HLS (.m3u8) stream URL."
 msgstr ""
 
-#: inc/Elementor/VideoPlayer.php:164
+#: inc/Elementor/VideoPlayer.php:161
 msgid "video id or url"
 msgstr ""
 
-#: inc/Elementor/VideoPlayer.php:178
+#: inc/Elementor/VideoPlayer.php:175
 msgid "Select Poster"
 msgstr ""
 
-#: inc/Elementor/VideoPlayer.php:181
+#: inc/Elementor/VideoPlayer.php:178
 msgid "Paste Poster URL"
 msgstr ""
 
-#: inc/Elementor/VideoPlayer.php:188
-#: build/blocks/blocks.js:2
+#: inc/Elementor/VideoPlayer.php:185
+#: build/blocks/blocks.js:1
 msgid "Width"
 msgstr ""
 
-#: inc/Elementor/VideoPlayer.php:213
-#: inc/Field/QuickPlayer.php:71
-#: inc/Field/VideoPlayer.php:241
+#: inc/Elementor/VideoPlayer.php:210
+#: inc/Field/QuickPlayer.php:85
+#: inc/Field/VideoPlayer.php:263
 msgid "Alignment"
 msgstr ""
 
-#: inc/Elementor/VideoPlayer.php:217
-#: inc/Field/QuickPlayer.php:75
-#: inc/Field/VideoPlayer.php:244
+#: inc/Elementor/VideoPlayer.php:214
+#: inc/Field/QuickPlayer.php:89
+#: inc/Field/VideoPlayer.php:266
 msgid "Left"
 msgstr ""
 
-#: inc/Elementor/VideoPlayer.php:221
-#: inc/Field/QuickPlayer.php:76
-#: inc/Field/VideoPlayer.php:245
+#: inc/Elementor/VideoPlayer.php:218
+#: inc/Field/QuickPlayer.php:90
+#: inc/Field/VideoPlayer.php:267
 msgid "Center"
 msgstr ""
 
-#: inc/Elementor/VideoPlayer.php:225
-#: inc/Field/QuickPlayer.php:77
-#: inc/Field/VideoPlayer.php:246
+#: inc/Elementor/VideoPlayer.php:222
+#: inc/Field/QuickPlayer.php:91
+#: inc/Field/VideoPlayer.php:268
 msgid "Right"
 msgstr ""
 
-#: inc/Elementor/VideoPlayer.php:241
+#: inc/Elementor/VideoPlayer.php:238
 #: build/blocks/audio/index.js:1
-#: build/blocks/blocks.js:2
+#: build/blocks/blocks.js:1
 msgid "Autoplay"
 msgstr ""
 
-#: inc/Elementor/VideoPlayer.php:243
-#: inc/Elementor/VideoPlayer.php:256
-#: inc/Elementor/VideoPlayer.php:269
-#: inc/Elementor/VideoPlayer.php:283
-#: inc/Elementor/VideoPlayer.php:299
-#: inc/Elementor/VideoPlayer.php:312
-msgid "Yes"
-msgstr ""
-
-#: inc/Elementor/VideoPlayer.php:244
-#: inc/Elementor/VideoPlayer.php:257
-#: inc/Elementor/VideoPlayer.php:270
-#: inc/Elementor/VideoPlayer.php:284
-#: inc/Elementor/VideoPlayer.php:300
-#: inc/Elementor/VideoPlayer.php:313
-msgid "No"
-msgstr ""
-
-#: inc/Elementor/VideoPlayer.php:254
-#: build/blocks/blocks.js:2
+#: inc/Elementor/VideoPlayer.php:251
+#: build/blocks/blocks.js:1
 msgid "Muted"
 msgstr ""
 
-#: inc/Elementor/VideoPlayer.php:267
-#: build/blocks/blocks.js:2
+#: inc/Elementor/VideoPlayer.php:264
+#: build/blocks/blocks.js:1
 msgid "Repeat"
 msgstr ""
 
-#: inc/Elementor/VideoPlayer.php:281
-#: build/blocks/blocks.js:2
+#: inc/Elementor/VideoPlayer.php:278
+#: build/blocks/blocks.js:1
 msgid "Reset On End"
 msgstr ""
 
-#: inc/Elementor/VideoPlayer.php:297
-#: build/blocks/blocks.js:2
+#: inc/Elementor/VideoPlayer.php:294
+#: build/blocks/blocks.js:1
 msgid "Auto Hide Control"
 msgstr ""
 
-#: inc/Elementor/VideoPlayer.php:310
+#: inc/Elementor/VideoPlayer.php:307
 msgid "Allow Inline Playback on iOS"
 msgstr ""
 
-#: inc/Elementor/VideoPlayer.php:323
-#: build/blocks/audio/index.js:1
-#: build/blocks/blocks.js:2
-msgid "Preload"
+#: inc/Elementor/VideoPlayer.php:320
+#: build/blocks/blocks.js:1
+msgid "Default Volume (%)"
 msgstr ""
 
-#: inc/Elementor/VideoPlayer.php:327
-msgid "Auto - Browser should load the entire file when the page loads."
+#: inc/Elementor/VideoPlayer.php:321
+#: inc/Field/VideoPlayer.php:229
+msgid "The volume the video starts at (0-100). Leave empty for the default. If Muted is on, the video stays muted."
 msgstr ""
 
-#: inc/Elementor/VideoPlayer.php:328
-msgid "Metadata - Browser should load only meatadata when the page loads."
+#: inc/Elementor/VideoPlayer.php:333
+msgid "Video Ratio"
 msgstr ""
 
-#: inc/Elementor/VideoPlayer.php:329
-msgid "None - Browser should NOT load the file when the page loads."
+#: inc/Elementor/VideoPlayer.php:334
+msgid "The shape of the player frame. Default keeps the shape the player always had. Pick a ratio to give Video Fit something to crop."
+msgstr ""
+
+#: inc/Elementor/VideoPlayer.php:338
+#: inc/Field/QuickPlayer.php:88
+#: inc/Field/VideoPlayer.php:265
+msgid "Default"
+msgstr ""
+
+#: inc/Elementor/VideoPlayer.php:339
+msgid "Square (1:1)"
+msgstr ""
+
+#: inc/Elementor/VideoPlayer.php:340
+msgid "Standard (4:3)"
+msgstr ""
+
+#: inc/Elementor/VideoPlayer.php:341
+msgid "Widescreen (16:9)"
+msgstr ""
+
+#: inc/Elementor/VideoPlayer.php:342
+msgid "Panoramic (21:9)"
+msgstr ""
+
+#: inc/Elementor/VideoPlayer.php:343
+msgid "Portrait (3:4)"
 msgstr ""
 
 #: inc/Elementor/VideoPlayer.php:344
-#: build/blocks/blocks.js:2
-msgid "Subtitle / Caption"
+msgid "Tall (9:16)"
 msgstr ""
 
 #: inc/Elementor/VideoPlayer.php:352
-#: build/blocks/blocks.js:2
-msgid "Language Label & Code"
+#: inc/Field/VideoPlayer.php:212
+#: build/blocks/blocks.js:1
+msgid "Video Fit"
 msgstr ""
 
-#: inc/Elementor/VideoPlayer.php:356
-msgid "Format: Label/code (e.g. English/en)"
+#: inc/Elementor/VideoPlayer.php:353
+msgid "Fill covers the whole frame and crops the edges instead of showing black bars."
 msgstr ""
 
-#: inc/Elementor/VideoPlayer.php:363
-#: build/blocks/blocks.js:2
-msgid "Caption File (.vtt)"
+#: inc/Elementor/VideoPlayer.php:357
+#: inc/Field/VideoPlayer.php:214
+#: build/blocks/blocks.js:1
+msgid "Fit (show the whole video)"
 msgstr ""
 
-#: inc/Elementor/VideoPlayer.php:365
-msgid "Paste .vtt URL or upload"
+#: inc/Elementor/VideoPlayer.php:358
+#: inc/Field/VideoPlayer.php:215
+#: build/blocks/blocks.js:1
+msgid "Fill (crop to the frame)"
 msgstr ""
 
 #: inc/Elementor/VideoPlayer.php:366
+#: build/blocks/audio/index.js:1
+#: build/blocks/blocks.js:1
+msgid "Preload"
+msgstr ""
+
+#: inc/Elementor/VideoPlayer.php:370
+msgid "Auto - Browser should load the entire file when the page loads."
+msgstr ""
+
+#: inc/Elementor/VideoPlayer.php:371
+msgid "Metadata - Browser should load only meatadata when the page loads."
+msgstr ""
+
+#: inc/Elementor/VideoPlayer.php:372
+msgid "None - Browser should NOT load the file when the page loads."
+msgstr ""
+
+#: inc/Elementor/VideoPlayer.php:387
+#: build/blocks/blocks.js:1
+msgid "Subtitle / Caption"
+msgstr ""
+
+#: inc/Elementor/VideoPlayer.php:395
+#: build/blocks/blocks.js:1
+msgid "Language Label & Code"
+msgstr ""
+
+#: inc/Elementor/VideoPlayer.php:399
+msgid "Format: Label/code (e.g. English/en)"
+msgstr ""
+
+#: inc/Elementor/VideoPlayer.php:406
+#: build/blocks/blocks.js:1
+msgid "Caption File (.vtt)"
+msgstr ""
+
+#: inc/Elementor/VideoPlayer.php:408
+msgid "Paste .vtt URL or upload"
+msgstr ""
+
+#: inc/Elementor/VideoPlayer.php:409
 msgid "Upload a .vtt subtitle file or paste an external .vtt link."
 msgstr ""
 
-#: inc/Elementor/VideoPlayer.php:375
+#: inc/Elementor/VideoPlayer.php:418
 #: inc/Field/VideoPlayer.php:123
+#: inc/Services/QuickPlayerLayout.php:52
 #: build/blocks/audio/index.js:1
 msgid "Controls"
 msgstr ""
 
-#: inc/Elementor/VideoPlayer.php:383
+#: inc/Elementor/VideoPlayer.php:426
 msgid "Large Play"
 msgstr ""
 
-#: inc/Elementor/VideoPlayer.php:394
+#: inc/Elementor/VideoPlayer.php:437
 #: inc/Field/VideoPlayer.php:127
 msgid "Restart"
 msgstr ""
 
-#: inc/Elementor/VideoPlayer.php:404
+#: inc/Elementor/VideoPlayer.php:447
 #: inc/Field/VideoPlayer.php:128
 msgid "Rewind"
 msgstr ""
 
-#: inc/Elementor/VideoPlayer.php:415
+#: inc/Elementor/VideoPlayer.php:458
 #: inc/Field/VideoPlayer.php:129
 #: build/blocks/audio/index.js:1
 #: build/blocks/audio/view.js:1
@@ -300,81 +501,100 @@ msgstr ""
 msgid "Play"
 msgstr ""
 
-#: inc/Elementor/VideoPlayer.php:426
+#: inc/Elementor/VideoPlayer.php:469
 msgid "Fast Forward"
 msgstr ""
 
-#: inc/Elementor/VideoPlayer.php:438
+#: inc/Elementor/VideoPlayer.php:481
 #: inc/Field/VideoPlayer.php:131
 msgid "Progressbar"
 msgstr ""
 
-#: inc/Elementor/VideoPlayer.php:449
+#: inc/Elementor/VideoPlayer.php:492
 #: inc/Field/VideoPlayer.php:133
 msgid "Current Time"
 msgstr ""
 
-#: inc/Elementor/VideoPlayer.php:459
+#: inc/Elementor/VideoPlayer.php:502
 #: inc/Field/VideoPlayer.php:132
 msgid "Duration"
 msgstr ""
 
-#: inc/Elementor/VideoPlayer.php:469
+#: inc/Elementor/VideoPlayer.php:512
 msgid "Mute"
 msgstr ""
 
-#: inc/Elementor/VideoPlayer.php:479
+#: inc/Elementor/VideoPlayer.php:522
 #: build/blocks/audio/index.js:1
 #: build/blocks/audio/view.js:1
 msgid "Volume"
 msgstr ""
 
-#: inc/Elementor/VideoPlayer.php:489
+#: inc/Elementor/VideoPlayer.php:532
 #: inc/Field/VideoPlayer.php:136
 msgid "Captions"
 msgstr ""
 
-#: inc/Elementor/VideoPlayer.php:511
+#: inc/Elementor/VideoPlayer.php:554
 #: inc/Field/VideoPlayer.php:138
 msgid "PIP"
 msgstr ""
 
-#: inc/Elementor/VideoPlayer.php:521
+#: inc/Elementor/VideoPlayer.php:564
 msgid "Air Play"
 msgstr ""
 
-#: inc/Elementor/VideoPlayer.php:531
+#: inc/Elementor/VideoPlayer.php:574
 msgid "Full Screen"
 msgstr ""
 
-#: inc/Elementor/VideoPlayer.php:541
-msgid "Downlaod"
+#: inc/Elementor/VideoPlayer.php:584
+#: build/blocks/audio/index.js:1
+#: build/blocks/audio/view.js:1
+msgid "Download"
 msgstr ""
 
-#: inc/Elementor/VideoPlayer.php:694
+#: inc/Elementor/VideoPlayer.php:771
 msgid "Select a video to preview the player."
 msgstr ""
 
-#: inc/Field/QuickPlayer.php:74
-#: inc/Field/VideoPlayer.php:243
-msgid "Default"
+#: inc/Field/QuickPlayer.php:56
+msgid "Convert YouTube & Vimeo embeds"
 msgstr ""
 
-#: inc/Field/QuickPlayer.php:79
-msgid "Position the player inside its container. Only visible once the player width is narrower than the container. Override a single shortcode with align=\"center\", or opt one out of this default with align=\"none\"."
+#: inc/Field/QuickPlayer.php:57
+msgid "Show WordPress YouTube and Vimeo embeds in this player (front end only)."
+msgstr ""
+
+#: inc/Field/QuickPlayer.php:59
+msgid "Add to one Embed block to convert it, even when this switch is off."
+msgstr ""
+
+#: inc/Field/QuickPlayer.php:60
+msgid "Add to one Embed block to keep it as WordPress shows it, even when this switch is on."
+msgstr ""
+
+#: inc/Field/QuickPlayer.php:61
+msgid "Where: select the Embed block, then Advanced, then Additional CSS class(es)."
+msgstr ""
+
+#: inc/Field/QuickPlayer.php:93
+#: inc/Field/VideoPlayer.php:270
+msgid "Where the player sits in its container (visible once the player width is narrower). Per shortcode: align=center, or align=none to opt out."
 msgstr ""
 
 #: inc/Field/Settings.php:44
-msgid "Shortcode/Player"
+#: build/blocks/audio/index.js:1
+msgid "General"
 msgstr ""
 
 #: inc/Field/Settings.php:48
-#: build/onboarding.js:1
+#: build/onboarding.js:6
 msgid "Use the block editor for new players"
 msgstr ""
 
 #: inc/Field/Settings.php:50
-msgid "When enabled, Add New Player opens in the Gutenberg block editor instead of the classic screen. Which editor a player uses is recorded when it is created, so changing this only affects players you add from now on."
+msgid "Add New Player opens in the block editor instead of the classic screen. It applies to players you add from now on, not to existing ones."
 msgstr ""
 
 #: inc/Field/Settings.php:56
@@ -462,16 +682,16 @@ msgid "Fullscreen"
 msgstr ""
 
 #: inc/Field/VideoPlayer.php:144
-msgid "download,pip controls will not work for youtube and vimeo"
+msgid "download & pip controls will not work for youtube and vimeo"
 msgstr ""
 
 #: inc/Field/VideoPlayer.php:150
-#: build/blocks/blocks.js:2
+#: build/blocks/blocks.js:1
 msgid "Automatically replay the video from the beginning after it ends."
 msgstr ""
 
 #: inc/Field/VideoPlayer.php:161
-#: build/blocks/blocks.js:2
+#: build/blocks/blocks.js:1
 msgid "Start the video with sound turned off by default."
 msgstr ""
 
@@ -480,96 +700,649 @@ msgid "Video should be muted or have user interaction if you want to play in aut
 msgstr ""
 
 #: inc/Field/VideoPlayer.php:177
-#: build/blocks/blocks.js:2
+#: build/blocks/blocks.js:1
 msgid "Hide video controls automatically after 2s of no mouse or focus movement"
 msgstr ""
 
 #: inc/Field/VideoPlayer.php:184
-#: build/blocks/blocks.js:2
+#: build/blocks/blocks.js:1
 msgid "Allow inline playback on iOS. Note this has no effect on iPadOS."
 msgstr ""
 
 #: inc/Field/VideoPlayer.php:196
-#: build/blocks/blocks.js:2
+#: build/blocks/blocks.js:1
 msgid "Control how much of the video is loaded before playback. Options affect loading speed and bandwidth usage."
 msgstr ""
 
 #: inc/Field/VideoPlayer.php:206
-#: build/blocks/blocks.js:2
+#: build/blocks/blocks.js:1
 msgid "Select the width-to-height ratio used to display the video."
 msgstr ""
 
-#: inc/Field/VideoPlayer.php:213
+#: inc/Field/VideoPlayer.php:218
+msgid "Fill covers the whole frame and crops the edges instead of showing black bars. It needs a fixed Ratio above."
+msgstr ""
+
+#: inc/Field/VideoPlayer.php:223
+msgid "Default Volume"
+msgstr ""
+
+#: inc/Field/VideoPlayer.php:235
 msgid "Select the speed options."
 msgstr ""
 
-#: inc/Field/VideoPlayer.php:248
-msgid "Position the player inside its container. Only visible once the player width is narrower than the container — a full width player has nowhere to move."
+#: inc/functions.php:31
+msgid "New"
 msgstr ""
 
-#: inc/PostType/VideoPlayer.php:62
+#: inc/functions.php:853
+msgid "Play video"
+msgstr ""
+
+#: inc/functions.php:959
+msgid "Open this player under Html5 Video Player → All Players and add a video in the Source URL field of the Media tab."
+msgstr ""
+
+#: inc/functions.php:960
+msgid "Add a video in the Source URL field of this block or widget's settings."
+msgstr ""
+
+#: inc/functions.php:966
+msgid "No video to play yet"
+msgstr ""
+
+#: inc/functions.php:968
+msgid "Only you and other site editors can see this message."
+msgstr ""
+
+#: inc/PostType/VideoPlayer.php:61
 msgid "Html5 Video Player"
 msgstr ""
 
-#: inc/PostType/VideoPlayer.php:63
-#: build/blocks/blocks.js:2
+#: inc/PostType/VideoPlayer.php:62
+#: build/blocks/blocks.js:1
 msgid "Video Player"
 msgstr ""
 
-#: inc/PostType/VideoPlayer.php:64
+#: inc/PostType/VideoPlayer.php:63
 msgid "Add New Player"
 msgstr ""
 
-#: inc/PostType/VideoPlayer.php:65
+#: inc/PostType/VideoPlayer.php:64
 msgid "Add New"
 msgstr ""
 
-#: inc/PostType/VideoPlayer.php:66
+#: inc/PostType/VideoPlayer.php:65
 msgid "Edit Player"
 msgstr ""
 
-#: inc/PostType/VideoPlayer.php:67
+#: inc/PostType/VideoPlayer.php:66
 msgid "New Player"
 msgstr ""
 
-#: inc/PostType/VideoPlayer.php:68
+#: inc/PostType/VideoPlayer.php:67
 msgid "View Player"
 msgstr ""
 
-#: inc/PostType/VideoPlayer.php:69
+#: inc/PostType/VideoPlayer.php:68
 msgid "All Players"
 msgstr ""
 
-#: inc/PostType/VideoPlayer.php:70
+#: inc/PostType/VideoPlayer.php:69
 msgid "Search Player"
 msgstr ""
 
-#: inc/PostType/VideoPlayer.php:71
+#: inc/PostType/VideoPlayer.php:70
 msgid "Sorry, we couldn't find the Player you are looking for."
 msgstr ""
 
-#: inc/PostType/VideoPlayer.php:322
+#: inc/PostType/VideoPlayer.php:174
+#: build/onboarding.js:6
+msgid "Shortcode"
+msgstr ""
+
+#: inc/PostType/VideoPlayer.php:300
 msgid "Copy and paste this shortcode into your posts, pages and widget"
 msgstr ""
 
+#: inc/Services/LivePreview.php:59
+msgid "Live Preview"
+msgstr ""
+
+#: inc/Services/LivePreview.php:68
+msgid "See the player at the width of a desktop, tablet or phone"
+msgstr ""
+
+#: inc/Services/LivePreview.php:68
+#: inc/Services/LivePreview.php:89
+#: inc/Services/LivePreview.php:92
+msgid "Device Preview"
+msgstr ""
+
+#: inc/Services/LivePreview.php:69
+#: inc/Services/LivePreview.php:99
+msgid "Refresh"
+msgstr ""
+
+#: inc/Services/LivePreview.php:72
+msgid "Player live preview"
+msgstr ""
+
+#: inc/Services/LivePreview.php:74
+msgid "This is how the player looks in this column. To see it on a tablet or a phone, click Device Preview."
+msgstr ""
+
+#: inc/Services/LivePreview.php:93
+msgid "Device"
+msgstr ""
+
+#: inc/Services/LivePreview.php:94
+msgid "Desktop"
+msgstr ""
+
+#: inc/Services/LivePreview.php:95
+msgid "Tablet"
+msgstr ""
+
+#: inc/Services/LivePreview.php:96
+msgid "Mobile"
+msgstr ""
+
+#: inc/Services/LivePreview.php:100
+#: build/onboarding.js:5
+msgid "Close"
+msgstr ""
+
+#: inc/Services/LivePreview.php:103
+msgid "Player preview on a device"
+msgstr ""
+
+#: inc/Services/LivePreview.php:105
+msgid "Your unsaved settings, as a visitor would see them at that width. Nothing is saved until you click Publish or Update."
+msgstr ""
+
+#: inc/Services/LivePreview.php:131
+msgid "Desktop: full width"
+msgstr ""
+
+#: inc/Services/LivePreview.php:132
+msgid "Tablet: 768px wide"
+msgstr ""
+
+#: inc/Services/LivePreview.php:133
+msgid "Mobile: 390px wide"
+msgstr ""
+
+#: inc/Services/LivePreview.php:134
+msgid "Updating preview…"
+msgstr ""
+
+#: inc/Services/LivePreview.php:135
+msgid "The preview could not be loaded. Click Refresh to try again."
+msgstr ""
+
+#: inc/Services/LivePreview.php:155
+msgid "Sorry, you are not allowed to preview this player."
+msgstr ""
+
+#: inc/Services/LivePreview.php:207
+msgid "Nothing to preview yet"
+msgstr ""
+
+#: inc/Services/LivePreview.php:208
+msgid "Add a video in Video Source or Source URL to see the player here."
+msgstr ""
+
+#: inc/Services/MetaboxSearch.php:40
+msgid "Search…"
+msgstr ""
+
+#: inc/Services/MetaboxSearch.php:40
+msgid "Search settings"
+msgstr ""
+
+#: inc/Services/ProNotice.php:45
+#: inc/Services/ProNotice.php:109
+msgid "Custom field source"
+msgstr ""
+
+#: inc/Services/ProNotice.php:45
+msgid "Play the video whose address is in a custom field (ACF or post meta)."
+msgstr ""
+
+#: inc/Services/ProNotice.php:46
+msgid "Cloud sources"
+msgstr ""
+
+#: inc/Services/ProNotice.php:46
+msgid "Pick videos from your Amazon S3 bucket with the file manager."
+msgstr ""
+
+#: inc/Services/ProNotice.php:47
+msgid "Video Quality Switcher"
+msgstr ""
+
+#: inc/Services/ProNotice.php:47
+msgid "Let viewers switch between several qualities (360p, 720p, 1080p)."
+msgstr ""
+
+#: inc/Services/ProNotice.php:48
+msgid "Subtitles"
+msgstr ""
+
+#: inc/Services/ProNotice.php:48
+msgid "Add several subtitle tracks, turn one on by default and choose the language shown on load."
+msgstr ""
+
+#: inc/Services/ProNotice.php:49
+msgid "Chapters / Markers"
+msgstr ""
+
+#: inc/Services/ProNotice.php:49
+msgid "Add chapter markers so viewers can jump through the video."
+msgstr ""
+
+#: inc/Services/ProNotice.php:50
+msgid "Custom Download URL"
+msgstr ""
+
+#: inc/Services/ProNotice.php:50
+msgid "Give the Download button its own link."
+msgstr ""
+
+#: inc/Services/ProNotice.php:53
+msgid "Seek Time & Start Time"
+msgstr ""
+
+#: inc/Services/ProNotice.php:53
+msgid "Set how far fast forward and rewind skip, and the second where the video starts."
+msgstr ""
+
+#: inc/Services/ProNotice.php:54
+msgid "Disable Pause"
+msgstr ""
+
+#: inc/Services/ProNotice.php:54
+msgid "Stop viewers from pausing the video."
+msgstr ""
+
+#: inc/Services/ProNotice.php:55
+msgid "Save State"
+msgstr ""
+
+#: inc/Services/ProNotice.php:55
+msgid "Resume playback where the viewer stopped."
+msgstr ""
+
+#: inc/Services/ProNotice.php:56
+msgid "Sticky Mode"
+msgstr ""
+
+#: inc/Services/ProNotice.php:56
+msgid "Keep the player on screen while the page scrolls."
+msgstr ""
+
+#: inc/Services/ProNotice.php:57
+msgid "Thumbnail on pause"
+msgstr ""
+
+#: inc/Services/ProNotice.php:57
+msgid "Show the thumbnail while the video is paused."
+msgstr ""
+
+#: inc/Services/ProNotice.php:58
+msgid "Google VAST Ads"
+msgstr ""
+
+#: inc/Services/ProNotice.php:58
+msgid "Show video ads from a VAST tag."
+msgstr ""
+
+#: inc/Services/ProNotice.php:59
+#: inc/Services/ProNotice.php:82
+#: inc/Services/ProNotice.php:113
+#: inc/Services/QuickPlayerLayout.php:134
+msgid "Hide YouTube UI"
+msgstr ""
+
+#: inc/Services/ProNotice.php:59
+#: inc/Services/ProNotice.php:82
+msgid "Hide the YouTube controls on YouTube videos."
+msgstr ""
+
+#: inc/Services/ProNotice.php:60
+msgid "Custom Play Button"
+msgstr ""
+
+#: inc/Services/ProNotice.php:60
+msgid "Start the player from a button of your own (CSS selector)."
+msgstr ""
+
+#: inc/Services/ProNotice.php:61
+msgid "Popup Player"
+msgstr ""
+
+#: inc/Services/ProNotice.php:61
+msgid "Open the player in a popup from a button."
+msgstr ""
+
+#: inc/Services/ProNotice.php:62
+#: inc/Services/ProNotice.php:110
+msgid "End Screen & Up next"
+msgstr ""
+
+#: inc/Services/ProNotice.php:62
+msgid "Show a message or the next videos when the video ends."
+msgstr ""
+
+#: inc/Services/ProNotice.php:63
+msgid "Password"
+msgstr ""
+
+#: inc/Services/ProNotice.php:63
+msgid "Protect a video with a password."
+msgstr ""
+
+#: inc/Services/ProNotice.php:64
+#: inc/Services/ProNotice.php:111
+msgid "Who Can See This Video"
+msgstr ""
+
+#: inc/Services/ProNotice.php:64
+msgid "Limit a video to logged-in users, roles or chosen users."
+msgstr ""
+
+#: inc/Services/ProNotice.php:65
+#: inc/Services/ProNotice.php:112
+msgid "Protect Stream Link"
+msgstr ""
+
+#: inc/Services/ProNotice.php:65
+msgid "Hide the real address of an HLS stream."
+msgstr ""
+
+#: inc/Services/ProNotice.php:66
+msgid "Email Capture"
+msgstr ""
+
+#: inc/Services/ProNotice.php:66
+msgid "Ask for an e-mail before the video and send it to Mailchimp, MailerLite, ActiveCampaign, FluentCRM or a webhook."
+msgstr ""
+
+#: inc/Services/ProNotice.php:67
+msgid "SEO (Google)"
+msgstr ""
+
+#: inc/Services/ProNotice.php:67
+msgid "Add video markup so Google can show the video in search."
+msgstr ""
+
+#: inc/Services/ProNotice.php:70
+msgid "Skins"
+msgstr ""
+
+#: inc/Services/ProNotice.php:70
+msgid "Choose from more designed player skins."
+msgstr ""
+
+#: inc/Services/ProNotice.php:71
+msgid "Branding / Overlay"
+msgstr ""
+
+#: inc/Services/ProNotice.php:71
+msgid "Put your logo (with its size for desktop, tablet and mobile) or a text on the video, with a link, colors and position."
+msgstr ""
+
+#: inc/Services/ProNotice.php:72
+msgid "Watermark"
+msgstr ""
+
+#: inc/Services/ProNotice.php:72
+msgid "Show the name or e-mail of the viewer, or your own text, over the video."
+msgstr ""
+
+#: inc/Services/ProNotice.php:73
+msgid "CSS ID & Custom CSS"
+msgstr ""
+
+#: inc/Services/ProNotice.php:73
+msgid "Give the player an ID and your own CSS."
+msgstr ""
+
+#: inc/Services/ProNotice.php:78
+#: inc/Services/QuickPlayerLayout.php:131
+msgid "Apply to all previous videos"
+msgstr ""
+
+#: inc/Services/ProNotice.php:78
+msgid "Show the videos WordPress already displays in this player."
+msgstr ""
+
+#: inc/Services/ProNotice.php:81
+msgid "Seek Time"
+msgstr ""
+
+#: inc/Services/ProNotice.php:81
+msgid "Set how many seconds fast forward and rewind skip."
+msgstr ""
+
+#: inc/Services/ProNotice.php:87
+msgid "Default player settings"
+msgstr ""
+
+#: inc/Services/ProNotice.php:87
+msgid "Set Repeat, Muted, Auto Play, Seek Time and the control buttons once, for every shortcode player."
+msgstr ""
+
+#: inc/Services/ProNotice.php:88
+msgid "Speed & Captions"
+msgstr ""
+
+#: inc/Services/ProNotice.php:88
+msgid "Choose the speed list, and the caption size, color and background."
+msgstr ""
+
+#: inc/Services/ProNotice.php:89
+msgid "Player Translation"
+msgstr ""
+
+#: inc/Services/ProNotice.php:89
+msgid "Translate every text of the player."
+msgstr ""
+
+#: inc/Services/ProNotice.php:90
+msgid "Subtitle converter"
+msgstr ""
+
+#: inc/Services/ProNotice.php:90
+msgid "Convert SRT subtitles to .vtt, and allow .vtt uploads."
+msgstr ""
+
+#: inc/Services/ProNotice.php:91
+msgid "Custom CSS"
+msgstr ""
+
+#: inc/Services/ProNotice.php:91
+msgid "Add your own CSS for the players."
+msgstr ""
+
+#: inc/Services/ProNotice.php:92
+msgid "Analytics & GA4"
+msgstr ""
+
+#: inc/Services/ProNotice.php:92
+msgid "See views and watch time, and send events to Google Analytics."
+msgstr ""
+
+#: inc/Services/ProNotice.php:93
+msgid "Email integrations"
+msgstr ""
+
+#: inc/Services/ProNotice.php:93
+msgid "Connect Mailchimp, MailerLite, ActiveCampaign, FluentCRM or webhooks."
+msgstr ""
+
+#: inc/Services/ProNotice.php:94
+msgid "Amazon S3 keys"
+msgstr ""
+
+#: inc/Services/ProNotice.php:94
+msgid "Connect your S3 bucket to pick videos from it."
+msgstr ""
+
+#: inc/Services/ProNotice.php:95
+msgid "Import / Export"
+msgstr ""
+
+#: inc/Services/ProNotice.php:95
+msgid "Move a player to another site as a file."
+msgstr ""
+
+#: inc/Services/ProNotice.php:171
+msgid "See what HTML5 Video Player Pro adds"
+msgstr ""
+
+#: inc/Services/ProNotice.php:172
+msgid "Upgrade to use these settings in this tab:"
+msgstr ""
+
+#: inc/Services/ProNotice.php:180
+#: build/dashboard.js:18
+#: build/onboarding.js:6
+msgid "Upgrade to Pro"
+msgstr ""
+
+#: inc/Services/ProNotice.php:181
+msgid "Your players and settings are kept."
+msgstr ""
+
+#: inc/Services/QuickPlayerLayout.php:49
+msgid "Quick Start"
+msgstr ""
+
+#: inc/Services/QuickPlayerLayout.php:50
 #: build/blocks/audio/index.js:1
-#: build/blocks/blocks.js:2
+msgid "Playback"
+msgstr ""
+
+#: inc/Services/QuickPlayerLayout.php:135
+msgid "Experimental. Hides the YouTube controls on YouTube videos. Check that it works for your video."
+msgstr ""
+
+#: inc/Services/QuickPlayerLayout.php:139
+msgid "Auto: load the whole file (slower page)"
+msgstr ""
+
+#: inc/Services/QuickPlayerLayout.php:140
+msgid "Metadata: load only the video details"
+msgstr ""
+
+#: inc/Services/QuickPlayerLayout.php:141
+msgid "None: load nothing until the video is played"
+msgstr ""
+
+#: inc/Services/QuickPlayerLayout.php:145
+msgid "Control buttons"
+msgstr ""
+
+#: inc/Services/VideoLibrary.php:57
+#: inc/Services/VideoLibrary.php:65
+msgid "Video Categories"
+msgstr ""
+
+#: inc/Services/VideoLibrary.php:58
+msgid "Video Category"
+msgstr ""
+
+#: inc/Services/VideoLibrary.php:59
+msgid "Search Categories"
+msgstr ""
+
+#: inc/Services/VideoLibrary.php:60
+msgid "All Categories"
+msgstr ""
+
+#: inc/Services/VideoLibrary.php:61
+msgid "Edit Category"
+msgstr ""
+
+#: inc/Services/VideoLibrary.php:62
+msgid "Update Category"
+msgstr ""
+
+#: inc/Services/VideoLibrary.php:63
+msgid "Add New Category"
+msgstr ""
+
+#: inc/Services/VideoLibrary.php:64
+msgid "New Category Name"
+msgstr ""
+
+#: inc/Services/VideoLibrary.php:66
+msgid "No categories found."
+msgstr ""
+
+#: inc/Services/VideoLibrary.php:158
+msgid "Video Library: choose a video category."
+msgstr ""
+
+#: inc/Services/VideoLibrary.php:165
+msgid "This video category has no videos yet."
+msgstr ""
+
+#: build/blocks/audio/index.js:1
+msgid "Palette"
+msgstr ""
+
+#: build/blocks/audio/index.js:1
+msgid "Custom"
+msgstr ""
+
+#: build/blocks/audio/index.js:1
+msgid "Global Colors"
+msgstr ""
+
+#: build/blocks/audio/index.js:1
+msgid "Customize"
+msgstr ""
+
+#: build/blocks/audio/index.js:1
+msgid "Theme Colors"
+msgstr ""
+
+#: build/blocks/audio/index.js:1
+msgid "Reset"
+msgstr ""
+
+#: build/blocks/audio/index.js:1
+msgid "Color:"
+msgstr ""
+
+#: build/blocks/audio/index.js:1
+#: build/blocks/blocks.js:1
+#: build/blocks/playlist/index.js:1
+msgid "Enter URL"
+msgstr ""
+
+#: build/blocks/audio/index.js:1
+#: build/blocks/blocks.js:1
+msgid "Get Pro"
+msgstr ""
+
+#: build/blocks/audio/index.js:1
+#: build/blocks/blocks.js:1
 #: build/blocks/playlist/index.js:1
 msgid "Copied"
 msgstr ""
 
 #: build/blocks/audio/index.js:1
-#: build/blocks/blocks.js:2
+#: build/blocks/blocks.js:1
 #: build/blocks/playlist/index.js:1
 msgid "Copy Shortcode"
 msgstr ""
 
 #: build/blocks/audio/index.js:1
-msgid "General"
-msgstr ""
-
-#: build/blocks/audio/index.js:1
-#: build/blocks/blocks.js:2
+#: build/blocks/blocks.js:1
 msgid "Style"
 msgstr ""
 
@@ -599,10 +1372,6 @@ msgstr ""
 
 #: build/blocks/audio/index.js:1
 msgid "Compact Pill (Inline)"
-msgstr ""
-
-#: build/blocks/audio/index.js:1
-msgid "Playback"
 msgstr ""
 
 #: build/blocks/audio/index.js:1
@@ -671,17 +1440,8 @@ msgid "Audio Playlist and multiple premium skins are available in the premium ve
 msgstr ""
 
 #: build/blocks/audio/index.js:1
-#: build/blocks/blocks.js:2
+#: build/blocks/blocks.js:1
 msgid "Premium Features"
-msgstr ""
-
-#: build/blocks/audio/index.js:1
-msgid "Get Pro"
-msgstr ""
-
-#: build/blocks/audio/index.js:1
-#: build/blocks/audio/view.js:1
-msgid "Download"
 msgstr ""
 
 #: build/blocks/audio/index.js:1
@@ -737,263 +1497,279 @@ msgstr ""
 msgid "Upload an audio file, pick one from the media library, or paste a URL."
 msgstr ""
 
-#: build/blocks/blocks.js:2
+#: build/blocks/blocks.js:1
 msgid "Automatically start playing the video when the page loads."
 msgstr ""
 
-#: build/blocks/blocks.js:2
+#: build/blocks/blocks.js:1
 msgid "Reset the video to the beginning when playback finishes."
 msgstr ""
 
-#: build/blocks/blocks.js:2
+#: build/blocks/blocks.js:1
 msgid "Hide the loading image or placeholder while the video is loading."
 msgstr ""
 
-#: build/blocks/blocks.js:2
+#: build/blocks/blocks.js:1
 msgid "Automatically play the video when it becomes visible in the viewport."
 msgstr ""
 
-#: build/blocks/blocks.js:2
+#: build/blocks/blocks.js:1
 msgid "Prevent users from pausing the video during playback."
 msgstr ""
 
-#: build/blocks/blocks.js:2
+#: build/blocks/blocks.js:1
 msgid "Remember the last playback position and resume from it when replayed."
 msgstr ""
 
-#: build/blocks/blocks.js:2
+#: build/blocks/blocks.js:1
 msgid "Show the video thumbnail image when the video is paused."
 msgstr ""
 
-#: build/blocks/blocks.js:2
+#: build/blocks/blocks.js:1
 msgid "Keep the mini video player visible on screen while scrolling the page."
 msgstr ""
 
-#: build/blocks/blocks.js:2
+#: build/blocks/blocks.js:1
 msgid "Choose where the sticky video player appears on the screen."
 msgstr ""
 
-#: build/blocks/blocks.js:2
+#: build/blocks/blocks.js:1
 msgid "The video will begin playing from this specified time."
 msgstr ""
 
-#: build/blocks/blocks.js:2
+#: build/blocks/blocks.js:1
 msgid "The time, in seconds, to seek when a user hits fast forward or rewind."
 msgstr ""
 
-#: build/blocks/blocks.js:2
+#: build/blocks/blocks.js:1
 msgid "Enter a CSS selector for a custom button that will start the video when clicked."
 msgstr ""
 
-#: build/blocks/blocks.js:2
+#: build/blocks/blocks.js:1
 msgid "Enter the Google VAST ad tag URL to display video ads before or during playback."
 msgstr ""
 
-#: build/blocks/blocks.js:2
+#: build/blocks/blocks.js:1
 msgid "Display an overlay (Image or Text) on top of the video player."
 msgstr ""
 
-#: build/blocks/blocks.js:2
+#: build/blocks/blocks.js:1
 msgid "Choose whether to show an image or text as the video overlay."
 msgstr ""
 
-#: build/blocks/blocks.js:2
+#: build/blocks/blocks.js:1
 msgid "Select the position on the video where the overlay will appear."
 msgstr ""
 
-#: build/blocks/blocks.js:2
+#: build/blocks/blocks.js:1
 msgid "Upload an image to display as an overlay on the video."
 msgstr ""
 
-#: build/blocks/blocks.js:2
+#: build/blocks/blocks.js:1
 msgid "Add a clickable link to the overlay image or text."
 msgstr ""
 
-#: build/blocks/blocks.js:2
+#: build/blocks/blocks.js:1
 msgid "Enter the URL that the overlay will link to when clicked."
 msgstr ""
 
-#: build/blocks/blocks.js:2
+#: build/blocks/blocks.js:1
 msgid "Adjust the transparency level of the overlay."
 msgstr ""
 
-#: build/blocks/blocks.js:2
+#: build/blocks/blocks.js:1
 msgid "Hide YouTube player interface elements for a cleaner video display."
 msgstr ""
 
-#: build/blocks/blocks.js:2
+#: build/blocks/blocks.js:1
 msgid "Display a custom screen or message when the video finishes playing."
 msgstr ""
 
-#: build/blocks/blocks.js:2
+#: build/blocks/blocks.js:1
 msgid "Select which WordPress user roles are allowed to view the video."
 msgstr ""
 
-#: build/blocks/blocks.js:2
+#: build/blocks/blocks.js:1
 msgid "Enter the subtitle label with language name and code (e.g., English / en)."
 msgstr ""
 
-#: build/blocks/blocks.js:2
+#: build/blocks/blocks.js:1
 msgid "Only .vtt file accept"
 msgstr ""
 
-#: build/blocks/blocks.js:2
+#: build/blocks/blocks.js:1
 msgid "Display a watermark image or text over the video to protect branding."
 msgstr ""
 
-#: build/blocks/blocks.js:2
+#: build/blocks/blocks.js:1
 msgid "Choose whether to show user email, username, or custom text as the watermark."
 msgstr ""
 
-#: build/blocks/blocks.js:2
+#: build/blocks/blocks.js:1
 msgid "Enter the custom text to display as the watermark."
 msgstr ""
 
-#: build/blocks/blocks.js:2
+#: build/blocks/blocks.js:1
 msgid "Choose the color used for the watermark text."
 msgstr ""
 
-#: build/blocks/blocks.js:2
+#: build/blocks/blocks.js:1
 msgid "Open the video in a popup window when triggered."
 msgstr ""
 
-#: build/blocks/blocks.js:2
+#: build/blocks/blocks.js:1
 msgid "Use an existing button on the page to trigger the popup video."
 msgstr ""
 
-#: build/blocks/blocks.js:2
+#: build/blocks/blocks.js:1
 msgid "Enter the CSS class name of the button that opens the video popup."
 msgstr ""
 
-#: build/blocks/blocks.js:2
+#: build/blocks/blocks.js:1
 msgid "Require a password to view or play this video."
 msgstr ""
 
-#: build/blocks/blocks.js:2
+#: build/blocks/blocks.js:1
 msgid "Enter the password required to access this video."
 msgstr ""
 
-#: build/blocks/blocks.js:2
+#: build/blocks/blocks.js:1
 msgid "Control which user roles or is only users are allowed to view this video."
 msgstr ""
 
-#: build/blocks/blocks.js:2
+#: build/blocks/blocks.js:1
 msgid "Choose a skin for the video player."
 msgstr ""
 
-#: build/blocks/blocks.js:2
+#: build/blocks/blocks.js:1
 msgid "muted should be enabled"
 msgstr ""
 
-#: build/blocks/blocks.js:2
+#: build/blocks/blocks.js:1
+msgid "The volume the video starts at, from 0 to 100. Leave empty to keep the default. If Muted is on, the video stays muted."
+msgstr ""
+
+#: build/blocks/blocks.js:1
 msgid "Allow inline playback on iOS"
 msgstr ""
 
-#: build/blocks/blocks.js:2
+#: build/blocks/blocks.js:1
 msgid "Video Ratio (Aspect Ratio)"
 msgstr ""
 
-#: build/blocks/blocks.js:2
+#: build/blocks/blocks.js:1
+msgid "Fit shows the whole video (black bars if the shapes differ). Fill covers the whole frame and crops the edges. It needs a fixed Video Ratio above; with Original there is nothing to crop."
+msgstr ""
+
+#: build/blocks/blocks.js:1
 msgid "Custom Video Ratio"
 msgstr ""
 
-#: build/blocks/blocks.js:2
+#: build/blocks/blocks.js:1
 msgid "The speed options to display in the UI. YouTube and Vimeo will ignore any options outside of the 0.5-2 range, so options outside of this range will be hidden automatically."
 msgstr ""
 
-#: build/blocks/blocks.js:2
+#: build/blocks/blocks.js:1
 msgid "Speed"
 msgstr ""
 
-#: build/blocks/blocks.js:2
+#: build/blocks/blocks.js:1
 msgid "Autoplay when visible"
 msgstr ""
 
-#: build/blocks/blocks.js:2
+#: build/blocks/blocks.js:1
 msgid "Save playback state"
 msgstr ""
 
-#: build/blocks/blocks.js:2
+#: build/blocks/blocks.js:1
 msgid "Stick on scroll"
 msgstr ""
 
-#: build/blocks/blocks.js:2
+#: build/blocks/blocks.js:1
 msgid "Seektime"
 msgstr ""
 
-#: build/blocks/blocks.js:2
+#: build/blocks/blocks.js:1
 msgid "Start time"
 msgstr ""
 
-#: build/blocks/blocks.js:2
+#: build/blocks/blocks.js:1
 msgid "Custom play button"
 msgstr ""
 
-#: build/blocks/blocks.js:2
+#: build/blocks/blocks.js:1
 msgid "Ads"
 msgstr ""
 
-#: build/blocks/blocks.js:2
+#: build/blocks/blocks.js:1
 msgid "6 new player skin/theme"
 msgstr ""
 
-#: build/blocks/blocks.js:2
+#: build/blocks/blocks.js:1
 msgid "Video Source (MP4, WebM, HLS .m3u8)"
 msgstr ""
 
-#: build/blocks/blocks.js:2
+#: build/blocks/blocks.js:1
 msgid "Set an image to display before the video starts playing."
 msgstr ""
 
-#: build/blocks/blocks.js:2
+#: build/blocks/blocks.js:1
 msgid "Video Thumbnail"
 msgstr ""
 
-#: build/blocks/blocks.js:2
+#: build/blocks/blocks.js:1
 msgid "thumbnail will show on frontend"
 msgstr ""
 
-#: build/blocks/blocks.js:2
-msgid "Set custom download URL is available in premium version"
+#: build/blocks/blocks.js:1
+msgid "A custom download URL is available in the Pro version"
 msgstr ""
 
-#: build/blocks/blocks.js:2
+#: build/blocks/blocks.js:1
 msgid "Format: Language/code (e.g. English/en)"
 msgstr ""
 
-#: build/blocks/blocks.js:2
+#: build/blocks/blocks.js:1
 msgid "Upload or paste .vtt URL"
 msgstr ""
 
-#: build/blocks/blocks.js:2
+#: build/blocks/blocks.js:1
 msgid "Round Corner"
 msgstr ""
 
-#: build/blocks/blocks.js:2
+#: build/blocks/blocks.js:1
 msgid "Presets"
 msgstr ""
 
-#: build/blocks/blocks.js:2
-msgid "Add custom preset availabel in premium version"
+#: build/blocks/blocks.js:1
+msgid "Custom presets are available in the Pro version"
 msgstr ""
 
-#: build/blocks/blocks.js:2
+#: build/blocks/blocks.js:1
+msgid "Multiple subtitles, popup player, watermark, SEO, overlay and password protection are available in the Pro version."
+msgstr ""
+
+#: build/blocks/blocks.js:1
+msgid "Pro Features"
+msgstr ""
+
+#: build/blocks/blocks.js:1
 msgid "Upload a video, pick one from the media library, or paste a URL."
 msgstr ""
 
-#: build/blocks/blocks.js:2
+#: build/blocks/blocks.js:1
 msgid "URL is not valid"
 msgstr ""
 
-#: build/blocks/blocks.js:2
+#: build/blocks/blocks.js:1
 msgid "URL"
 msgstr ""
 
-#: build/blocks/blocks.js:2
+#: build/blocks/blocks.js:1
 msgid "Paste or type a video URL"
 msgstr ""
 
-#: build/blocks/blocks.js:2
+#: build/blocks/blocks.js:1
 msgid "Apply"
 msgstr ""
 
@@ -1029,6 +1805,26 @@ msgid "Choose a Video Type"
 msgstr ""
 
 #: build/blocks/playlist/index.js:1
+msgid "Duplicate"
+msgstr ""
+
+#: build/blocks/playlist/index.js:1
+msgid "Item"
+msgstr ""
+
+#. translators: 1: Item label, e.g. Card. 2: Item number.
+#: build/blocks/playlist/index.js:1
+#, js-format
+msgid "%1$s %2$d:"
+msgstr ""
+
+#. translators: %s: Item label, e.g. Slide.
+#: build/blocks/playlist/index.js:1
+#, js-format
+msgid "Add New %s"
+msgstr ""
+
+#: build/blocks/playlist/index.js:1
 msgid "Provider"
 msgstr ""
 
@@ -1054,10 +1850,6 @@ msgstr ""
 
 #: build/blocks/playlist/index.js:1
 msgid "Thumbnail"
-msgstr ""
-
-#: build/blocks/playlist/index.js:1
-msgid "Title"
 msgstr ""
 
 #: build/blocks/playlist/index.js:1
@@ -1120,259 +1912,936 @@ msgstr ""
 msgid "Play Now"
 msgstr ""
 
-#: build/onboarding.js:1
-msgid "Adding a video with Gutenberg:"
+#: build/blocks/video-library.js:1
+msgid "Number of videos"
 msgstr ""
 
-#: build/onboarding.js:1
-msgid "Open any post or page and type <strong>/Video Player</strong> to insert the block"
+#: build/blocks/video-library.js:1
+msgid "Menu order"
 msgstr ""
 
-#: build/onboarding.js:1
-msgid "Add a <strong>Video File</strong>, <strong>YouTube</strong>, or <strong>Vimeo</strong> child block for your source"
+#: build/blocks/video-library.js:1
+msgid "Descending"
 msgstr ""
 
-#: build/onboarding.js:1
-msgid "Set autoplay, mute, loop, poster image, and colors in the block sidebar"
+#: build/blocks/video-library.js:1
+msgid "Ascending"
 msgstr ""
 
-#: build/onboarding.js:1
-msgid "Adding a video with Elementor:"
+#. translators: 1: Number of demos, 2: Demo category name. <search /> is replaced with the search term.
+#: build/dashboard.js:2
+#, js-format
+msgid "<strong>%1$d</strong> demo in %2$s matching \"<search />\""
+msgid_plural "<strong>%1$d</strong> demos in %2$s matching \"<search />\""
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: 1: Number of demos, 2: Demo category name.
+#: build/dashboard.js:3
+#, js-format
+msgid "<strong>%1$d</strong> demo in %2$s"
+msgid_plural "<strong>%1$d</strong> demos in %2$s"
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: Number of demos. <search /> is replaced with the search term.
+#: build/dashboard.js:4
+#, js-format
+msgid "<strong>%d</strong> demo matching \"<search />\""
+msgid_plural "<strong>%d</strong> demos matching \"<search />\""
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: Number of demos.
+#: build/dashboard.js:5
+#, js-format
+msgid "<strong>%d</strong> demo"
+msgid_plural "<strong>%d</strong> demos"
+msgstr[0] ""
+msgstr[1] ""
+
+#: build/dashboard.js:5
+msgid "Live Demos"
 msgstr ""
 
-#: build/onboarding.js:1
-msgid "Edit a page with Elementor and search for <strong>HTML5 Video Player</strong>"
+#. translators: %s: Plugin name.
+#: build/dashboard.js:6
+#, js-format
+msgid "See the %s in action"
 msgstr ""
 
-#: build/onboarding.js:1
-msgid "Drag the widget into your layout, then pick a player or paste a video URL"
+#: build/dashboard.js:6
+msgid "Browse ready-made demos - click any card to open the live demo in a new tab."
 msgstr ""
 
-#: build/onboarding.js:1
-msgid "Use the Style tab for spacing, background, and responsive visibility"
+#: build/dashboard.js:6
+msgid "Search demos…"
 msgstr ""
 
-#: build/onboarding.js:1
-msgid "Adding a video with a shortcode:"
+#: build/dashboard.js:6
+#: build/dashboard.js:14
+msgid "Clear search"
 msgstr ""
 
-#: build/onboarding.js:1
-msgid "Go to <strong>Video Player &rsaquo; Add New Player</strong> and add your video source"
+#: build/dashboard.js:6
+msgid "All"
 msgstr ""
 
-#: build/onboarding.js:1
-msgid "Publish it, then copy the generated <code>[html5_video id=\"12\"]</code> shortcode"
+#: build/dashboard.js:6
+msgid "No demos found"
 msgstr ""
 
-#: build/onboarding.js:1
-msgid "Paste that shortcode into any post, page, widget, or template file"
+#: build/dashboard.js:6
+msgid "Try a different search or category."
 msgstr ""
 
-#: build/onboarding.js:1
-msgid "Not sure yet? These are the three quickest routes:"
+#: build/dashboard.js:6
+msgid "Open demo"
 msgstr ""
 
-#: build/onboarding.js:1
-msgid "Type <strong>/Video Player</strong> in the block editor to insert the player block"
+#: build/dashboard.js:6
+#: build/dashboard.js:10
+msgid "Monthly"
 msgstr ""
 
-#: build/onboarding.js:1
-msgid "Or go to <strong>Video Player &rsaquo; Add New Player</strong> and copy its shortcode"
+#: build/dashboard.js:6
+#: build/dashboard.js:10
+msgid "Yearly"
 msgstr ""
 
-#: build/onboarding.js:1
-msgid "Welcome to HTML5 Video Player"
+#: build/dashboard.js:6
+#: build/dashboard.js:10
+msgid "Lifetime"
 msgstr ""
 
-#: build/onboarding.js:1
-msgid "Let’s get your first video on the page. It takes about a minute, and everything you set here can be changed later."
+#. translators: %d: Annual savings percentage.
+#: build/dashboard.js:7
+#: build/dashboard.js:12
+#, js-format
+msgid "Save %d%%"
 msgstr ""
 
-#: build/onboarding.js:1
-msgid "HTML5 Video Player — short tutorial"
+#: build/dashboard.js:7
+msgid "Pricing"
 msgstr ""
 
-#: build/onboarding.js:1
-msgid "Embed MP4, WebM, and OGG files, or a YouTube or Vimeo link"
+#: build/dashboard.js:7
+msgid "Pick the plan that fits your project"
 msgstr ""
 
-#: build/onboarding.js:1
-msgid "Match the player to your brand with skins and color customization"
+#: build/dashboard.js:7
+msgid "Same powerful features on every plan — just choose how many sites you need. Upgrade or downgrade any time."
 msgstr ""
 
-#: build/onboarding.js:1
-msgid "Add players with Gutenberg blocks, the Elementor widget, or a shortcode"
+#: build/dashboard.js:7
+msgid "Same on every plan"
 msgstr ""
 
-#: build/onboarding.js:1
-msgid "Responsive, mobile-friendly, and SEO-optimized out of the box"
+#: build/dashboard.js:7
+msgid "Everything you get, on every license"
 msgstr ""
 
-#: build/onboarding.js:1
-msgid "Let's Get Started"
+#: build/dashboard.js:7
+msgid "Every feature is available on every license tier. The only difference is how many sites you can activate the plugin on."
 msgstr ""
 
-#: build/onboarding.js:1
-msgid "Set your player defaults"
+#: build/dashboard.js:7
+msgid "14 days money back"
 msgstr ""
 
-#: build/onboarding.js:1
-msgid "Starting points for every new player. You can change all of them later under Video Player › Settings."
+#: build/dashboard.js:7
+msgid "Risk-free purchase"
 msgstr ""
 
-#: build/onboarding.js:1
-msgid "Skip"
+#: build/dashboard.js:7
+msgid "Lifetime updates"
 msgstr ""
 
-#: build/onboarding.js:1
-msgid "Brand color"
+#: build/dashboard.js:7
+msgid "Plugins updates"
 msgstr ""
 
-#: build/onboarding.js:1
-msgid "Accent color for the progress bar and controls"
+#: build/dashboard.js:7
+msgid "On every plan"
 msgstr ""
 
-#: build/onboarding.js:1
-msgid "Play one video at a time"
+#: build/dashboard.js:7
+msgid "Priority support"
 msgstr ""
 
-#: build/onboarding.js:1
-msgid "Starting a player pauses any other playing on the same page"
+#: build/dashboard.js:7
+msgid "Get help when you need it"
 msgstr ""
 
-#: build/onboarding.js:1
-msgid "Opens Add New Player in Gutenberg instead of the classic screen"
+#: build/dashboard.js:7
+msgid "Secure checkout"
 msgstr ""
 
-#: build/onboarding.js:1
-msgid "Block editor for new players"
+#: build/dashboard.js:7
+msgid "Powered by Freemius"
 msgstr ""
 
-#: build/onboarding.js:1
-msgid "With this on, <strong>Video Player &rsaquo; Add New Player</strong> opens in the Gutenberg block editor. You build the player from blocks — a Video File, YouTube, or Vimeo source — and set its options in the block sidebar."
+#: build/dashboard.js:7
+msgid "Can I upgrade my plan later?"
 msgstr ""
 
-#: build/onboarding.js:1
-msgid "With it off, new players open in the classic screen instead. Either way the player still gets a shortcode you can paste anywhere."
+#: build/dashboard.js:7
+msgid "Yes - you can upgrade any time from your account. We prorate the difference automatically."
 msgstr ""
 
-#: build/onboarding.js:1
-msgid "Which editor a player uses is recorded when that player is created, so changing this later only affects players you add from then on — existing ones keep opening in the editor they were built with."
+#: build/dashboard.js:7
+msgid "Will I receive updates if I purchase a lifetime license?"
 msgstr ""
 
-#: build/onboarding.js:1
-msgid "What's included with HTML5 Video Player"
+#: build/dashboard.js:7
+msgid "Yes, a lifetime license holds lifetime updates and never expires, ensuring you always have access to the latest features and bug fixes without recurring fees."
 msgstr ""
 
-#: build/onboarding.js:1
-msgid "Everything marked Included works right now on the free version. Pro unlocks the rest whenever you need it."
+#: build/dashboard.js:7
+msgid "What happens after my license expires?"
 msgstr ""
 
-#: build/onboarding.js:1
-msgid "Upgrade to Pro"
+#: build/dashboard.js:7
+msgid "The plugin keeps working forever. You only lose access to premium features, updates and premium support unless you renew."
 msgstr ""
 
-#: build/onboarding.js:1
-msgid "MP4, WebM & OGG, plus YouTube and Vimeo"
+#: build/dashboard.js:7
+msgid "Do you offer refunds?"
 msgstr ""
 
-#: build/onboarding.js:1
-msgid "Included"
+#: build/dashboard.js:7
+msgid "Absolutely. Every plan is backed by a 14 days no-questions-asked money-back guarantee."
 msgstr ""
 
-#: build/onboarding.js:1
-msgid "Embed a self-hosted file or paste a link — no re-encoding, no third-party account."
+#: build/dashboard.js:7
+msgid "/mo"
 msgstr ""
 
-#: build/onboarding.js:1
-msgid "Skins & Color Customization"
+#: build/dashboard.js:7
+msgid "/yr"
 msgstr ""
 
-#: build/onboarding.js:1
-msgid "Match the player to your brand, and set autoplay, loop, and mute per video."
+#: build/dashboard.js:7
+msgid "Single Site"
 msgstr ""
 
-#: build/onboarding.js:1
-msgid "Gutenberg, Elementor & Shortcodes"
+#. translators: %d: Number of sites.
+#: build/dashboard.js:8
+#, js-format
+msgid "%d Site"
+msgid_plural "%d Sites"
+msgstr[0] ""
+msgstr[1] ""
+
+#: build/dashboard.js:8
+msgid "Unlimited Sites"
 msgstr ""
 
-#: build/onboarding.js:1
-msgid "Insert a player with a block, the Elementor widget, or a shortcode anywhere."
+#: build/dashboard.js:8
+msgid "For solo creators"
 msgstr ""
 
-#: build/onboarding.js:1
-msgid "Responsive, Mobile & SEO Ready"
+#: build/dashboard.js:8
+msgid "For freelancers"
 msgstr ""
 
-#: build/onboarding.js:1
-msgid "Adapts to any screen, works across every major browser, and outputs video schema."
+#: build/dashboard.js:8
+msgid "For agencies & enterprise"
 msgstr ""
 
-#: build/onboarding.js:1
-msgid "Multiple Subtitles & Quality Switcher"
+#: build/dashboard.js:8
+msgid "Most Popular"
 msgstr ""
 
-#: build/onboarding.js:1
+#. translators: %s: Price per site.
+#: build/dashboard.js:9
+#, js-format
+msgid "≈ $%s per site"
+msgstr ""
+
+#: build/dashboard.js:9
+msgid "Use on every site you build."
+msgstr ""
+
+#. translators: %s: Monthly equivalent price.
+#: build/dashboard.js:10
+#, js-format
+msgid "Billed yearly · $%s/mo"
+msgstr ""
+
+#: build/dashboard.js:10
+msgid "One-time payment, pay once forever."
+msgstr ""
+
+#: build/dashboard.js:10
+msgid "Billed monthly, cancel anytime."
+msgstr ""
+
+#: build/dashboard.js:10
+msgid "No plans available right now."
+msgstr ""
+
+#: build/dashboard.js:10
+msgid "Frequently asked questions"
+msgstr ""
+
+#: build/dashboard.js:10
+msgid "/mo · billed monthly"
+msgstr ""
+
+#: build/dashboard.js:10
+msgid "/yr · billed yearly"
+msgstr ""
+
+#: build/dashboard.js:10
+msgid "one-time"
+msgstr ""
+
+#: build/dashboard.js:10
+msgid "Compare"
+msgstr ""
+
+#: build/dashboard.js:10
+msgid "Free vs Pro at a glance"
+msgstr ""
+
+#: build/dashboard.js:10
+msgid "Ready to unlock everything?"
+msgstr ""
+
+#: build/dashboard.js:10
+msgid "Upgrade to Pro and get every feature, future updates, and priority support — backed by a 14 days money-back guarantee."
+msgstr ""
+
+#: build/dashboard.js:10
+msgid "Get Pro now →"
+msgstr ""
+
+#: build/dashboard.js:10
+msgid "See exactly what unlocks when you upgrade."
+msgstr ""
+
+#. translators: %d: Number of Pro-only features.
+#: build/dashboard.js:11
+#, js-format
+msgid "<strong>%d</strong> feature is exclusive to Pro."
+msgid_plural "<strong>%d</strong> features are exclusive to Pro."
+msgstr[0] ""
+msgstr[1] ""
+
+#: build/dashboard.js:12
+msgid "Free forever — all the essentials to get started."
+msgstr ""
+
+#: build/dashboard.js:12
+msgid "Everything in Free, plus advanced features and priority support."
+msgstr ""
+
+#: build/dashboard.js:12
+msgid "forever"
+msgstr ""
+
+#: build/dashboard.js:12
+msgid "You Already Have It"
+msgstr ""
+
+#: build/dashboard.js:12
+msgid "Get Pro →"
+msgstr ""
+
+#: build/dashboard.js:12
+msgid "Feature breakdown"
+msgstr ""
+
+#: build/dashboard.js:12
+msgid "Filter features…"
+msgstr ""
+
+#: build/dashboard.js:12
+msgid "Clear filter"
+msgstr ""
+
+#: build/dashboard.js:12
+msgid "Feature"
+msgstr ""
+
+#: build/dashboard.js:12
+msgid "Free"
+msgstr ""
+
+#: build/dashboard.js:12
 msgid "Pro"
 msgstr ""
 
-#: build/onboarding.js:1
-msgid "Multilingual captions, plus YouTube-style resolution and playback speed control."
+#: build/dashboard.js:12
+msgid "No features match your search."
+msgstr ""
+
+#: build/dashboard.js:12
+msgid "Pro only"
+msgstr ""
+
+#: build/dashboard.js:12
+#: build/onboarding.js:6
+msgid "Included"
+msgstr ""
+
+#: build/dashboard.js:12
+msgid "Not included"
+msgstr ""
+
+#: build/dashboard.js:12
+msgid "WooCommerce 3D product viewer and 3D model viewer with free AR. Rotate, zoom, place in room. GLB, glTF, OBJ, STL. Block, Elementor, shortcode."
+msgstr ""
+
+#: build/dashboard.js:12
+msgid "Responsive HTML5 video player for WordPress. Embed MP4, WebM, OGG, YouTube & Vimeo with shortcodes or blocks – customizable, fast, SEO-friendly."
+msgstr ""
+
+#: build/dashboard.js:12
+msgid "Embed PDF files in WordPress with a responsive PDF viewer, flipbook, shortcode and Gutenberg block, plus print, download and view analytics."
+msgstr ""
+
+#: build/dashboard.js:12
+msgid "Advanced Post Block lets you add dynamic post grids, lists, sliders, and tickers. Filter content by category, tag, author, or custom post type."
+msgstr ""
+
+#: build/dashboard.js:12
+msgid "Maximize your WordPress site's potential with our versatile HTML5 Audio Player plugin. Seamlessly play .mp3, .wav, .ogg, and more audio files."
+msgstr ""
+
+#: build/dashboard.js:12
+msgid "Advance Custom HTML lets you write and display HTML, CSS, PHP, and other code snippets on WordPress with live preview and syntax highlighting."
+msgstr ""
+
+#: build/dashboard.js:12
+msgid "Embed PDF, Word, Excel & PowerPoint in WordPress. PDF viewer, 3D flipbook and document library with Gutenberg block & Elementor widget."
+msgstr ""
+
+#: build/dashboard.js:12
+msgid "Create responsive image and content carousels in Gutenberg. Captions, autoplay, effects, navigation – build elegant sliders with no code."
+msgstr ""
+
+#: build/dashboard.js:12
+msgid "Responsive sliders from images, posts, WooCommerce, videos, feeds or blocks — 50+ templates and AI styling. Block editor & shortcode."
+msgstr ""
+
+#: build/dashboard.js:12
+msgid "Lottie Player lets you embed any type of LottieFiles animations into WordPress Gutenberg blocks. Enhances your website with dynamic motion graphics."
+msgstr ""
+
+#: build/dashboard.js:12
+msgid "bBlocks enhances the Gutenberg editor with over 60 custom blocks for layout, content, and design, turning it into a powerful WordPress page builder."
+msgstr ""
+
+#. translators: %s: Plugin rating, e.g. 4.5.
+#: build/dashboard.js:13
+#, js-format
+msgid "%s out of 5"
+msgstr ""
+
+#: build/dashboard.js:13
+#: build/dashboard.js:14
+msgid "Active"
+msgstr ""
+
+#: build/dashboard.js:13
+msgid "Activate in Plugins"
+msgstr ""
+
+#: build/dashboard.js:13
+msgid "View & Install"
+msgstr ""
+
+#. translators: %s: Number of active installations, e.g. 20k.
+#: build/dashboard.js:14
+#, js-format
+msgid "%s+ active installs"
+msgstr ""
+
+#: build/dashboard.js:14
+msgid "Made by bPlugins"
+msgstr ""
+
+#: build/dashboard.js:14
+msgid "Discover more plugins from our team"
+msgstr ""
+
+#: build/dashboard.js:14
+msgid "Hand-crafted WordPress plugins built with the same care and quality. Each one opens on WordPress's own install screen."
+msgstr ""
+
+#: build/dashboard.js:14
+msgid "Search plugins…"
+msgstr ""
+
+#: build/dashboard.js:14
+msgid "Sort by"
+msgstr ""
+
+#: build/dashboard.js:14
+msgid "Popular"
+msgstr ""
+
+#: build/dashboard.js:14
+msgid "Top Rated"
+msgstr ""
+
+#: build/dashboard.js:14
+msgid "A–Z"
+msgstr ""
+
+#. translators: %d: Number of plugins. <search /> is replaced with the search term.
+#: build/dashboard.js:15
+#, js-format
+msgid "<strong>%d</strong> plugin matching \"<search />\""
+msgid_plural "<strong>%d</strong> plugins matching \"<search />\""
+msgstr[0] ""
+msgstr[1] ""
+
+#. translators: %d: Number of plugins.
+#: build/dashboard.js:16
+#, js-format
+msgid "<strong>%d</strong> plugin"
+msgid_plural "<strong>%d</strong> plugins"
+msgstr[0] ""
+msgstr[1] ""
+
+#: build/dashboard.js:16
+msgid "No plugins match"
+msgstr ""
+
+#: build/dashboard.js:16
+msgid "Try a different keyword."
+msgstr ""
+
+#: build/dashboard.js:16
+msgid "Plugin active"
+msgstr ""
+
+#. translators: %s: Plugin name.
+#: build/dashboard.js:17
+#, js-format
+msgid "Welcome to %s"
+msgstr ""
+
+#. translators: %s: Current user's first name.
+#: build/dashboard.js:18
+#, js-format
+msgid "Hi <strong>%s</strong>,"
+msgstr ""
+
+#: build/dashboard.js:18
+msgid "Watch the quick start video (opens in a new tab)"
+msgstr ""
+
+#: build/dashboard.js:18
+msgid "Watch quick start · 2 min"
+msgstr ""
+
+#: build/dashboard.js:18
+msgid "Read Documentation"
+msgstr ""
+
+#: build/dashboard.js:18
+msgid "View Demos"
+msgstr ""
+
+#: build/dashboard.js:18
+msgid "Free Plan"
+msgstr ""
+
+#: build/dashboard.js:18
+msgid "Getting Started"
+msgstr ""
+
+#: build/dashboard.js:18
+msgid "Pick how you'd like to start with the plugin - the steps below adapt to your workflow."
+msgstr ""
+
+#. translators: %s: Getting started tab label.
+#: build/dashboard.js:19
+#, js-format
+msgid "Read the %s Documentation"
+msgstr ""
+
+#: build/dashboard.js:19
+msgid "Read the Full Documentation"
+msgstr ""
+
+#: build/dashboard.js:19
+msgid "Browse guides, settings reference, and examples for every feature."
+msgstr ""
+
+#: build/dashboard.js:19
+msgid "Read Documentation →"
+msgstr ""
+
+#: build/dashboard.js:19
+msgid "Watch Tutorial (opens in a new tab)"
+msgstr ""
+
+#: build/dashboard.js:19
+msgid "Watch Tutorial"
+msgstr ""
+
+#: build/dashboard.js:19
+msgid "Release Notes(Changelog)..."
+msgstr ""
+
+#: build/dashboard.js:19
+msgid "Need any Assistance?"
+msgstr ""
+
+#: build/dashboard.js:19
+msgid "Our Expert Support Team is always ready to help you out promptly."
+msgstr ""
+
+#: build/dashboard.js:19
+msgid "Contact Support"
+msgstr ""
+
+#: build/dashboard.js:19
+msgid "Join Our Community"
+msgstr ""
+
+#: build/dashboard.js:19
+msgid "Get tutorials, plugin updates, feature announcements, and support from other WordPress users."
+msgstr ""
+
+#: build/dashboard.js:19
+msgid "Join Now →"
+msgstr ""
+
+#: build/dashboard.js:19
+msgid "Request a Feature"
+msgstr ""
+
+#: build/dashboard.js:19
+msgid "Have an idea that would make this plugin even better? Let us know, we love hearing from you."
+msgstr ""
+
+#: build/dashboard.js:19
+msgid "Submit Request →"
+msgstr ""
+
+#: build/dashboard.js:19
+msgid "Loving This Plugin? ⭐"
+msgstr ""
+
+#: build/dashboard.js:19
+msgid "We're a small team pouring our heart into this plugin, your honest review keeps us going and helps others discover it. It only takes 30 seconds."
+msgstr ""
+
+#: build/dashboard.js:19
+msgid "Leave a Review"
+msgstr ""
+
+#: build/dashboard.js:19
+msgid "Plugin from bPlugins"
+msgstr ""
+
+#: build/dashboard.js:19
+msgid "Toggle navigation"
+msgstr ""
+
+#: build/dashboard.js:19
+msgid "Our Plugins"
+msgstr ""
+
+#: build/dashboard.js:19
+msgid "Upgrade Pro"
+msgstr ""
+
+#. translators: %d: Number of features only in the Pro version.
+#: build/dashboard.js:20
+#, js-format
+msgid "See what the Pro version adds: %d features are in Pro only."
+msgstr ""
+
+#: build/dashboard.js:20
+msgid "Get more features with Pro"
 msgstr ""
 
 #: build/onboarding.js:1
-msgid "Chapters, Watermark & Password Protection"
+msgid "Setup progress"
 msgstr ""
 
-#: build/onboarding.js:1
-msgid "Timestamp markers, your logo over the video, and gated private content."
+#. translators: 1: Step number, 2: Total number of steps.
+#: build/onboarding.js:2
+#, js-format
+msgid "Step %1$d of %2$d"
 msgstr ""
 
-#: build/onboarding.js:1
-msgid "And much more"
+#. translators: %s: Plugin name.
+#: build/onboarding.js:3
+#, js-format
+msgid "%s — video tutorial"
 msgstr ""
 
-#: build/onboarding.js:1
-msgid "Sticky on scroll, popup player, VAST ads, end screens, external hosting, and download control."
+#: build/onboarding.js:3
+msgid "Video tutorial"
 msgstr ""
 
-#: build/onboarding.js:1
+#. translators: %s: Video title.
+#: build/onboarding.js:4
+#, js-format
+msgid "%s — watch video (opens in a new tab)"
+msgstr ""
+
+#. translators: %s: Setting label.
+#: build/onboarding.js:5
+#, js-format
+msgid "What is “%s”?"
+msgstr ""
+
+#: build/onboarding.js:5
+msgid "More information"
+msgstr ""
+
+#. translators: %s: Setting ID.
+#: build/onboarding.js:6
+#, js-format
+msgid "%s hex value"
+msgstr ""
+
+#: build/onboarding.js:6
+msgid "Back"
+msgstr ""
+
+#: build/onboarding.js:6
+msgid "Go to Dashboard"
+msgstr ""
+
+#: build/onboarding.js:6
+msgid "Finish"
+msgstr ""
+
+#: build/onboarding.js:6
+msgid "Continue"
+msgstr ""
+
+#: build/onboarding.js:6
+msgid "Exit Guided Setup"
+msgstr ""
+
+#: build/onboarding.js:6
+msgid "Could not save your settings. Please try again."
+msgstr ""
+
+#: build/onboarding.js:6
+msgid "Adding a video with Gutenberg:"
+msgstr ""
+
+#: build/onboarding.js:6
+msgid "Open any post or page and type <strong>/Video Player</strong> to insert the block"
+msgstr ""
+
+#: build/onboarding.js:6
+msgid "Add a <strong>Video File</strong>, <strong>YouTube</strong>, or <strong>Vimeo</strong> child block for your source"
+msgstr ""
+
+#: build/onboarding.js:6
+msgid "Set autoplay, mute, loop, poster image, and colors in the block sidebar"
+msgstr ""
+
+#: build/onboarding.js:6
+msgid "Adding a video with Elementor:"
+msgstr ""
+
+#: build/onboarding.js:6
+msgid "Edit a page with Elementor and search for <strong>HTML5 Video Player</strong>"
+msgstr ""
+
+#: build/onboarding.js:6
+msgid "Drag the widget into your layout, then pick a player or paste a video URL"
+msgstr ""
+
+#: build/onboarding.js:6
+msgid "Use the Style tab for spacing, background, and responsive visibility"
+msgstr ""
+
+#: build/onboarding.js:6
+msgid "Adding a video with a shortcode:"
+msgstr ""
+
+#: build/onboarding.js:6
+msgid "Go to <strong>Video Player &rsaquo; Add New Player</strong> and add your video source"
+msgstr ""
+
+#: build/onboarding.js:6
+msgid "Publish it, then copy the generated <code>[html5_video id=\"12\"]</code> shortcode"
+msgstr ""
+
+#: build/onboarding.js:6
+msgid "Paste that shortcode into any post, page, widget, or template file"
+msgstr ""
+
+#: build/onboarding.js:6
+msgid "Not sure yet? These are the three quickest routes:"
+msgstr ""
+
+#: build/onboarding.js:6
+msgid "Type <strong>/Video Player</strong> in the block editor to insert the player block"
+msgstr ""
+
+#: build/onboarding.js:6
+msgid "Or go to <strong>Video Player &rsaquo; Add New Player</strong> and copy its shortcode"
+msgstr ""
+
+#: build/onboarding.js:6
+msgid "Welcome to HTML5 Video Player"
+msgstr ""
+
+#: build/onboarding.js:6
+msgid "Let’s get your first video on the page. It takes about a minute, and everything you set here can be changed later."
+msgstr ""
+
+#: build/onboarding.js:6
+msgid "HTML5 Video Player — short tutorial"
+msgstr ""
+
+#: build/onboarding.js:6
+msgid "Embed MP4, WebM, and OGG files, or a YouTube or Vimeo link"
+msgstr ""
+
+#: build/onboarding.js:6
+msgid "Match the player to your brand color and choose its control buttons"
+msgstr ""
+
+#: build/onboarding.js:6
+msgid "Add players with Gutenberg blocks, the Elementor widget, or a shortcode"
+msgstr ""
+
+#: build/onboarding.js:6
+msgid "Responsive and mobile-friendly out of the box"
+msgstr ""
+
+#: build/onboarding.js:6
+msgid "Let's Get Started"
+msgstr ""
+
+#: build/onboarding.js:6
+msgid "Set your player defaults"
+msgstr ""
+
+#: build/onboarding.js:6
+msgid "Starting points for every new player. You can change all of them later under Video Player › Settings."
+msgstr ""
+
+#: build/onboarding.js:6
+msgid "Skip"
+msgstr ""
+
+#: build/onboarding.js:6
+msgid "Brand color"
+msgstr ""
+
+#: build/onboarding.js:6
+msgid "Accent color for the progress bar and controls"
+msgstr ""
+
+#: build/onboarding.js:6
+msgid "Play one video at a time"
+msgstr ""
+
+#: build/onboarding.js:6
+msgid "Starting a player pauses any other playing on the same page"
+msgstr ""
+
+#: build/onboarding.js:6
+msgid "Opens Add New Player in Gutenberg instead of the classic screen"
+msgstr ""
+
+#: build/onboarding.js:6
+msgid "Block editor for new players"
+msgstr ""
+
+#: build/onboarding.js:6
+msgid "With this on, <strong>Video Player &rsaquo; Add New Player</strong> opens in the Gutenberg block editor. You build the player from blocks — a Video File, YouTube, or Vimeo source — and set its options in the block sidebar."
+msgstr ""
+
+#: build/onboarding.js:6
+msgid "With it off, new players open in the classic screen instead. Either way the player still gets a shortcode you can paste anywhere."
+msgstr ""
+
+#: build/onboarding.js:6
+msgid "Which editor a player uses is recorded when that player is created, so changing this later only affects players you add from then on — existing ones keep opening in the editor they were built with."
+msgstr ""
+
+#: build/onboarding.js:6
+msgid "What's included with HTML5 Video Player"
+msgstr ""
+
+#: build/onboarding.js:6
+msgid "Everything below works right now on the free version. The Pro version adds multiple subtitles, a quality switcher, chapters, a watermark, password protection, sticky and popup players, VAST ads and more."
+msgstr ""
+
+#: build/onboarding.js:6
+msgid "MP4, WebM & OGG, plus YouTube and Vimeo"
+msgstr ""
+
+#: build/onboarding.js:6
+msgid "Embed a self-hosted file or paste a link — no re-encoding, no third-party account."
+msgstr ""
+
+#: build/onboarding.js:6
+msgid "Brand Color & Controls"
+msgstr ""
+
+#: build/onboarding.js:6
+msgid "Your brand color, every control button, playback speed, and autoplay, loop and mute per video."
+msgstr ""
+
+#: build/onboarding.js:6
+msgid "Gutenberg, Elementor & Shortcodes"
+msgstr ""
+
+#: build/onboarding.js:6
+msgid "Insert a player with a block, the Elementor widget, or a shortcode anywhere."
+msgstr ""
+
+#: build/onboarding.js:6
+msgid "Responsive & Mobile Ready"
+msgstr ""
+
+#: build/onboarding.js:6
+msgid "Adapts to any screen and works across every major browser."
+msgstr ""
+
+#: build/onboarding.js:6
 msgid "Last step — how will you add videos?"
 msgstr ""
 
-#: build/onboarding.js:1
+#: build/onboarding.js:6
 msgid "Pick how you usually build pages and the steps below will match. You can still use any of the other methods later."
 msgstr ""
 
-#: build/onboarding.js:1
+#: build/onboarding.js:6
 msgid "Preferred method"
 msgstr ""
 
-#: build/onboarding.js:1
-msgid "Shortcode"
-msgstr ""
-
-#: build/onboarding.js:1
+#: build/onboarding.js:6
 msgid "Paste [html5_video id=\"...\"] into any post or widget"
 msgstr ""
 
-#: build/onboarding.js:1
+#: build/onboarding.js:6
 msgid "Gutenberg"
 msgstr ""
 
-#: build/onboarding.js:1
+#: build/onboarding.js:6
 msgid "Insert the Video Player block in the editor"
 msgstr ""
 
-#: build/onboarding.js:1
+#: build/onboarding.js:6
 msgid "Elementor"
 msgstr ""
 
-#: build/onboarding.js:1
+#: build/onboarding.js:6
 msgid "Drag the HTML5 Video Player widget into a section"
 msgstr ""
 
-#: build/onboarding.js:1
+#: build/onboarding.js:6
 msgid "Visit <strong>Video Player &rsaquo; Demo & Help</strong> any time for live demos"
 msgstr ""
 
@@ -1500,4 +2969,39 @@ msgstr ""
 #: build/blocks/youtube/block.json
 msgctxt "block keyword"
 msgid "Youtube"
+msgstr ""
+
+#: inc/blocks/video-library/block.json
+msgctxt "block title"
+msgid "Video Library"
+msgstr ""
+
+#: inc/blocks/video-library/block.json
+msgctxt "block description"
+msgid "Show the videos of a video category as a grid or a list."
+msgstr ""
+
+#: inc/blocks/video-library/block.json
+msgctxt "block keyword"
+msgid "video"
+msgstr ""
+
+#: inc/blocks/video-library/block.json
+msgctxt "block keyword"
+msgid "library"
+msgstr ""
+
+#: inc/blocks/video-library/block.json
+msgctxt "block keyword"
+msgid "category"
+msgstr ""
+
+#: inc/blocks/video-library/block.json
+msgctxt "block keyword"
+msgid "grid"
+msgstr ""
+
+#: inc/blocks/video-library/block.json
+msgctxt "block keyword"
+msgid "playlist"
 msgstr ""

@@ -33,7 +33,7 @@ if ( ! class_exists( 'CSF_Field_background' ) ) {
         'background_auto_attributes'    => false,
         'compact'                       => false,
         'background_image_library'      => 'image',
-        'background_image_placeholder'  => esc_html__( 'Not selected', 'csf' ),
+        'background_image_placeholder'  => esc_html__( 'Not selected', 'html5-video-player' ),
       ) );
 
       if ( $args['compact'] ) {
@@ -69,7 +69,7 @@ if ( ! class_exists( 'CSF_Field_background' ) ) {
 
         echo '<div class="csf--color">';
 
-        echo ( ! empty( $args['background_gradient'] ) ) ? '<div class="csf--title">'. esc_html__( 'From', 'csf' ) .'</div>' : '';
+        echo ( ! empty( $args['background_gradient'] ) ) ? '<div class="csf--title">'. esc_html__( 'From', 'html5-video-player' ) .'</div>' : '';
 
         CSF::field( array(
           'id'      => 'background-color',
@@ -87,7 +87,7 @@ if ( ! class_exists( 'CSF_Field_background' ) ) {
 
         echo '<div class="csf--color">';
 
-        echo ( ! empty( $args['background_gradient'] ) ) ? '<div class="csf--title">'. esc_html__( 'To', 'csf' ) .'</div>' : '';
+        echo ( ! empty( $args['background_gradient'] ) ) ? '<div class="csf--title">'. esc_html__( 'To', 'html5-video-player' ) .'</div>' : '';
 
         CSF::field( array(
           'id'      => 'background-gradient-color',
@@ -105,17 +105,17 @@ if ( ! class_exists( 'CSF_Field_background' ) ) {
 
         echo '<div class="csf--color">';
 
-        echo ( ! empty( $args['background_gradient'] ) ) ? '<div class="csf---title">'. esc_html__( 'Direction', 'csf' ) .'</div>' : '';
+        echo ( ! empty( $args['background_gradient'] ) ) ? '<div class="csf---title">'. esc_html__( 'Direction', 'html5-video-player' ) .'</div>' : '';
 
         CSF::field( array(
           'id'          => 'background-gradient-direction',
           'type'        => 'select',
           'options'     => array(
-            ''          => esc_html__( 'Gradient Direction', 'csf' ),
-            'to bottom' => esc_html__( '&#8659; top to bottom', 'csf' ),
-            'to right'  => esc_html__( '&#8658; left to right', 'csf' ),
-            '135deg'    => esc_html__( '&#8664; corner top to right', 'csf' ),
-            '-135deg'   => esc_html__( '&#8665; corner top to left', 'csf' ),
+            ''          => esc_html__( 'Gradient Direction', 'html5-video-player' ),
+            'to bottom' => esc_html__( '&#8659; top to bottom', 'html5-video-player' ),
+            'to right'  => esc_html__( '&#8658; left to right', 'html5-video-player' ),
+            '135deg'    => esc_html__( '&#8664; corner top to right', 'html5-video-player' ),
+            '-135deg'   => esc_html__( '&#8665; corner top to left', 'html5-video-player' ),
           ),
         ), $this->value['background-gradient-direction'], $this->field_name(), 'field/background' );
 
@@ -158,16 +158,16 @@ if ( ! class_exists( 'CSF_Field_background' ) ) {
           'id'              => 'background-position',
           'type'            => 'select',
           'options'         => array(
-            ''              => esc_html__( 'Background Position', 'csf' ),
-            'left top'      => esc_html__( 'Left Top', 'csf' ),
-            'left center'   => esc_html__( 'Left Center', 'csf' ),
-            'left bottom'   => esc_html__( 'Left Bottom', 'csf' ),
-            'center top'    => esc_html__( 'Center Top', 'csf' ),
-            'center center' => esc_html__( 'Center Center', 'csf' ),
-            'center bottom' => esc_html__( 'Center Bottom', 'csf' ),
-            'right top'     => esc_html__( 'Right Top', 'csf' ),
-            'right center'  => esc_html__( 'Right Center', 'csf' ),
-            'right bottom'  => esc_html__( 'Right Bottom', 'csf' ),
+            ''              => esc_html__( 'Background Position', 'html5-video-player' ),
+            'left top'      => esc_html__( 'Left Top', 'html5-video-player' ),
+            'left center'   => esc_html__( 'Left Center', 'html5-video-player' ),
+            'left bottom'   => esc_html__( 'Left Bottom', 'html5-video-player' ),
+            'center top'    => esc_html__( 'Center Top', 'html5-video-player' ),
+            'center center' => esc_html__( 'Center Center', 'html5-video-player' ),
+            'center bottom' => esc_html__( 'Center Bottom', 'html5-video-player' ),
+            'right top'     => esc_html__( 'Right Top', 'html5-video-player' ),
+            'right center'  => esc_html__( 'Right Center', 'html5-video-player' ),
+            'right bottom'  => esc_html__( 'Right Bottom', 'html5-video-player' ),
           ),
         ), $this->value['background-position'], $this->field_name(), 'field/background' );
 
@@ -181,11 +181,11 @@ if ( ! class_exists( 'CSF_Field_background' ) ) {
           'id'          => 'background-repeat',
           'type'        => 'select',
           'options'     => array(
-            ''          => esc_html__( 'Background Repeat', 'csf' ),
-            'repeat'    => esc_html__( 'Repeat', 'csf' ),
-            'no-repeat' => esc_html__( 'No Repeat', 'csf' ),
-            'repeat-x'  => esc_html__( 'Repeat Horizontally', 'csf' ),
-            'repeat-y'  => esc_html__( 'Repeat Vertically', 'csf' ),
+            ''          => esc_html__( 'Background Repeat', 'html5-video-player' ),
+            'repeat'    => esc_html__( 'Repeat', 'html5-video-player' ),
+            'no-repeat' => esc_html__( 'No Repeat', 'html5-video-player' ),
+            'repeat-x'  => esc_html__( 'Repeat Horizontally', 'html5-video-player' ),
+            'repeat-y'  => esc_html__( 'Repeat Vertically', 'html5-video-player' ),
           ),
         ), $this->value['background-repeat'], $this->field_name(), 'field/background' );
 
@@ -199,9 +199,9 @@ if ( ! class_exists( 'CSF_Field_background' ) ) {
           'id'       => 'background-attachment',
           'type'     => 'select',
           'options'  => array(
-            ''       => esc_html__( 'Background Attachment', 'csf' ),
-            'scroll' => esc_html__( 'Scroll', 'csf' ),
-            'fixed'  => esc_html__( 'Fixed', 'csf' ),
+            ''       => esc_html__( 'Background Attachment', 'html5-video-player' ),
+            'scroll' => esc_html__( 'Scroll', 'html5-video-player' ),
+            'fixed'  => esc_html__( 'Fixed', 'html5-video-player' ),
           ),
         ), $this->value['background-attachment'], $this->field_name(), 'field/background' );
 
@@ -215,10 +215,10 @@ if ( ! class_exists( 'CSF_Field_background' ) ) {
           'id'        => 'background-size',
           'type'      => 'select',
           'options'   => array(
-            ''        => esc_html__( 'Background Size', 'csf' ),
-            'cover'   => esc_html__( 'Cover', 'csf' ),
-            'contain' => esc_html__( 'Contain', 'csf' ),
-            'auto'    => esc_html__( 'Auto', 'csf' ),
+            ''        => esc_html__( 'Background Size', 'html5-video-player' ),
+            'cover'   => esc_html__( 'Cover', 'html5-video-player' ),
+            'contain' => esc_html__( 'Contain', 'html5-video-player' ),
+            'auto'    => esc_html__( 'Auto', 'html5-video-player' ),
           ),
         ), $this->value['background-size'], $this->field_name(), 'field/background' );
 
@@ -232,10 +232,10 @@ if ( ! class_exists( 'CSF_Field_background' ) ) {
           'id'            => 'background-origin',
           'type'          => 'select',
           'options'       => array(
-            ''            => esc_html__( 'Background Origin', 'csf' ),
-            'padding-box' => esc_html__( 'Padding Box', 'csf' ),
-            'border-box'  => esc_html__( 'Border Box', 'csf' ),
-            'content-box' => esc_html__( 'Content Box', 'csf' ),
+            ''            => esc_html__( 'Background Origin', 'html5-video-player' ),
+            'padding-box' => esc_html__( 'Padding Box', 'html5-video-player' ),
+            'border-box'  => esc_html__( 'Border Box', 'html5-video-player' ),
+            'content-box' => esc_html__( 'Content Box', 'html5-video-player' ),
           ),
         ), $this->value['background-origin'], $this->field_name(), 'field/background' );
 
@@ -249,10 +249,10 @@ if ( ! class_exists( 'CSF_Field_background' ) ) {
           'id'            => 'background-clip',
           'type'          => 'select',
           'options'       => array(
-            ''            => esc_html__( 'Background Clip', 'csf' ),
-            'border-box'  => esc_html__( 'Border Box', 'csf' ),
-            'padding-box' => esc_html__( 'Padding Box', 'csf' ),
-            'content-box' => esc_html__( 'Content Box', 'csf' ),
+            ''            => esc_html__( 'Background Clip', 'html5-video-player' ),
+            'border-box'  => esc_html__( 'Border Box', 'html5-video-player' ),
+            'padding-box' => esc_html__( 'Padding Box', 'html5-video-player' ),
+            'content-box' => esc_html__( 'Content Box', 'html5-video-player' ),
           ),
         ), $this->value['background-clip'], $this->field_name(), 'field/background' );
 
@@ -266,17 +266,17 @@ if ( ! class_exists( 'CSF_Field_background' ) ) {
           'id'            => 'background-blend-mode',
           'type'          => 'select',
           'options'       => array(
-            ''            => esc_html__( 'Background Blend Mode', 'csf' ),
-            'normal'      => esc_html__( 'Normal', 'csf' ),
-            'multiply'    => esc_html__( 'Multiply', 'csf' ),
-            'screen'      => esc_html__( 'Screen', 'csf' ),
-            'overlay'     => esc_html__( 'Overlay', 'csf' ),
-            'darken'      => esc_html__( 'Darken', 'csf' ),
-            'lighten'     => esc_html__( 'Lighten', 'csf' ),
-            'color-dodge' => esc_html__( 'Color Dodge', 'csf' ),
-            'saturation'  => esc_html__( 'Saturation', 'csf' ),
-            'color'       => esc_html__( 'Color', 'csf' ),
-            'luminosity'  => esc_html__( 'Luminosity', 'csf' ),
+            ''            => esc_html__( 'Background Blend Mode', 'html5-video-player' ),
+            'normal'      => esc_html__( 'Normal', 'html5-video-player' ),
+            'multiply'    => esc_html__( 'Multiply', 'html5-video-player' ),
+            'screen'      => esc_html__( 'Screen', 'html5-video-player' ),
+            'overlay'     => esc_html__( 'Overlay', 'html5-video-player' ),
+            'darken'      => esc_html__( 'Darken', 'html5-video-player' ),
+            'lighten'     => esc_html__( 'Lighten', 'html5-video-player' ),
+            'color-dodge' => esc_html__( 'Color Dodge', 'html5-video-player' ),
+            'saturation'  => esc_html__( 'Saturation', 'html5-video-player' ),
+            'color'       => esc_html__( 'Color', 'html5-video-player' ),
+            'luminosity'  => esc_html__( 'Luminosity', 'html5-video-player' ),
           ),
         ), $this->value['background-blend-mode'], $this->field_name(), 'field/background' );
 

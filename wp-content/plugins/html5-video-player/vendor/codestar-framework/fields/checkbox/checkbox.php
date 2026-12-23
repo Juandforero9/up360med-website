@@ -20,7 +20,7 @@ if ( ! class_exists( 'CSF_Field_checkbox' ) ) {
         'inline'         => false,
         'query_args'     => array(),
         'check_all'      => false,
-        'check_all_text' => esc_html__( 'Check/Uncheck All' ),
+        'check_all_text' => esc_html__( 'Check/Uncheck All', 'html5-video-player' ),
       ) );
 
       $inline_class = ( $args['inline'] ) ? ' class="csf--inline-list"' : '';
@@ -79,7 +79,7 @@ if ( ! class_exists( 'CSF_Field_checkbox' ) ) {
 
         } else {
 
-          echo ( ! empty( $this->field['empty_message'] ) ) ? esc_attr( $this->field['empty_message'] ) : esc_html__( 'No data available.', 'csf' );
+          echo ( ! empty( $this->field['empty_message'] ) ) ? esc_attr( $this->field['empty_message'] ) : esc_html__( 'No data available.', 'html5-video-player' );
 
         }
 

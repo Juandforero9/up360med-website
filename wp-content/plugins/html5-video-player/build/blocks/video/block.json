@@ -77,6 +77,8 @@
         "playsinline": true,
         "seekTime": 10,
         "volume": 1,
+        "defaultVolume": "",
+        "fit": "contain",
         "muted": false,
         "hideControls": true,
         "resetOnEnd": false,
@@ -221,16 +223,16 @@
     }
   },
   "viewStyle": [
-    "bplugins-plyrio",
+    "h5vp-plyr",
     "h5vp-view"
   ],
   "editorStyle": [
     "h5vp-blocks",
-    "bplugins-plyrio"
+    "h5vp-plyr"
   ],
   "editorScript": [
     "h5vp-blocks",
-    "bplugins-plyrio",
+    "h5vp-plyr",
     "wp-util",
     "wp-data",
     "wp-block-editor"

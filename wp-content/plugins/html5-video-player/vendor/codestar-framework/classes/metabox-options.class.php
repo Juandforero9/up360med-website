@@ -258,7 +258,7 @@ if ( ! class_exists( 'CSF_Metabox' ) ) {
 
               } else {
 
-                echo '<div class="csf-no-option">'. esc_html__( 'No data available.', 'csf' ) .'</div>';
+                echo '<div class="csf-no-option">'. esc_html__( 'No data available.', 'html5-video-player' ) .'</div>';
 
               }
 
@@ -275,8 +275,8 @@ if ( ! class_exists( 'CSF_Metabox' ) ) {
               echo '<div class="csf-sections-reset">';
               echo '<label>';
               echo '<input type="checkbox" name="'. esc_attr( $this->unique ) .'[_reset]" />';
-              echo '<span class="button csf-button-reset">'. esc_html__( 'Reset', 'csf' ) .'</span>';
-              echo '<span class="button csf-button-cancel">'. sprintf( '<small>( %s )</small> %s', esc_html__( 'update post', 'csf' ), esc_html__( 'Cancel', 'csf' ) ) .'</span>';
+              echo '<span class="button csf-button-reset">'. esc_html__( 'Reset', 'html5-video-player' ) .'</span>';
+              echo '<span class="button csf-button-cancel">'. sprintf( '<small>( %s )</small> %s', esc_html__( 'update post', 'html5-video-player' ), esc_html__( 'Cancel', 'html5-video-player' ) ) .'</span>';
               echo '</label>';
               echo '</div>';
 
@@ -304,6 +304,11 @@ if ( ! class_exists( 'CSF_Metabox' ) ) {
       $nonce    = ( ! empty( $_POST[ $noncekey ] ) ) ? sanitize_text_field( wp_unslash( $_POST[ $noncekey ] ) ) : '';
 
       if ( ( defined( 'DOING_AUTOSAVE' ) && DOING_AUTOSAVE ) || ! wp_verify_nonce( $nonce, 'csf_metabox_nonce' ) ) {
+        return $post_id;
+      }
+
+      // bPlugins: the nonce proves the form, not the user's right to change this post.
+      if ( ! current_user_can( 'edit_post', $post_id ) ) {
         return $post_id;
       }
 

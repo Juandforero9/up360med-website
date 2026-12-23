@@ -17,9 +17,9 @@ if ( ! class_exists( 'CSF_Field_link' ) ) {
     public function render() {
 
       $args = wp_parse_args( $this->field, array(
-        'add_title'    => esc_html__( 'Add Link', 'csf' ),
-        'edit_title'   => esc_html__( 'Edit Link', 'csf' ),
-        'remove_title' => esc_html__( 'Remove Link', 'csf' ),
+        'add_title'    => esc_html__( 'Add Link', 'html5-video-player' ),
+        'edit_title'   => esc_html__( 'Edit Link', 'html5-video-player' ),
+        'remove_title' => esc_html__( 'Remove Link', 'html5-video-player' ),
       ) );
 
       $default_values = array(
@@ -68,8 +68,9 @@ if ( ! class_exists( 'CSF_Field_link' ) ) {
 
     public function add_wp_link_dialog() {
 
-      if ( ! class_exists( '_WP_Editors' ) ) {
-        require_once ABSPATH . WPINC .'/class-wp-editor.php';
+      // bPlugins: no direct core include; wp_enqueue_editor() loads the editor class itself.
+      if ( ! class_exists( '_WP_Editors', false ) ) {
+        wp_enqueue_editor();
       }
 
       wp_print_styles( 'editor-buttons' );

@@ -1,6 +1,20 @@
 <?php if ( ! defined( 'ABSPATH' ) ) { die; } // Cannot access directly.
 /**
  *
+ * Only a registered options panel of this site, edited by someone allowed to manage options.
+ * (bPlugins hardening: the stock framework only checked the nonce and accepted any option name.)
+ *
+ */
+if ( ! function_exists( 'csf_can_manage_unique' ) ) {
+  function csf_can_manage_unique( $unique ) {
+    if ( ! current_user_can( 'manage_options' ) ) {
+      return false;
+    }
+    return ! empty( $unique ) && class_exists( 'CSF' ) && isset( CSF::$args['admin_options'][ $unique ] );
+  }
+}
+/**
+ *
  * Get icons from admin ajax
  *
  * @since 1.0.0
@@ -13,7 +27,11 @@ if ( ! function_exists( 'csf_get_icons' ) ) {
     $nonce = ( ! empty( $_POST[ 'nonce' ] ) ) ? sanitize_text_field( wp_unslash( $_POST[ 'nonce' ] ) ) : '';
 
     if ( ! wp_verify_nonce( $nonce, 'csf_icon_nonce' ) ) {
-      wp_send_json_error( array( 'error' => esc_html__( 'Error: Invalid nonce verification.', 'csf' ) ) );
+      wp_send_json_error( array( 'error' => esc_html__( 'Error: Invalid nonce verification.', 'html5-video-player' ) ) );
+    }
+
+    if ( ! current_user_can( 'edit_posts' ) ) {
+      wp_send_json_error( array( 'error' => esc_html__( 'Error: You are not allowed to do this.', 'html5-video-player' ) ) );
     }
 
     ob_start();
@@ -38,7 +56,7 @@ if ( ! function_exists( 'csf_get_icons' ) ) {
 
     } else {
 
-      echo '<div class="csf-error-text">'. esc_html__( 'No data available.', 'csf' ) .'</div>';
+      echo '<div class="csf-error-text">'. esc_html__( 'No data available.', 'html5-video-player' ) .'</div>';
 
     }
 
@@ -65,11 +83,11 @@ if ( ! function_exists( 'csf_export' ) ) {
     $unique = ( ! empty( $_GET[ 'unique' ] ) ) ? sanitize_text_field( wp_unslash( $_GET[ 'unique' ] ) ) : '';
 
     if ( ! wp_verify_nonce( $nonce, 'csf_backup_nonce' ) ) {
-      die( esc_html__( 'Error: Invalid nonce verification.', 'csf' ) );
+      die( esc_html__( 'Error: Invalid nonce verification.', 'html5-video-player' ) );
     }
 
-    if ( empty( $unique ) ) {
-      die( esc_html__( 'Error: Invalid key.', 'csf' ) );
+    if ( ! csf_can_manage_unique( $unique ) ) {
+      die( esc_html__( 'Error: Invalid key.', 'html5-video-player' ) );
     }
 
     // Export
@@ -79,7 +97,7 @@ if ( ! function_exists( 'csf_export' ) ) {
     header('Pragma: no-cache');
     header('Expires: 0');
 
-    echo json_encode( get_option( $unique ) );
+    echo wp_json_encode( get_option( $unique ) );
 
     die();
 
@@ -103,15 +121,15 @@ if ( ! function_exists( 'csf_import_ajax' ) ) {
     $data   = ( ! empty( $_POST[ 'data' ] ) ) ? wp_kses_post_deep( json_decode( wp_unslash( trim( $_POST[ 'data' ] ) ), true ) ) : array();
 
     if ( ! wp_verify_nonce( $nonce, 'csf_backup_nonce' ) ) {
-      wp_send_json_error( array( 'error' => esc_html__( 'Error: Invalid nonce verification.', 'csf' ) ) );
+      wp_send_json_error( array( 'error' => esc_html__( 'Error: Invalid nonce verification.', 'html5-video-player' ) ) );
     }
 
-    if ( empty( $unique ) ) {
-      wp_send_json_error( array( 'error' => esc_html__( 'Error: Invalid key.', 'csf' ) ) );
+    if ( ! csf_can_manage_unique( $unique ) ) {
+      wp_send_json_error( array( 'error' => esc_html__( 'Error: Invalid key.', 'html5-video-player' ) ) );
     }
 
     if ( empty( $data ) || ! is_array( $data ) ) {
-      wp_send_json_error( array( 'error' => esc_html__( 'Error: The response is not a valid JSON response.', 'csf' ) ) );
+      wp_send_json_error( array( 'error' => esc_html__( 'Error: The response is not a valid JSON response.', 'html5-video-player' ) ) );
     }
 
     // Success
@@ -138,7 +156,11 @@ if ( ! function_exists( 'csf_reset_ajax' ) ) {
     $unique = ( ! empty( $_POST[ 'unique' ] ) ) ? sanitize_text_field( wp_unslash( $_POST[ 'unique' ] ) ) : '';
 
     if ( ! wp_verify_nonce( $nonce, 'csf_backup_nonce' ) ) {
-      wp_send_json_error( array( 'error' => esc_html__( 'Error: Invalid nonce verification.', 'csf' ) ) );
+      wp_send_json_error( array( 'error' => esc_html__( 'Error: Invalid nonce verification.', 'html5-video-player' ) ) );
+    }
+
+    if ( ! csf_can_manage_unique( $unique ) ) {
+      wp_send_json_error( array( 'error' => esc_html__( 'Error: Invalid key.', 'html5-video-player' ) ) );
     }
 
     // Success
@@ -167,17 +189,25 @@ if ( ! function_exists( 'csf_chosen_ajax' ) ) {
     $query = ( ! empty( $_POST[ 'query_args' ] ) ) ? wp_kses_post_deep( $_POST[ 'query_args' ] ) : array();
 
     if ( ! wp_verify_nonce( $nonce, 'csf_chosen_ajax_nonce' ) ) {
-      wp_send_json_error( array( 'error' => esc_html__( 'Error: Invalid nonce verification.', 'csf' ) ) );
+      wp_send_json_error( array( 'error' => esc_html__( 'Error: Invalid nonce verification.', 'html5-video-player' ) ) );
     }
 
     if ( empty( $type ) || empty( $term ) ) {
-      wp_send_json_error( array( 'error' => esc_html__( 'Error: Invalid term ID.', 'csf' ) ) );
+      wp_send_json_error( array( 'error' => esc_html__( 'Error: Invalid term ID.', 'html5-video-player' ) ) );
     }
 
     $capability = apply_filters( 'csf_chosen_ajax_capability', 'manage_options' );
 
     if ( ! current_user_can( $capability ) ) {
-      wp_send_json_error( array( 'error' => esc_html__( 'Error: You do not have permission to do that.', 'csf' ) ) );
+      wp_send_json_error( array( 'error' => esc_html__( 'Error: You do not have permission to do that.', 'html5-video-player' ) ) );
+    }
+
+    // bPlugins change: only the built-in option types are looked up here. Any other value of "type" would be
+    // called as a PHP function by CSF_Fields::field_data(), so it is refused.
+    $allowed_types = array( 'page', 'pages', 'post', 'posts', 'category', 'categories', 'tag', 'tags', 'menu', 'menus', 'user', 'users', 'sidebar', 'sidebars', 'role', 'roles', 'post_type', 'post_types', 'location', 'locations' );
+
+    if ( ! in_array( $type, $allowed_types, true ) ) {
+      wp_send_json_error( array( 'error' => esc_html__( 'Error: Invalid term ID.', 'html5-video-player' ) ) );
     }
 
     // Success

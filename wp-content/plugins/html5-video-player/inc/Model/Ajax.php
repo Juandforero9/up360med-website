@@ -59,9 +59,16 @@ class Ajax
             wp_send_json_error('403 Forbidden');
         }
 
-        // Raw request data. Models are responsible for whitelisting/sanitizing
-        // every field before it reaches the DB layer.
-        $this->params = wp_unslash($_POST);
+        // Only the fields the allowed model methods use are read from the request,
+        // one by one; the models sanitize them again before they reach the database.
+        $this->params = [];
+        foreach (['model', 'method', 'title', 'src', 'type', 'post_id'] as $key) {
+            // phpcs:ignore WordPress.Security.NonceVerification.Missing -- Verified above.
+            if (isset($_POST[$key]) && is_scalar($_POST[$key])) {
+                // phpcs:ignore WordPress.Security.NonceVerification.Missing -- Verified above.
+                $this->params[$key] = sanitize_text_field(wp_unslash($_POST[$key]));
+            }
+        }
         $this->requestType = 'POST';
         $this->proceedRequest();
     }

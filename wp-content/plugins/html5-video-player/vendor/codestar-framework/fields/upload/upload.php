@@ -21,8 +21,8 @@ if ( ! class_exists( 'CSF_Field_upload' ) ) {
         'preview'        => false,
         'preview_width'  => '',
         'preview_height' => '',
-        'button_title'   => esc_html__( 'Upload', 'csf' ),
-        'remove_title'   => esc_html__( 'Remove', 'csf' ),
+        'button_title'   => esc_html__( 'Upload', 'html5-video-player' ),
+        'remove_title'   => esc_html__( 'Remove', 'html5-video-player' ),
       ) );
 
       echo $this->field_before();

@@ -47,14 +47,4 @@ class Videos
             KEY deleted_at (deleted_at)
             ", $this->version);
     }
-
-    /**
-     * Uninstall tables
-     *
-     * @return void
-     */
-    public function uninstall()
-    {
-        $this->table->drop($this->getName());
-    }
 }
