@@ -1,15 +1,36 @@
-# Translation of WordPress - 7.1.x - Development - Administration - Network Admin in Spanish (Colombia)
-# This file is distributed under the same license as the WordPress - 7.1.x - Development - Administration - Network Admin package.
+# Translation of WordPress - 7.2.x - Development - Administration - Network Admin in Spanish (Colombia)
+# This file is distributed under the same license as the WordPress - 7.2.x - Development - Administration - Network Admin package.
 msgid ""
 msgstr ""
-"PO-Revision-Date: 2025-11-16 01:19:35+0000\n"
+"PO-Revision-Date: 2026-11-25 00:35:11+0000\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=n != 1;\n"
 "X-Generator: GlotPress/4.1.0\n"
 "Language: es_CO\n"
-"Project-Id-Version: WordPress - 7.1.x - Development - Administration - Network Admin\n"
+"Project-Id-Version: WordPress - 7.2.x - Development - Administration - Network Admin\n"
+
+#: wp-admin/network/users.php:289
+msgid "You can sort the table by clicking on any of the table headings."
+msgstr "Puedes ordenar la tabla haciendo clic en cualquiera de los encabezados de la tabla."
+
+#: wp-admin/network/sites.php:32
+msgid "This is the main table of all sites on this network."
+msgstr "Esta es la tabla principal de todos los sitios en esta red."
+
+#. translators: %s: New network admin email address.
+#: wp-admin/network/settings.php:184
+msgid "The network admin email address has not been updated yet. Please check the inbox at %s for a confirmation email."
+msgstr "La dirección de correo electrónico del administrador de la red no se ha actualizado todavía. Por favor, comprueba la bandeja de entrada de %s para ver si llegó el correo electrónico de confirmación."
+
+#: wp-admin/network/settings.php:165
+msgid "Network admin email updated."
+msgstr "Se ha actualizado el correo electrónico del administrador de red."
+
+#: wp-admin/network/users.php:343
+msgid "No users were deleted because no user was selected for content reassignment."
+msgstr "No se ha borrado ningún usuario porque no ha sido seleccionado ninguno para la reasignación de contenidos."
 
 #: wp-admin/network/sites.php:361
 msgid "Site flagged for deletion."
@@ -49,17 +70,17 @@ msgstr "Estás a punto de marcar el sito %s para el borrado."
 msgid "You are about to remove the deletion flag from the site %s."
 msgstr "Estás a punto de quitar la marca de borrado del sitio %s."
 
-#: wp-admin/includes/class-wp-ms-sites-list-table.php:796
+#: wp-admin/includes/class-wp-ms-sites-list-table.php:737
 msgid "Flag for Deletion"
 msgstr "Marcado para el borrado"
 
-#: wp-admin/includes/class-wp-ms-sites-list-table.php:785
+#: wp-admin/includes/class-wp-ms-sites-list-table.php:726
 msgctxt "site"
 msgid "Remove Deletion Flag"
 msgstr "Quitar marca de borrado"
 
 #. translators: %s: Number of sites.
-#: wp-admin/includes/class-wp-ms-sites-list-table.php:265
+#: wp-admin/includes/class-wp-ms-sites-list-table.php:257
 msgid "Flagged for Deletion <span class=\"count\">(%s)</span>"
 msgid_plural "Flagged for Deletion <span class=\"count\">(%s)</span>"
 msgstr[0] "Marcado para el borrado <span class=\"count\">(%s)</span>"
@@ -86,7 +107,7 @@ msgstr "Borrar este sitio permanentemente"
 msgid "Visit to go to the front-end of the live site."
 msgstr "Visitar para ir a la portada del sitio público."
 
-#: wp-admin/network/settings.php:64
+#: wp-admin/network/settings.php:70
 msgid "<a href=\"https://developer.wordpress.org/advanced-administration/multisite/admin/settings/\">Documentation on Network Settings</a>"
 msgstr "<a href=\"https://developer.wordpress.org/advanced-administration/multisite/admin/settings/\">Documentación sobre ajustes de red</a>"
 
@@ -106,27 +127,27 @@ msgstr "https://developer.wordpress.org/advanced-administration/server/web-serve
 msgid "Missing site title."
 msgstr "Falta el título del sitio."
 
-#: wp-admin/includes/class-wp-ms-users-list-table.php:218
+#: wp-admin/includes/class-wp-ms-users-list-table.php:225
 msgid "Table ordered by User Registered Date."
 msgstr "Tabla ordenada por Fecha de Registro del Usuario."
 
-#: wp-admin/includes/class-wp-ms-themes-list-table.php:358
+#: wp-admin/includes/class-wp-ms-themes-list-table.php:371
 msgid "Table ordered by Theme Name."
 msgstr "Tabla ordenada por nombre del tema."
 
-#: wp-admin/includes/class-wp-ms-sites-list-table.php:427
+#: wp-admin/includes/class-wp-ms-sites-list-table.php:400
 msgid "Table ordered by Site Registered Date."
 msgstr "Tabla ordenada por Fecha de Registro del Sitio."
 
-#: wp-admin/includes/class-wp-ms-sites-list-table.php:426
+#: wp-admin/includes/class-wp-ms-sites-list-table.php:399
 msgid "Table ordered by Last Updated."
 msgstr "Tabla ordenada por última actualización."
 
-#: wp-admin/includes/class-wp-ms-sites-list-table.php:421
+#: wp-admin/includes/class-wp-ms-sites-list-table.php:394
 msgid "Table ordered by Site Path."
 msgstr "Tabla ordenada por Ruta del sitio."
 
-#: wp-admin/includes/class-wp-ms-sites-list-table.php:418
+#: wp-admin/includes/class-wp-ms-sites-list-table.php:391
 msgid "Table ordered by Site Domain Name."
 msgstr "Tabla ordenada por nombre de dominio del sitio."
 
@@ -160,12 +181,12 @@ msgid "You should back up your existing %s file."
 msgstr "Deberías hacer una copia de seguridad de tu archivo %s existente."
 
 #. translators: %s: Theme name.
-#: wp-admin/includes/class-wp-ms-themes-list-table.php:759
+#: wp-admin/includes/class-wp-ms-themes-list-table.php:772
 msgid "Visit theme site for %s"
 msgstr "Visita el sitio del tema %s"
 
 #. translators: %s: Theme name.
-#: wp-admin/includes/class-wp-ms-themes-list-table.php:772
+#: wp-admin/includes/class-wp-ms-themes-list-table.php:785
 msgid "Child theme of %s"
 msgstr "Tema hijo de %s"
 
@@ -174,7 +195,7 @@ msgctxt "site"
 msgid "Public"
 msgstr "Público"
 
-#: wp-admin/includes/class-wp-ms-sites-list-table.php:308
+#: wp-admin/includes/class-wp-ms-sites-list-table.php:300
 msgctxt "site"
 msgid "Not spam"
 msgstr "No es spam"
@@ -202,18 +223,18 @@ msgstr "Lo siento, no tienes permisos para cambiar ajustes de actualización aut
 msgid "It seems your network is running with Nginx web server. <a href=\"%s\">Learn more about further configuration</a>."
 msgstr "Parece que tu red se está ejecutando con un servidor web Nginx. <a href=\"%s\">Aprende más sobre las configuraciones</a>."
 
-#: wp-admin/includes/class-wp-ms-sites-list-table.php:526
-#: wp-admin/includes/class-wp-ms-sites-list-table.php:551
-#: wp-admin/includes/class-wp-ms-users-list-table.php:346
+#: wp-admin/includes/class-wp-ms-sites-list-table.php:476
+#: wp-admin/includes/class-wp-ms-sites-list-table.php:493
+#: wp-admin/includes/class-wp-ms-users-list-table.php:347
 msgid "Y/m/d g:i:s a"
 msgstr "d/m/Y H:i:s"
 
-#: wp-admin/includes/class-wp-ms-themes-list-table.php:328
+#: wp-admin/includes/class-wp-ms-themes-list-table.php:341
 msgid "No themes are currently available."
 msgstr "Actualmente no hay ningún tema disponible."
 
 #. translators: %s: Number of sites.
-#: wp-admin/includes/class-wp-ms-sites-list-table.php:258
+#: wp-admin/includes/class-wp-ms-sites-list-table.php:250
 msgctxt "sites"
 msgid "Spam <span class=\"count\">(%s)</span>"
 msgid_plural "Spam <span class=\"count\">(%s)</span>"
@@ -221,28 +242,28 @@ msgstr[0] "Spam <span class=\"count\">(%s)</span>"
 msgstr[1] "Spams <span class=\"count\">(%s)</span>"
 
 #. translators: %s: Number of sites.
-#: wp-admin/includes/class-wp-ms-sites-list-table.php:252
+#: wp-admin/includes/class-wp-ms-sites-list-table.php:244
 msgid "Mature <span class=\"count\">(%s)</span>"
 msgid_plural "Mature <span class=\"count\">(%s)</span>"
 msgstr[0] "Antiguo <span class=\"count\">(%s)</span>"
 msgstr[1] "Antiguos <span class=\"count\">(%s)</span>"
 
 #. translators: %s: Number of sites.
-#: wp-admin/includes/class-wp-ms-sites-list-table.php:246
+#: wp-admin/includes/class-wp-ms-sites-list-table.php:238
 msgid "Archived <span class=\"count\">(%s)</span>"
 msgid_plural "Archived <span class=\"count\">(%s)</span>"
 msgstr[0] "Archivado <span class=\"count\">(%s)</span>"
 msgstr[1] "Archivados <span class=\"count\">(%s)</span>"
 
 #. translators: %s: Number of sites.
-#: wp-admin/includes/class-wp-ms-sites-list-table.php:240
+#: wp-admin/includes/class-wp-ms-sites-list-table.php:232
 msgid "Public <span class=\"count\">(%s)</span>"
 msgid_plural "Public <span class=\"count\">(%s)</span>"
 msgstr[0] "Público <span class=\"count\">(%s)</span>"
 msgstr[1] "Públicos <span class=\"count\">(%s)</span>"
 
 #. translators: %s: Number of sites.
-#: wp-admin/includes/class-wp-ms-sites-list-table.php:233
+#: wp-admin/includes/class-wp-ms-sites-list-table.php:225
 msgctxt "sites"
 msgid "All <span class=\"count\">(%s)</span>"
 msgid_plural "All <span class=\"count\">(%s)</span>"
@@ -250,14 +271,14 @@ msgstr[0] "Todo <span class=\"count\">(%s)</span>"
 msgstr[1] "Todos <span class=\"count\">(%s)</span>"
 
 #. translators: %s: Number of themes.
-#: wp-admin/includes/class-wp-ms-themes-list-table.php:420
+#: wp-admin/includes/class-wp-ms-themes-list-table.php:433
 msgctxt "themes"
 msgid "Update Available <span class=\"count\">(%s)</span>"
 msgid_plural "Update Available <span class=\"count\">(%s)</span>"
 msgstr[0] "Actualización disponible <span class=\"count\">(%s)</span>"
 msgstr[1] "Actualizaciones disponibles <span class=\"count\">(%s)</span>"
 
-#: wp-admin/includes/class-wp-ms-sites-list-table.php:675
+#: wp-admin/includes/class-wp-ms-sites-list-table.php:616
 msgid "Main"
 msgstr "Principal"
 
@@ -274,7 +295,7 @@ msgstr "La constante %s no se puede definir al crear una red."
 msgid "You are about to delete the following sites:"
 msgstr "Usted está a punto de eliminar los siguientes sitios:"
 
-#: wp-admin/network/site-new.php:288
+#: wp-admin/network/site-new.php:293
 msgid "The username and a link to set the password will be mailed to this email address."
 msgstr "El nombre de usuario y un enlace para establecer la contraseña se enviarán a la dirección de correo electrónico."
 
@@ -282,8 +303,8 @@ msgstr "El nombre de usuario y un enlace para establecer la contraseña se envia
 msgid "User could not be added to this site."
 msgstr "No se pudo añadir al usuario a este sitio."
 
-#. translators: %s: New network admin email.
-#: wp-admin/network/settings.php:177
+#. translators: %s: New network admin email address.
+#: wp-admin/network/settings.php:213
 msgid "There is a pending change of the network admin email to %s."
 msgstr "Se encuentra pendiente un cambio del email del administrador de la red a %s."
 
@@ -291,7 +312,7 @@ msgstr "Se encuentra pendiente un cambio del email del administrador de la red a
 msgid "Sub-domain Installation"
 msgstr "Instalación en Subdominio"
 
-#: wp-admin/includes/class-wp-ms-themes-list-table.php:965
+#: wp-admin/includes/class-wp-ms-themes-list-table.php:982
 msgid "Active Child Theme"
 msgstr "Tema Hijo Activo"
 
@@ -300,7 +321,7 @@ msgid "Sub-directory Installation"
 msgstr "Instalación en Subdirectorio"
 
 #. translators: %s: File size in kilobytes.
-#: wp-admin/network/settings.php:438
+#: wp-admin/network/settings.php:470
 msgid "%s KB"
 msgstr "%s KB"
 
@@ -327,11 +348,11 @@ msgstr "Lo sentimos, no estas autorizado para eliminar plantillas para ese sitio
 msgid "Add the following to your %1$s file in %2$s <strong>above</strong> the line reading %3$s:"
 msgstr "Agrega lo siguiente a tu %1$s  archivo en %2$s <strong>arriba</strong> de la linea que lee %3$s:"
 
-#: wp-admin/network/settings.php:381
+#: wp-admin/network/settings.php:413
 msgid "First Comment Email"
 msgstr "Primer comentario de correo electrónico"
 
-#: wp-admin/network/settings.php:385
+#: wp-admin/network/settings.php:417
 msgid "The email address of the first comment author on a new site."
 msgstr "El primer correo electrónico del primer comentario del autor en un sitio nuevo."
 
@@ -372,7 +393,7 @@ msgstr "Estas claves únicaa de autenticación no se encuentran también en tu %
 msgid "This unique authentication key is also missing from your %s file."
 msgstr "esta clave única de autenticación no se encuentra también en tu  %s archivo."
 
-#: wp-admin/network/site-new.php:230
+#: wp-admin/network/site-new.php:235
 msgid "Only lowercase letters (a-z), numbers, and hyphens are allowed."
 msgstr "Solo letras minúsculas (a-z), números y guiones están permitidos."
 
@@ -415,55 +436,50 @@ msgstr "Archivado"
 msgid "Mature"
 msgstr "Mature"
 
-#: wp-admin/includes/class-wp-ms-sites-list-table.php:218
+#: wp-admin/includes/class-wp-ms-sites-list-table.php:210
 msgid "No sites found."
 msgstr "Sitios no encontrados."
 
 #: wp-admin/includes/class-wp-ms-sites-list-table.php:39
-#: wp-admin/includes/class-wp-ms-sites-list-table.php:844
+#: wp-admin/includes/class-wp-ms-sites-list-table.php:785
 #: wp-admin/network/site-info.php:204
 msgctxt "site"
 msgid "Spam"
 msgstr "Spam"
 
-#: wp-admin/includes/class-wp-ms-sites-list-table.php:833
+#: wp-admin/includes/class-wp-ms-sites-list-table.php:774
 msgctxt "site"
 msgid "Not Spam"
 msgstr "No es Spam"
 
-#: wp-admin/includes/class-wp-ms-sites-list-table.php:387
-#: wp-admin/includes/class-wp-ms-sites-list-table.php:426
+#: wp-admin/includes/class-wp-ms-sites-list-table.php:360
+#: wp-admin/includes/class-wp-ms-sites-list-table.php:399
 #: wp-admin/network/site-info.php:195
 msgid "Last Updated"
 msgstr "Ultima actualización"
 
-#: wp-admin/includes/class-wp-ms-sites-list-table.php:388
-#: wp-admin/includes/class-wp-ms-sites-list-table.php:427
+#: wp-admin/includes/class-wp-ms-sites-list-table.php:361
+#: wp-admin/includes/class-wp-ms-sites-list-table.php:400
 #: wp-admin/network/site-info.php:191
 msgctxt "site"
 msgid "Registered"
 msgstr "Registrado"
 
-#. translators: 1: Site title, 2: Site tagline.
-#: wp-admin/includes/class-wp-ms-sites-list-table.php:502
-msgid "%1$s &#8211; %2$s"
-msgstr "%1$s &#8211; %2$s"
-
-#: wp-admin/includes/class-wp-ms-sites-list-table.php:530
+#: wp-admin/includes/class-wp-ms-sites-list-table.php:479
 msgid "Never"
 msgstr "Nunca"
 
-#: wp-admin/includes/class-wp-ms-sites-list-table.php:809
+#: wp-admin/includes/class-wp-ms-sites-list-table.php:750
 msgid "Unarchive"
 msgstr "Desarchivar"
 
-#: wp-admin/includes/class-wp-ms-sites-list-table.php:820
+#: wp-admin/includes/class-wp-ms-sites-list-table.php:761
 msgctxt "verb; site"
 msgid "Archive"
 msgstr "Archivar"
 
 #. translators: %s: Number of themes.
-#: wp-admin/includes/class-wp-ms-themes-list-table.php:393
+#: wp-admin/includes/class-wp-ms-themes-list-table.php:406
 msgctxt "themes"
 msgid "All <span class=\"count\">(%s)</span>"
 msgid_plural "All <span class=\"count\">(%s)</span>"
@@ -471,7 +487,7 @@ msgstr[0] "Todo <span class=\"count\">(%s)</span>"
 msgstr[1] "Todos <span class=\"count\">(%s)</span>"
 
 #. translators: %s: Number of themes.
-#: wp-admin/includes/class-wp-ms-themes-list-table.php:411
+#: wp-admin/includes/class-wp-ms-themes-list-table.php:424
 msgctxt "themes"
 msgid "Disabled <span class=\"count\">(%s)</span>"
 msgid_plural "Disabled <span class=\"count\">(%s)</span>"
@@ -479,7 +495,7 @@ msgstr[0] "Desactivado <span class=\"count\">(%s)</span>"
 msgstr[1] "Desactivados <span class=\"count\">(%s)</span>"
 
 #. translators: %s: Number of themes.
-#: wp-admin/includes/class-wp-ms-themes-list-table.php:429
+#: wp-admin/includes/class-wp-ms-themes-list-table.php:442
 msgctxt "themes"
 msgid "Broken <span class=\"count\">(%s)</span>"
 msgid_plural "Broken <span class=\"count\">(%s)</span>"
@@ -487,47 +503,47 @@ msgstr[0] "Roto <span class=\"count\">(%s)</span>"
 msgstr[1] "Rotos <span class=\"count\">(%s)</span>"
 
 #. translators: %s: Theme name.
-#: wp-admin/includes/class-wp-ms-themes-list-table.php:599
+#: wp-admin/includes/class-wp-ms-themes-list-table.php:612
 msgid "Enable %s"
 msgstr "Activado %s"
 
 #. translators: %s: Theme name.
-#: wp-admin/includes/class-wp-ms-themes-list-table.php:625
+#: wp-admin/includes/class-wp-ms-themes-list-table.php:638
 msgid "Disable %s"
 msgstr "Desactivado %s"
 
-#: wp-admin/includes/class-wp-ms-themes-list-table.php:487
-#: wp-admin/includes/class-wp-ms-themes-list-table.php:635
+#: wp-admin/includes/class-wp-ms-themes-list-table.php:500
+#: wp-admin/includes/class-wp-ms-themes-list-table.php:648
 msgid "Network Disable"
 msgstr "Desactivado para la Red"
 
 #. translators: %s: Theme name.
-#: wp-admin/includes/class-wp-ms-themes-list-table.php:602
+#: wp-admin/includes/class-wp-ms-themes-list-table.php:615
 msgid "Network Enable %s"
 msgstr "Activado para la Red %s"
 
 #. translators: %s: Theme name.
-#: wp-admin/includes/class-wp-ms-themes-list-table.php:628
+#: wp-admin/includes/class-wp-ms-themes-list-table.php:641
 msgid "Network Disable %s"
 msgstr "Desactivado para la Red  %s"
 
-#: wp-admin/includes/class-wp-ms-themes-list-table.php:722
+#: wp-admin/includes/class-wp-ms-themes-list-table.php:735
 msgid "Broken Theme:"
 msgstr "Plantilla rota"
 
-#: wp-admin/includes/class-wp-ms-themes-list-table.php:765
+#: wp-admin/includes/class-wp-ms-themes-list-table.php:778
 msgid "Visit Theme Site"
 msgstr "Visita el sitio de la plantilla "
 
 #. translators: Number of users.
-#: wp-admin/includes/class-wp-ms-users-list-table.php:159
+#: wp-admin/includes/class-wp-ms-users-list-table.php:171
 msgid "Super Admin <span class=\"count\">(%s)</span>"
 msgid_plural "Super Admins <span class=\"count\">(%s)</span>"
 msgstr[0] "Super Administrador <span class=\"count\">(%s)</span>"
 msgstr[1] "Super Administradores <span class=\"count\">(%s)</span>"
 
-#: wp-admin/includes/class-wp-ms-users-list-table.php:196
-#: wp-admin/includes/class-wp-ms-users-list-table.php:218
+#: wp-admin/includes/class-wp-ms-users-list-table.php:197
+#: wp-admin/includes/class-wp-ms-users-list-table.php:225
 msgctxt "user"
 msgid "Registered"
 msgstr "Registrado"
@@ -542,29 +558,29 @@ msgstr "Por favor asegurate que el modulo %s Apache esta instalado, ya que sera 
 msgid "It looks like the Apache %s module is not installed."
 msgstr "Parece que el modulo Apache %s no esta instalado."
 
-#: wp-admin/includes/class-wp-ms-themes-list-table.php:326
+#: wp-admin/includes/class-wp-ms-themes-list-table.php:339
 msgid "No themes found."
 msgstr "No se encontraron temas"
 
 #. translators: %s: Number of themes.
-#: wp-admin/includes/class-wp-ms-themes-list-table.php:402
+#: wp-admin/includes/class-wp-ms-themes-list-table.php:415
 msgctxt "themes"
 msgid "Enabled <span class=\"count\">(%s)</span>"
 msgid_plural "Enabled <span class=\"count\">(%s)</span>"
 msgstr[0] "Activado <span class=\"count\">(%s)</span>"
 msgstr[1] "Activados <span class=\"count\">(%s)</span>"
 
-#: wp-admin/includes/class-wp-ms-sites-list-table.php:307
+#: wp-admin/includes/class-wp-ms-sites-list-table.php:299
 msgctxt "site"
 msgid "Mark as spam"
 msgstr "Marcar como spam"
 
-#: wp-admin/includes/class-wp-ms-users-list-table.php:116
+#: wp-admin/includes/class-wp-ms-users-list-table.php:120
 msgctxt "user"
 msgid "Mark as spam"
 msgstr "Marcar como spam"
 
-#: wp-admin/includes/class-wp-ms-users-list-table.php:117
+#: wp-admin/includes/class-wp-ms-users-list-table.php:121
 msgctxt "user"
 msgid "Not spam"
 msgstr "No es spam"
@@ -574,7 +590,7 @@ msgid "A password reset link will be sent to the user via email."
 msgstr "Un enlace para restablecer la contraseña sera enviado al correo del usuario."
 
 #. translators: 1: NOBLOGREDIRECT, 2: wp-config.php
-#: wp-admin/network/settings.php:223
+#: wp-admin/network/settings.php:255
 msgid "If registration is disabled, please set %1$s in %2$s to a URL you will redirect visitors to if they visit a non-existent site."
 msgstr "Si registrase esta desactivado, por favor configura%1$s en %2$s hacia una URL donde redirigir los visitantes si llegan a un sitio que no existe."
 
@@ -667,11 +683,11 @@ msgstr "Esta a punto de des-archivar este sitio %s."
 msgid "The requested site does not exist."
 msgstr "El sitio que estas pidiendo no existe."
 
-#: wp-admin/includes/class-wp-ms-sites-list-table.php:420
+#: wp-admin/includes/class-wp-ms-sites-list-table.php:393
 msgid "Path"
 msgstr "Ruta"
 
-#: wp-admin/includes/class-wp-ms-sites-list-table.php:417
+#: wp-admin/includes/class-wp-ms-sites-list-table.php:390
 msgid "Domain"
 msgstr "dominio"
 
@@ -725,12 +741,12 @@ msgstr "Estas plantillas podrían estar activas en otro sitio de la red."
 msgid "You are about to remove the following themes:"
 msgstr "Estas a punto de eliminar las siguientes plantillas"
 
-#: wp-admin/network/settings.php:427
+#: wp-admin/network/settings.php:459
 msgid "Allowed file types. Separate types by spaces."
 msgstr "Tipos de archivo permitidos. Separar tipos con espacios"
 
 #. translators: Hidden accessibility text.
-#: wp-admin/network/settings.php:445
+#: wp-admin/network/settings.php:477
 msgid "Size in kilobytes"
 msgstr "Tamaño en kilo bites"
 
@@ -929,7 +945,7 @@ msgstr "Esta pantalla es para super administradores para agregar sitios a la red
 msgid "Updates"
 msgstr "Acutalizaciones"
 
-#: wp-admin/network/settings.php:58
+#: wp-admin/network/settings.php:64
 msgid "Super admins can no longer be added on the Options screen. You must now go to the list of existing users on Network Admin > Users and click on Username or the Edit action link below that name. This goes to an Edit User page where you can check a box to grant super admin privileges."
 msgstr "Super administradores  ya no se pueden se  agregados en pantalla de opciones . Ahora debes ir a la lista de usuarios existentes en la Red de Administración> Usuarios y hacer clic en el nombre de usuario o el enlace Editar acción por debajo de ese nombre. Esto va a una página de usuario  donde se puede marcar una casilla para otorgar privilegios de súper administrador ."
 
@@ -937,7 +953,7 @@ msgstr "Super administradores  ya no se pueden se  agregados en pantalla de opci
 msgid "Dashboard leads to the Dashboard for that site."
 msgstr "Escritorio conduce al escritorio para ese sitio."
 
-#: wp-admin/network/settings.php:457
+#: wp-admin/network/settings.php:489
 msgid "Language Settings"
 msgstr "Ajustes de lenguaje"
 
@@ -954,7 +970,7 @@ msgid "All Sites"
 msgstr "Todos los sitios"
 
 #. translators: 1: Dashboard URL, 2: Network admin edit URL.
-#: wp-admin/network/site-new.php:174
+#: wp-admin/network/site-new.php:179
 msgid "Site added. <a href=\"%1$s\">Visit Dashboard</a> or <a href=\"%2$s\">Edit Site</a>"
 msgstr "Sitio agregado. <a href=\"%1$s\">Visitar escritorio</a> o <a href=\"%2$s\">Editar</a>"
 
@@ -962,11 +978,11 @@ msgstr "Sitio agregado. <a href=\"%1$s\">Visitar escritorio</a> o <a href=\"%2$s
 msgid "Are you sure you want to delete these themes?"
 msgstr "¿Estas seguro que deseas eliminar estos temas?"
 
-#: wp-admin/network/settings.php:247
+#: wp-admin/network/settings.php:279
 msgid "Add Users"
 msgstr "Añadir usuarios"
 
-#: wp-admin/network/settings.php:249
+#: wp-admin/network/settings.php:281
 msgid "Allow site administrators to add new users to their site via the \"Users &rarr; Add User\" page"
 msgstr "Permite a los administradores de sitio añadir nuevos usuarios a su sitio a través de la página «Usuarios &rarr; Añadir nuevo»"
 
@@ -1002,7 +1018,7 @@ msgstr "Debido a que tu instalación es en un directorio , los sitios de tu red 
 msgid "Because your installation is not new, the sites in your WordPress network must use sub-domains."
 msgstr "Debido a que tu instalación no es nueva, los sitios de tu red de WordPress deben usar subdominios."
 
-#: wp-admin/includes/network.php:379 wp-admin/network/settings.php:159
+#: wp-admin/includes/network.php:379 wp-admin/network/settings.php:196
 msgid "Network Title"
 msgstr "Titulo de la red"
 
@@ -1117,6 +1133,10 @@ msgstr "Rellena la siguiente información y estarás a un paso de crear una red 
 msgid "The network could not be created."
 msgstr "No se ha podido crear la red."
 
+#: wp-admin/network.php:65
+msgid "Once you add this code and refresh your browser, multisite should be enabled. This screen, now in the Network Admin navigation menu, will keep an archive of the added code. You can switch between Network Admin and Site Admin by clicking on the Network Admin or an individual site name under the My Sites dropdown in the Toolbar."
+msgstr "Una vez que añadas este código y actualices el navegador, el modo multisitio debería estar activado. Esta pantalla, que ahora aparece en el menú de navegación de \"Administración de la red\", mantendrá un historial del código añadido. Puedes cambiar entre \"Administración de la red\" y \"Administración del sitio\" haciendo clic en \"Administración de la red\" o en el nombre de un sitio concreto en el menú desplegable \"Mis sitios\" de la barra de herramientas."
+
 #. translators: %s: User login.
 #: wp-admin/network/users.php:88 wp-admin/network/users.php:127
 msgid "Warning! User cannot be modified. The user %s is a network administrator."
@@ -1134,7 +1154,7 @@ msgstr "Al pasar por encima de cada sitio revelan siete opciones (tres para el s
 msgid "Flag for Deletion, Archive, and Spam which lead to confirmation screens. These actions can be reversed later."
 msgstr "Marcar para desactivar, archivar y enviar a spam te lleva a pantallas de confirmación. Estas acciones pueden revertirse más tarde."
 
-#: wp-admin/network/settings.php:52
+#: wp-admin/network/settings.php:58
 msgid "Operational settings has fields for the network&#8217;s name and admin email."
 msgstr "Los ajustes de operación tiene campos para la red de & # 8217 ; nombre y correo electrónico del administrador/res."
 
@@ -1146,11 +1166,11 @@ msgstr "También puedes ir a la página del perfil del usuario si haces clic en 
 msgid "The bulk action will permanently delete selected users, or mark/unmark those selected as spam. Spam users will have posts removed and will be unable to sign up again with the same email addresses."
 msgstr "La acción en bloque  borrarán  de forma permanente los usuarios seleccionados , o Marcara / Desmarcara los seleccionados como correo no deseado . Los usuarios que tienen mensajes de spam serán eliminados y no podrán inscribirse de nuevo con las mismas direcciones de correo electrónico."
 
-#: wp-admin/network/settings.php:55
+#: wp-admin/network/settings.php:61
 msgid "Upload settings control the size of the uploaded files and the amount of available upload space for each site. You can change the default value for specific sites when you edit a particular site. Allowed file types are also listed (space separated only)."
 msgstr "Las configuraciones de carga controlan el tamaño de los archivos cargados y la cantidad de espacio de carga disponible para cada sitio . Puedes cambiar el valor por defecto para sitios específicos cuando  edites un sitio en particular . También se enumeran los tipos de archivo permitidos (espacio separado solamente) ."
 
-#: wp-admin/network/settings.php:54
+#: wp-admin/network/settings.php:60
 msgid "New site settings are defaults applied when a new site is created in the network. These include welcome email for when a new site or user account is registered, and what&#8127;s put in the first post, page, comment, comment author, and comment URL."
 msgstr "La nueva configuración por defecto del sitio son aplicadas cuando un nuevo sitio se crea en la red . Estos incluyen correo electrónico de bienvenida para cuando se ha registrado un nuevo sitio o usuario de la cuenta , y lo que se pone en el primer mensaje , página, comentario , autor del comentario y comentario URL ."
 
@@ -1162,29 +1182,21 @@ msgstr "En esta pantalla se activa y desactiva la inclusión de plantillas dispo
 msgid "If the network admin disables a theme that is in use, it can still remain selected on that site. If another theme is chosen, the disabled theme will not appear in the site&#8217;s Appearance > Themes screen."
 msgstr "Si el administrador de red deshabilita una plantilla que está en uso , todavía puede permanecer seleccionada en ese sitio. Si se elige otra plantilla , la plantilla no aparecerá en el menú del  sitio    Apariencia > pantalla plantillas."
 
-#: wp-admin/network/settings.php:51
+#: wp-admin/network/settings.php:57
 msgid "This screen sets and changes options for the network as a whole. The first site is the main site in the network and network options are pulled from that original site&#8217;s options."
 msgstr "Esta pantalla ajusta  opciones sobre cambios de la red  en general . El primer sitio es el sitio principal en la red y las opciones de red  son extraídas de las opciones generales de este sitio."
 
-#: wp-admin/network/settings.php:53
+#: wp-admin/network/settings.php:59
 msgid "Registration settings can disable/enable public signups. If you let others sign up for a site, install spam plugins. Spaces, not commas, should separate names banned as sites for this network."
 msgstr "La configuración de registro pueden activar / desactivar las suscripciones públicas . Si dejas que los demás se inscriban en un sitio, instala plugins de spam . Espacios , no comas , deben separar los nombres prohibidos como sitios para esta red ."
 
-#: wp-admin/network/settings.php:57
+#: wp-admin/network/settings.php:63
 msgid "Menu setting enables/disables the plugin menus from appearing for non super admins, so that only super admins, not site admins, have access to activate plugins."
 msgstr "Ajustes del menú activa / desactiva los menús de plugin para que no se muestren a los  no super administradores , por lo que sólo los super administradores y no l los administradores del sitio , tienen acceso para activar los plugins ."
-
-#: wp-admin/network/sites.php:32
-msgid "This is the main table of all sites on this network. Switch between list and excerpt views by using the icons above the right side of the table."
-msgstr "Esta es la tabla principal de todos los sitios en esta red . Cambiar entre lista y puntos de vista de extractos mediante el uso de los iconos de la parte derecha de la tabla."
 
 #: wp-admin/network/user-new.php:23
 msgid "Users who are signed up to the network without a site are added as subscribers to the main or primary dashboard site, giving them profile pages to manage their accounts. These users will only see Dashboard and My Sites in the main navigation until a site is created for them."
 msgstr "Los usuarios que se inscribieron a la red sin un sitio se agregan como suscriptores del sitio principal o primario en el escritorio del sitio, dándoles páginas de perfil para administrar sus cuentas. Estos usuarios sólo verán el escritorio y Mis sitios en la navegación principal hasta que se crea un sitio para ellos .."
-
-#: wp-admin/network/users.php:289
-msgid "You can sort the table by clicking on any of the table headings and switch between list and excerpt views by using the icons above the users list."
-msgstr "Puedes ordenar la tabla haciendo clic en cualquiera de los encabezados de la tabla y pasar de una lista de puntos de vista y de extractos mediante el uso de los iconos de la lista de usuarios ."
 
 #: wp-admin/network/upgrade.php:31
 msgid "If this process fails for any reason, users logging in to their sites will force the same update."
@@ -1207,11 +1219,11 @@ msgstr "Si no se ha producido una actualización de la versión del núcleo, hac
 msgid "The following words are reserved for use by WordPress functions and cannot be used as site names: %s"
 msgstr "Las siguientes palabras están reservadas para su uso en las funciones de WordPress y no se pueden usar como nombres de sitios: %s"
 
-#: wp-admin/network/settings.php:292
+#: wp-admin/network/settings.php:324
 msgid "If you want to limit site registrations to certain domains. One domain per line."
 msgstr "Si deseas restringir el registro en el sitio a ciertos dominios. un dominio por linea."
 
-#: wp-admin/network/settings.php:312
+#: wp-admin/network/settings.php:344
 msgid "If you want to ban domains from site registrations. One domain per line."
 msgstr "Si deseas restringir dominios de registros en el sitio . Un dominio por línea ."
 
@@ -1263,32 +1275,32 @@ msgstr "Ha ocurrido un error creando el usuario"
 msgid "Sorry, you are not allowed to change the current site."
 msgstr "Lo sentimos, no estas autorizado a cambiar el sitio actual"
 
-#: wp-admin/network/settings.php:423
+#: wp-admin/network/settings.php:455
 msgid "Upload file types"
 msgstr "Cargar tipos de archivo"
 
 #. translators: %s: Number of megabytes to limit uploads to.
-#: wp-admin/network/settings.php:408
+#: wp-admin/network/settings.php:440
 msgid "Limit total size of files uploaded to %s MB"
 msgstr "Limitar el total del tamano de los archivos carcados a  %s MB"
 
-#: wp-admin/network/settings.php:376
+#: wp-admin/network/settings.php:408
 msgid "The author of the first comment on a new site."
 msgstr "El autor de el primer comentario de un sitio nuevo"
 
-#: wp-admin/network/settings.php:347
+#: wp-admin/network/settings.php:379
 msgid "The first post on a new site."
 msgstr "La primera entrada en un sitio nuevo."
 
-#: wp-admin/network/settings.php:357
+#: wp-admin/network/settings.php:389
 msgid "The first page on a new site."
 msgstr "La primera página en un sitio nuevo."
 
-#: wp-admin/network/settings.php:367
+#: wp-admin/network/settings.php:399
 msgid "The first comment on a new site."
 msgstr "El primer comentario en un sitio nuevo."
 
-#: wp-admin/network/settings.php:394
+#: wp-admin/network/settings.php:426
 msgid "The URL for the first comment on a new site."
 msgstr "La URL para el primer comentario en un sitio nuevo."
 
@@ -1296,39 +1308,39 @@ msgstr "La URL para el primer comentario en un sitio nuevo."
 msgid "All done!"
 msgstr "Todo hecho!"
 
-#: wp-admin/network/settings.php:217
+#: wp-admin/network/settings.php:249
 msgid "Both sites and user accounts can be registered"
 msgstr "Ambos, sitios y cuentas de usuarios pueden ser registrados. "
 
-#: wp-admin/network/settings.php:215
+#: wp-admin/network/settings.php:247
 msgid "User accounts may be registered"
 msgstr "Una cuenta de usuario tal vez sea registrada "
 
-#: wp-admin/network/settings.php:216
+#: wp-admin/network/settings.php:248
 msgid "Logged in users may register new sites"
 msgstr "Usuarios conectados tal vez  registren nuevos sitios."
 
-#: wp-admin/network/settings.php:214
+#: wp-admin/network/settings.php:246
 msgid "Registration is disabled"
 msgstr "Registros están deshabilitados."
 
-#: wp-admin/network/settings.php:318
+#: wp-admin/network/settings.php:350
 msgid "New Site Settings"
 msgstr "Nuevos ajustes del sitio"
 
-#: wp-admin/network/settings.php:200
+#: wp-admin/network/settings.php:232
 msgid "Registration Settings"
 msgstr "Ajustes del registro"
 
-#: wp-admin/network/settings.php:509
+#: wp-admin/network/settings.php:541
 msgid "Enable administration menus"
 msgstr "Habilitar menus de administracion"
 
-#: wp-admin/network/settings.php:156
+#: wp-admin/network/settings.php:193
 msgid "Operational Settings"
 msgstr "Ajustes operacionales"
 
-#: wp-admin/network/settings.php:399
+#: wp-admin/network/settings.php:431
 msgid "Upload Settings"
 msgstr "Ajustes de carga"
 
@@ -1340,19 +1352,19 @@ msgstr "Direccion del sitio perdida o no valida"
 msgid "Missing email address."
 msgstr "Direccion de correo electronico perdida o no valida."
 
-#: wp-admin/includes/network.php:388 wp-admin/network/settings.php:166
+#: wp-admin/includes/network.php:388 wp-admin/network/settings.php:203
 msgid "Network Admin Email"
 msgstr "Correo electronico del administrador de la red"
 
-#: wp-admin/network/settings.php:327
+#: wp-admin/network/settings.php:359
 msgid "The welcome email sent to new site owners."
 msgstr "El correo electronico de bievenida enviado a los nuevos dueños de sitios. "
 
-#: wp-admin/network/settings.php:402
+#: wp-admin/network/settings.php:434
 msgid "Site upload space"
 msgstr "Espacio de carga de sitio"
 
-#: wp-admin/network/settings.php:267
+#: wp-admin/network/settings.php:299
 msgid "Users are not allowed to register these sites. Separate names by spaces."
 msgstr "Usuarios no esta autorizados a crear estos sitios. Separar los nombres con espacios "
 
@@ -1360,7 +1372,7 @@ msgstr "Usuarios no esta autorizados a crear estos sitios. Separar los nombres c
 msgid "Next Sites"
 msgstr "Sitios siguientes"
 
-#: wp-admin/network/settings.php:242
+#: wp-admin/network/settings.php:274
 msgid "Send the network admin an email notification every time someone registers a site or user account"
 msgstr "Enviar al administrador de la red un correo de notificación cada vez que alguien registre un sitio o una cuenta "
 
@@ -1376,72 +1388,72 @@ msgstr "No se puede crear un usuario vacio"
 msgid "Duplicated username or email address."
 msgstr "Duplicar correo electronico o nombre de usuario"
 
-#: wp-admin/network/settings.php:202
+#: wp-admin/network/settings.php:234
 msgid "Allow new registrations"
 msgstr "Permitir nuevos registros"
 
-#: wp-admin/network/site-new.php:280
+#: wp-admin/network/site-new.php:285
 msgid "Admin Email"
 msgstr "Correo electronico del administrador"
 
-#: wp-admin/network/site-new.php:288
+#: wp-admin/network/site-new.php:293
 msgid "A new user will be created if the above email address is not in the database."
 msgstr "Un nuevo usuario será creado si el correo electrónico arriba no está en la base de datos."
 
-#: wp-admin/network/settings.php:235
+#: wp-admin/network/settings.php:267
 msgid "Registration notification"
 msgstr "Notificacion de registro"
 
-#: wp-admin/network/settings.php:254
+#: wp-admin/network/settings.php:286
 msgid "Banned Names"
 msgstr "Prohibir nombres"
 
-#: wp-admin/network/settings.php:273
+#: wp-admin/network/settings.php:305
 msgid "Limited Email Registrations"
 msgstr "Limitar registros de correo electronico"
 
-#: wp-admin/network/settings.php:298
+#: wp-admin/network/settings.php:330
 msgid "Banned Email Domains"
 msgstr "Prohibir correos electrónicos de dominios"
 
-#: wp-admin/network/settings.php:322
+#: wp-admin/network/settings.php:354
 msgid "Welcome Email"
 msgstr "Correo electronico de bienvenida"
 
-#: wp-admin/network/settings.php:332
+#: wp-admin/network/settings.php:364
 msgid "Welcome User Email"
 msgstr "Correo electrónico de bienvenida para usuario "
 
-#: wp-admin/network/settings.php:337
+#: wp-admin/network/settings.php:369
 msgid "The welcome email sent to new users."
 msgstr "El mensaje de  bienvenida enviado a los usuarios nuevos."
 
-#: wp-admin/network/settings.php:352
+#: wp-admin/network/settings.php:384
 msgid "First Page"
 msgstr "Primera pagina"
 
-#: wp-admin/network/settings.php:362
+#: wp-admin/network/settings.php:394
 msgid "First Comment"
 msgstr "Primer comentario"
 
-#: wp-admin/network/settings.php:372
+#: wp-admin/network/settings.php:404
 msgid "First Comment Author"
 msgstr "Primer comentario de autor"
 
-#: wp-admin/network/settings.php:390
+#: wp-admin/network/settings.php:422
 msgid "First Comment URL"
 msgstr "Primer comentario de URL"
 
-#: wp-admin/network/settings.php:433
+#: wp-admin/network/settings.php:465
 msgid "Max upload file size"
 msgstr "Tamaño maximo de carga de archivos "
 
-#: wp-admin/network/settings.php:460
+#: wp-admin/network/settings.php:492
 msgid "Default Language"
 msgstr "Lenguaje por defecto "
 
-#: wp-admin/network/menu.php:58 wp-admin/network/site-new.php:182
-#: wp-admin/network/site-new.php:192 wp-admin/network/site-new.php:300
+#: wp-admin/network/menu.php:58 wp-admin/network/site-new.php:187
+#: wp-admin/network/site-new.php:197 wp-admin/network/site-new.php:305
 #: wp-admin/network/sites.php:405
 msgid "Add Site"
 msgstr "Agregar sitio"
