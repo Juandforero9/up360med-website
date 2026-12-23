@@ -32,7 +32,7 @@ use Google\Site_Kit\Core\Modules\Module_With_Settings;
 use Google\Site_Kit\Core\Modules\Module_With_Settings_Trait;
 use Google\Site_Kit\Core\Modules\Module_With_Tag;
 use Google\Site_Kit\Core\Modules\Module_With_Tag_Trait;
-use Google\Site_Kit\Core\Modules\Tag_Manager\Tag_Matchers;
+use Google\Site_Kit\Modules\Tag_Manager\Tag_Matchers;
 use Google\Site_Kit\Core\Modules\Tags\Module_Tag_Matchers;
 use Google\Site_Kit\Core\REST_API\Data_Request;
 use Google\Site_Kit\Core\REST_API\Exception\Invalid_Datapoint_Exception;
@@ -563,6 +563,7 @@ final class Tag_Manager extends Module implements Module_With_Scopes, Module_Wit
 			'googlesitekit-modules',
 			'googlesitekit-vendor',
 			'googlesitekit-components',
+			'googlesitekit-feature-discovery',
 		);
 
 		$analytics_exists = apply_filters( 'googlesitekit_module_exists', false, 'analytics-4' );
